@@ -1,17 +1,11 @@
-2.5 - Funkin' Fest Hotfix
-Added A LOT of things to the gallery, Addition
-Migrated a lot of things from the character bios to the gallery, Adjustment
-Fixed a lot of issues with the gallery, Bugfix
-Changed out all fah mix discord rpc artwork, Bugfix
-Fixed lemon demon note toggle option, Bugfix
-Made adjustments to monster lyrics in downscroll, Adjustment
-Moved bf icon down in downscroll, Adjustment
-Fixed frame drops on pausing in certain songs, Bugfix
-Fixed week6 achievement overlay, Adjustment
-Fixed an issue with militus shop quests, Bugfix
-Fixed #1 displays for leaderboards, Bugfix
-Adjusted Sick accuracy requirement, Bugfix
-Adjusted Note-splashes to only happen when getting a Sick, Adjustment
-Fixed a bit of Militus initial lag on first open, Bugfix
-Tried to fix the window saving, Bugfix
-Added slight open/close animations, Addition
+2.5 - Weekend1 and Spaghetti 
+Added 2Hot [FAH MIX], Addition
+Added Playin' [FAH MIX], Addition
+Added spaghetti [FAH MIX], Addition
+Added christmas theme, Addition
+Added 2 completion achievements, Addition
+Added 1 achievement, Addition
+Changed the color of multiple overlays, Adjustment
+Changed all of the Fah Mix Menu Text, Adjustment
+Made strums scale up on note hit, Adjustment
+Changed all Fah Mix discord RPC images, Adjustment 

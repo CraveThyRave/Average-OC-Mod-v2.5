@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="road-line.png">
+<SubTexture name="road-line idle0000" x="0" y="0" width="161" height="93" frameX="0" frameY="0" frameWidth="210" frameHeight="93" />
+<SubTexture name="road-line idle0001" x="0" y="93" width="161" height="47" frameX="0" frameY="0" frameWidth="210" frameHeight="93" />
+</TextureAtlas>

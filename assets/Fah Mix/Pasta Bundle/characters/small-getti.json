@@ -1,0 +1,123 @@
+{
+	"healthbar_colors": [
+		227,
+		210,
+		146
+	],
+	"position": [
+		-30,
+		70
+	],
+	"icon_hud": "Fah Mix",
+	"icon_settings": {
+		"animations": [
+			{
+				"frames": [],
+				"name": "idle",
+				"offset": {
+					"x": 0,
+					"y": 0
+				},
+				"scale": 1
+			},
+			{
+				"frames": [],
+				"name": "win",
+				"offset": {
+					"x": 0,
+					"y": 0
+				},
+				"scale": 1
+			},
+			{
+				"frames": [],
+				"name": "lose",
+				"offset": {
+					"x": 0,
+					"y": 0
+				},
+				"scale": 1
+			}
+		],
+		"preview": {
+			"alignToBar": true,
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 0.531914893617021
+		},
+		"name": "norm-getti-icon",
+		"offset": {
+			"x": 0,
+			"y": 8
+		}
+	},
+	"scale": 0.4,
+	"no_antialiasing": false,
+	"camera_position": [
+		0,
+		0
+	],
+	"image": "fahmix/pasta/sprites/small-getti",
+	"sing_duration": 4,
+	"healthicon": "norm-getti-icon",
+	"flip_x": false,
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 8,
+			"name": "small-getti idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "small-getti left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "small-getti down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "small-getti up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "small-getti right",
+			"indices": []
+		}
+	],
+	"extra_images": []
+}

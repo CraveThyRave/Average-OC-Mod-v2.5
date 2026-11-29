@@ -1,0 +1,122 @@
+{
+  "healthbar_colors": [
+    227,
+    210,
+    146
+  ],
+  "position": [
+    0,
+    0
+  ],
+  "no_antialiasing": false,
+  "scale": 0.52,
+  "camera_position": [
+    0,
+    0
+  ],
+  "image": "fahmix/pasta/sprites/spaghetti-chibi",
+  "sing_duration": 4,
+  "healthicon": "big_fwdslash_chibi-getti-icon",
+  "flip_x": false,
+  "animations": [
+    {
+      "anim": "idle",
+      "name": "spaghetti-chibi idle",
+      "fps": 8,
+      "loop": true,
+      "offsets": [
+        0,
+        0
+      ],
+      "indices": []
+    },
+    {
+      "anim": "singLEFT",
+      "name": "spaghetti-chibi left",
+      "fps": 12,
+      "loop": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "indices": []
+    },
+    {
+      "anim": "singDOWN",
+      "name": "spaghetti-chibi down",
+      "fps": 12,
+      "loop": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "indices": []
+    },
+    {
+      "anim": "singUP",
+      "name": "spaghetti-chibi up",
+      "fps": 12,
+      "loop": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "indices": []
+    },
+    {
+      "anim": "singRIGHT",
+      "name": "spaghetti-chibi right",
+      "fps": 12,
+      "loop": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "indices": []
+    }
+  ],
+  "icon_hud": "Fah Mix",
+  "icon_settings": {
+    "name": "big_fwdslash_chibi-getti-icon",
+    "preview": {
+      "player": false,
+      "downscroll": false,
+      "layout": "fah",
+      "scale": 0.3759259259259259,
+      "alignToBar": true
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "animations": [
+      {
+        "name": "idle",
+        "offset": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1,
+        "frames": []
+      },
+      {
+        "name": "win",
+        "offset": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1,
+        "frames": []
+      },
+      {
+        "name": "lose",
+        "offset": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1,
+        "frames": []
+      }
+    ]
+  }
+}

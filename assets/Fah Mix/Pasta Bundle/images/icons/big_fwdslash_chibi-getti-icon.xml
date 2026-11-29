@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="big_fwdslash_chibi-getti-icon.png">
+<SubTexture name="win0000" x="370" y="540" width="358" height="242" frameX="0" frameY="-71" frameWidth="382" frameHeight="319" />
+<SubTexture name="win0001" x="357" y="807" width="354" height="238" frameX="-2" frameY="-76" frameWidth="382" frameHeight="319" />
+<SubTexture name="win0002" x="0" y="807" width="357" height="239" frameX="-1" frameY="-75" frameWidth="382" frameHeight="319" />
+<SubTexture name="lose0000" x="0" y="0" width="352" height="272" frameX="-5" frameY="-42" frameWidth="382" frameHeight="319" />
+<SubTexture name="lose0001" x="720" y="267" width="352" height="265" frameX="-2" frameY="-50" frameWidth="382" frameHeight="319" />
+<SubTexture name="lose0002" x="720" y="0" width="353" height="267" frameX="-4" frameY="-52" frameWidth="382" frameHeight="319" />
+<SubTexture name="idle0000" x="352" y="0" width="368" height="268" frameX="-5" frameY="-40" frameWidth="382" frameHeight="319" />
+<SubTexture name="idle0001" x="0" y="540" width="370" height="267" frameX="-3" frameY="-41" frameWidth="382" frameHeight="319" />
+<SubTexture name="idle0002" x="0" y="272" width="374" height="268" frameX="-6" frameY="-41" frameWidth="382" frameHeight="319" />
+</TextureAtlas>

@@ -1,12 +1,12 @@
 {
   "format": 2,
-  "version": "2.5.5",
-  "baseVersion": "2.5.5",
+  "version": "2.5.53",
+  "baseVersion": "2.5.52",
   "files": [
     {
       "path": "Average OC Mod.exe",
-      "size": 60192256,
-      "sha256": "26fa0c31ac5ec8eac94df2e0a8f23effa4284efb1667e36a656744c3eb359dd7",
+      "size": 61306368,
+      "sha256": "594194469a397015a9b31ef1653026ffb5da71264d5dbf5dcb29a7ddd94d70ef",
       "change": "changed"
     }
   ],

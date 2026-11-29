@@ -1,0 +1,136 @@
+<Modchart>
+	
+	
+	
+	
+	<Init>
+		
+		
+		
+		
+		<FunkinModifier strumLineID="-1" value="0" playFieldID="-1" modClass="Bounce" mod="bounce" color="#A17B48" name="Bounce"/>
+		
+		
+		
+		
+		<FunkinModifier strumLineID="-1" value="0" playFieldID="-1" modClass="Fan" mod="fan" color="#A17B48" name="Fan"/>
+		
+		
+		
+		
+		<FunkinModifier strumLineID="-1" value="0" playFieldID="-1" modClass="CenterRotate" mod="centerRotateZ" color="#A17B48" name="CenterRotate"/>
+		
+		
+	
+	
+		<FunkinModifier strumLineID="-1" value="0" playFieldID="-1" modClass="Pulse" mod="pulse" color="#A17B48" name="Pulse"/>
+	</Init>
+	
+	
+	
+	
+	<Events>
+		
+		
+		
+		
+		<Event value="0.1" DI_startValue="false" type="tweenModPercent" name="Bounce" step="0" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		
+		
+		
+		
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Bounce" step="113" time="4" ease="cubeInOut" startValue="0.1" DI_value="false"/>
+		
+		
+		
+		
+		<Event value="0.2" DI_startValue="false" type="tweenModPercent" name="Bounce" step="128" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		
+		
+		
+		
+		<Event value="0.15" DI_startValue="false" type="tweenModPercent" name="Bounce" step="368" time="2" ease="cubeInOut" startValue="0.2" DI_value="false"/>
+		
+		
+		
+		
+		<Event value="0.1" DI_startValue="false" type="tweenModPercent" name="Bounce" step="375" time="2" ease="cubeInOut" startValue="0.15" DI_value="false"/>
+		
+		
+		
+		
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Bounce" step="385" time="4" ease="cubeInOut" startValue="0.1" DI_value="false"/>
+		
+		
+		
+		
+		<Event value="0.3" DI_startValue="false" type="tweenModPercent" name="Fan" step="385" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		
+		
+		
+		
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Fan" step="561" time="4" ease="cubeInOut" startValue="0.3" DI_value="false"/>
+		
+		
+		
+		
+		<Event value="10" DI_startValue="false" type="tweenModPercent" name="CenterRotate" step="577" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		
+		
+		
+		
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="CenterRotate" step="592" time="1" ease="cubeInOut" startValue="10" DI_value="false"/>
+		
+		
+		
+		
+		<Event value="-10" DI_startValue="false" type="tweenModPercent" name="CenterRotate" step="595" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		
+		
+		
+		
+		<Event DI_startValue="false" value="0" type="tweenModPercent" name="CenterRotate" step="623" time="1" ease="cubeInOut" DI_value="false" startValue="-10"/>
+		
+		
+		
+		
+		<Event DI_startValue="false" value="10" type="tweenModPercent" name="CenterRotate" step="626" time="4" ease="cubeInOut" DI_value="false" startValue="0"/>
+		
+		
+		
+		
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="CenterRotate" step="641" time="1" ease="cubeInOut" startValue="10" DI_value="false"/>
+		
+		
+	
+	
+		<Event value="0.3" DI_startValue="false" type="tweenModPercent" name="Bounce" step="641" time="4" ease="quintIn" startValue="0" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Bounce" step="703" time="4" ease="cubeInOut" startValue="0.3" DI_value="false"/>
+		<Event value="0.1" DI_startValue="false" type="tweenModPercent" name="Bounce" step="713" time="4" ease="circIn" startValue="0" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Bounce" step="767" time="4" ease="cubeInOut" startValue="0.1" DI_value="false"/>
+		<Event value="0.2" DI_startValue="false" type="tweenModPercent" name="Fan" step="826" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		<Event value="0.12" DI_startValue="false" type="tweenModPercent" name="Bounce" step="959" time="1" ease="cubeInOut" startValue="0" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Fan" step="959" time="1" ease="cubeInOut" startValue="0.2" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Bounce" step="1023" time="4" ease="cubeInOut" startValue="0.12" DI_value="false"/>
+		<Event value="0.2" DI_startValue="false" type="tweenModPercent" name="Bounce" step="1057" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Bounce" step="1087" time="4" ease="cubeInOut" startValue="0.2" DI_value="false"/>
+		<Event value="0.2" DI_startValue="false" type="tweenModPercent" name="Pulse" step="1121" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Pulse" step="1183" time="4" ease="cubeInOut" startValue="0.2" DI_value="false"/>
+		<Event value="0.2" DI_startValue="false" type="tweenModPercent" name="Pulse" step="1248" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		<Event value="0.3" DI_startValue="false" type="tweenModPercent" name="Bounce" step="1248" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Bounce" step="1363" time="2" ease="cubeInOut" startValue="0.3" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Pulse" step="1363" time="2" ease="cubeInOut" startValue="0.2" DI_value="false"/>
+		<Event value="0.4" DI_startValue="false" type="tweenModPercent" name="Bounce" step="1377" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		<Event value="0.1" DI_startValue="false" type="tweenModPercent" name="Fan" step="1377" time="4" ease="cubeInOut" startValue="0" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Bounce" step="1439" time="2" ease="cubeInOut" startValue="0.4" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Fan" step="1439" time="2" ease="cubeInOut" startValue="0.1" DI_value="false"/>
+		<Event value="0.3" DI_startValue="false" type="tweenModPercent" name="Fan" step="1504" time="2" ease="cubeInOut" startValue="0" DI_value="false"/>
+		<Event value="0.6" DI_startValue="false" type="tweenModPercent" name="Bounce" step="1504" time="2" ease="cubeInOut" startValue="0" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Bounce" step="1569" time="8" ease="cubeInOut" startValue="0.6" DI_value="false"/>
+		<Event value="0" DI_startValue="false" type="tweenModPercent" name="Fan" step="1569" time="8" ease="cubeInOut" startValue="0.3" DI_value="false"/>
+	</Events>
+	
+	
+
+
+</Modchart>

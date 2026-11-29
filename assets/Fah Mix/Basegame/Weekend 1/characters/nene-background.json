@@ -1,0 +1,34 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "nene idle",
+			"fps": 6,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "fahmix/weekend1/nene",
+	"position": [
+		120,
+		250
+	],
+	"scale": 0.87,
+	"no_antialiasing": false,
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"healthicon": "gf",
+	"healthbar_colors": [
+		165,
+		0,
+		77
+	],
+	"flip_x": false
+}

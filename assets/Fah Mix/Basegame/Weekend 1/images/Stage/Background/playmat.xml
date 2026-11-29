@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="playmat.png">
+<SubTexture name="playmat idle0000" x="0" y="0" width="2662" height="1290" frameX="-64" frameY="-26" frameWidth="2803" frameHeight="1352" />
+<SubTexture name="playmat idle0001" x="0" y="1290" width="2685" height="1275" frameX="-47" frameY="-30" frameWidth="2803" frameHeight="1352" />
+<SubTexture name="playmat idle0002" x="2662" y="0" width="2661" height="1289" frameX="-58" frameY="-37" frameWidth="2803" frameHeight="1352" />
+</TextureAtlas>

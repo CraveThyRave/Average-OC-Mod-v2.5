@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="big-spag.png">
+  <SubTexture name="fah-carbig-spag right0000" x="1826" y="2065" width="913" height="760" frameX="-410" frameY="-388" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag right0001" x="3438" y="0" width="975" height="717" frameX="-389" frameY="-427" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag left0000" x="1078" y="1150" width="944" height="855" frameX="0" frameY="-318" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag left0001" x="2524" y="837" width="820" height="828" frameX="-135" frameY="-322" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag down0000" x="1039" y="2871" width="1145" height="607" frameX="-130" frameY="-584" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag down0001" x="0" y="2871" width="1039" height="697" frameX="-195" frameY="-481" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag up0000" x="0" y="0" width="1023" height="1150" frameX="-163" frameY="0" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag up0001" x="1023" y="0" width="1501" height="959" frameX="-157" frameY="-198" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag idle0000" x="2524" y="0" width="914" height="837" frameX="-169" frameY="-305" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag idle0001" x="0" y="1150" width="1078" height="915" frameX="-93" frameY="-231" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag idle0002" x="828" y="2065" width="998" height="787" frameX="-147" frameY="-365" frameWidth="1658" frameHeight="1191" />
+  <SubTexture name="fah-carbig-spag idle0003" x="0" y="2065" width="828" height="806" frameX="-211" frameY="-344" frameWidth="1658" frameHeight="1191" />
+</TextureAtlas>

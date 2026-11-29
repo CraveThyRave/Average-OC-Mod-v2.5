@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="norm-getti-icon.png">
+<SubTexture name="idle0000" x="302" y="484" width="308" height="210" frameX="-31" frameY="-21" frameWidth="339" frameHeight="244" />
+<SubTexture name="idle0001" x="905" y="0" width="305" height="209" frameX="-29" frameY="-22" frameWidth="339" frameHeight="244" />
+<SubTexture name="idle0002" x="0" y="698" width="308" height="206" frameX="-26" frameY="-24" frameWidth="339" frameHeight="244" />
+<SubTexture name="lose0000" x="905" y="209" width="304" height="209" frameX="-19" frameY="-17" frameWidth="339" frameHeight="244" />
+<SubTexture name="lose0001" x="0" y="484" width="302" height="214" frameX="-22" frameY="-15" frameWidth="339" frameHeight="244" />
+<SubTexture name="lose0002" x="605" y="0" width="300" height="218" frameX="-19" frameY="-10" frameWidth="339" frameHeight="244" />
+<SubTexture name="win0000" x="0" y="244" width="312" height="240" frameX="0" frameY="-4" frameWidth="339" frameHeight="244" />
+<SubTexture name="win0001" x="0" y="0" width="298" height="244" frameX="-9" frameY="0" frameWidth="339" frameHeight="244" />
+<SubTexture name="win0002" x="298" y="0" width="307" height="242" frameX="0" frameY="-2" frameWidth="339" frameHeight="244" />
+</TextureAtlas>
