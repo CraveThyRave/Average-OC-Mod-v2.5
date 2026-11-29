@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="darnell-blazin-fah.png">
+  <SubTexture name="darnell-blazin-fah down0000" x="2400" y="3251" width="1536" height="1536" frameX="-114" frameY="-216" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah down0001" x="5289" y="2973" width="1505" height="1411" frameX="-34" frameY="-363" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah down0002" x="5881" y="4388" width="1450" height="1376" frameX="-109" frameY="-348" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah idle0000" x="3367" y="6232" width="1223" height="1432" frameX="-149" frameY="-213" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah idle0001" x="4600" y="4471" width="1277" height="1415" frameX="-224" frameY="-215" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah idle0002" x="3940" y="3046" width="1345" height="1421" frameX="-265" frameY="-207" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah idle0003" x="4594" y="6232" width="1180" height="1429" frameX="-214" frameY="-190" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah left0000" x="3715" y="1536" width="1255" height="1506" frameX="-299" frameY="-225" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah left0001" x="3688" y="2" width="1198" height="1530" frameX="-202" frameY="-304" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah left0002" x="3367" y="4791" width="1229" height="1437" frameX="-105" frameY="-213" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah right0000" x="1027" y="3604" width="1369" height="1573" frameX="-102" frameY="-214" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah right0001" x="1948" y="5181" width="1415" height="1561" frameX="-199" frameY="-263" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah right0002" x="5939" y="1496" width="1606" height="1473" frameX="-135" frameY="-326" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah up0000" x="2" y="1858" width="1495" height="1742" frameX="-152" frameY="-184" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah up0001" x="1330" y="2" width="1292" height="1668" frameX="-228" frameY="-80" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-blazin-fah up0002" x="2" y="2" width="1324" height="1852" frameX="-174" frameY="-22" frameWidth="1780" frameHeight="1926" />
+  <SubTexture name="darnell-alts up0000" x="2" y="3604" width="1021" height="1613" frameX="-108" frameY="0" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts up0001" x="2" y="5221" width="995" height="1585" frameX="-124" frameY="-66" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts up0002" x="2626" y="2" width="1058" height="1567" frameX="-56" frameY="-88" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts down0000" x="2660" y="1573" width="1051" height="1532" frameX="-122" frameY="-79" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts idle0000" x="1501" y="1674" width="1155" height="1573" frameX="-120" frameY="-75" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts down0001" x="5778" y="5890" width="1121" height="1365" frameX="-90" frameY="-245" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts left0000" x="4890" y="2" width="1045" height="1494" frameX="122" frameY="-103" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts left0001" x="4974" y="1500" width="913" height="1429" frameX="0" frameY="-103" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts left0002" x="1001" y="5221" width="943" height="1580" frameX="75" frameY="-114" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts right0000" x="5939" y="2" width="862" height="1490" frameX="-69" frameY="-93" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts right0001" x="6798" y="2973" width="1053" height="1385" frameX="-142" frameY="-202" frameWidth="2607" frameHeight="1788" />
+  <SubTexture name="darnell-alts right0002" x="6805" y="2" width="870" height="1443" frameX="22" frameY="-192" frameWidth="2607" frameHeight="1788" />
+</TextureAtlas>

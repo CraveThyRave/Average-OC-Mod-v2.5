@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="christmas-hats.png">
+<SubTexture name="christmas-hats elf-hat-normalfah0000" x="0" y="0" width="526" height="420" frameX="0" frameY="0" frameWidth="526" frameHeight="420" />
+<SubTexture name="christmas-hats elf-hat-normalfah0001" x="526" y="0" width="526" height="420" frameX="0" frameY="0" frameWidth="526" frameHeight="420" />
+<SubTexture name="christmas-hats santahat-normal-fah0000" x="0" y="420" width="494" height="420" frameX="0" frameY="0" frameWidth="494" frameHeight="420" />
+<SubTexture name="christmas-hats santahat-normal-fah0001" x="494" y="420" width="494" height="420" frameX="0" frameY="0" frameWidth="494" frameHeight="420" />
+<SubTexture name="christmas-hats hat1-normal0000" x="1052" y="514" width="338" height="249" frameX="0" frameY="0" frameWidth="338" frameHeight="249" />
+<SubTexture name="christmas-hats normal-hat20000" x="794" y="840" width="343" height="243" frameX="0" frameY="0" frameWidth="343" frameHeight="243" />
+<SubTexture name="christmas-hats hat2-senpai0000" x="0" y="840" width="397" height="243" frameX="0" frameY="0" frameWidth="397" frameHeight="246" />
+<SubTexture name="christmas-hats hat2-senpai0001" x="397" y="840" width="397" height="243" frameX="0" frameY="0" frameWidth="397" frameHeight="246" />
+<SubTexture name="christmas-hats hat1-senpai0000" x="1052" y="0" width="356" height="257" frameX="0" frameY="0" frameWidth="403" frameHeight="257" />
+<SubTexture name="christmas-hats hat1-senpai0001" x="1052" y="257" width="356" height="257" frameX="0" frameY="0" frameWidth="403" frameHeight="257" />
+</TextureAtlas>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="spaghetti-car.png">
+<SubTexture name="spaghetti-car idle0000" x="0" y="0" width="414" height="342" frameX="0" frameY="0" frameWidth="414" frameHeight="383" />
+<SubTexture name="spaghetti-car idle0001" x="414" y="0" width="289" height="342" frameX="0" frameY="0" frameWidth="414" frameHeight="383" />
+</TextureAtlas>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fah-jump.png">
+<SubTexture name="fah-jump idle0000" x="0" y="0" width="271" height="420" frameX="0" frameY="0" frameWidth="271" frameHeight="420" />
+<SubTexture name="fah-jump idle0001" x="271" y="0" width="271" height="420" frameX="0" frameY="0" frameWidth="271" frameHeight="420" />
+</TextureAtlas>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="small-getti.png">
+  <SubTexture name="small-getti idle0000" x="172" y="143" width="431" height="545" frameX="-296" frameY="-143" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti idle0001" x="1090" y="161" width="514" height="524" frameX="-236" frameY="-161" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti idle0002" x="71" y="916" width="562" height="491" frameX="-195" frameY="-190" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti idle0003" x="1146" y="827" width="486" height="605" frameX="-292" frameY="-101" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti up0000" x="2053" y="0" width="549" height="726" frameX="-221" frameY="0" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti up0001" x="2044" y="753" width="567" height="699" frameX="-212" frameY="-27" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti down0000" x="60" y="1752" width="607" height="411" frameX="-184" frameY="-300" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti down0001" x="1041" y="1709" width="631" height="460" frameX="-187" frameY="-257" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti left0000" x="1832" y="1648" width="785" height="496" frameX="0" frameY="-196" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti left0001" x="0" y="2408" width="626" height="457" frameX="-124" frameY="-230" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti right0000" x="1203" y="2404" width="629" height="471" frameX="-349" frameY="-226" frameWidth="1102" frameHeight="726" />
+  <SubTexture name="small-getti right0001" x="2172" y="2384" width="552" height="491" frameX="-340" frameY="-206" frameWidth="1102" frameHeight="726" />
+</TextureAtlas>

@@ -1,0 +1,23 @@
+{
+	"song": {
+		"speed": 1,
+		"stage": "week0",
+		"player1": "fah-playable",
+		"player2": "fah-playable",
+		"enabledMechanics": [],
+		"events": [],
+		"hudProfile": "fah",
+		"notes": [],
+		"splashSkin": "Hud/aom-notesplash",
+		"validScore": false,
+		"gfVersion": "gf",
+		"bpm": 180,
+		"arrowSkin": "",
+		"needsVoices": true,
+		"countdownMode": "normal",
+		"gfStrumline": false,
+		"gameOverStyle": "normal",
+		"gfStrumlineVisibleFromStart": false,
+		"song": "playin"
+	}
+}
