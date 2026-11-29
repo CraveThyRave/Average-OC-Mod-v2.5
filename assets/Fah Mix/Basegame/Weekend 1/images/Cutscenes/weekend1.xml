@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="cutscene.png">
+<SubTexture name="cutscene house0000" x="0" y="1898" width="939" height="684" frameX="-25" frameY="-63" frameWidth="964" frameHeight="776" />
+<SubTexture name="cutscene house0001" x="2341" y="0" width="912" height="720" frameX="-32" frameY="-56" frameWidth="964" frameHeight="776" />
+<SubTexture name="cutscene fah-small0000" x="2754" y="720" width="417" height="364" frameX="-8" frameY="-25" frameWidth="441" frameHeight="392" />
+<SubTexture name="cutscene fah-small0001" x="2341" y="720" width="413" height="365" frameX="-9" frameY="-21" frameWidth="441" frameHeight="392" />
+<SubTexture name="cutscene darnell-small0000" x="2341" y="1085" width="417" height="360" frameX="-12" frameY="-5" frameWidth="437" frameHeight="394" />
+<SubTexture name="cutscene darnell-small0001" x="2758" y="1085" width="413" height="360" frameX="-18" frameY="-5" frameWidth="437" frameHeight="394" />
+<SubTexture name="cutscene darnell-big0000" x="1179" y="0" width="1162" height="1066" frameX="-32" frameY="-59" frameWidth="1206" frameHeight="1165" />
+<SubTexture name="cutscene darnell-big0001" x="0" y="0" width="1179" height="1071" frameX="-16" frameY="-57" frameWidth="1206" frameHeight="1165" />
+<SubTexture name="cutscene fah-big0000" x="0" y="1071" width="891" height="827" frameX="-101" frameY="-31" frameWidth="1009" frameHeight="858" />
+<SubTexture name="cutscene fah-big0001" x="891" y="1071" width="884" height="818" frameX="-109" frameY="-36" frameWidth="1009" frameHeight="858" />
+</TextureAtlas>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fah-car.png">
+  <SubTexture name="fah-car down0000" x="187" y="118" width="363" height="237" frameX="-249" frameY="-186" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car down0001" x="1024" y="92" width="347" height="233" frameX="-255" frameY="-160" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car down0002" x="220" y="513" width="290" height="290" frameX="-282" frameY="-129" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car right0000" x="1172" y="461" width="274" height="336" frameX="-403" frameY="-77" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car right0001" x="289" y="979" width="293" height="248" frameX="-351" frameY="-143" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car right0002" x="1077" y="941" width="277" height="290" frameX="-308" frameY="-105" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car left0000" x="1743" y="0" width="283" height="366" frameX="-143" frameY="-68" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car left0001" x="1794" y="528" width="288" height="276" frameX="-194" frameY="-144" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car left0002" x="1858" y="906" width="260" height="322" frameX="-258" frameY="-70" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car up0000" x="202" y="1290" width="317" height="301" frameX="-264" frameY="-2" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car up0001" x="1052" y="1354" width="275" height="296" frameX="-283" frameY="-66" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car up0002" x="1899" y="1386" width="258" height="292" frameX="-299" frameY="-98" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car right-alt0000" x="475" y="1777" width="280" height="380" frameX="-537" frameY="-37" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car right-alt0001" x="1240" y="1811" width="258" height="340" frameX="-471" frameY="-71" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car right-alt0002" x="1950" y="1821" width="285" height="321" frameX="-350" frameY="-81" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car down-alt0000" x="2712" y="156" width="299" height="205" frameX="-281" frameY="-224" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car down-alt0001" x="2689" y="551" width="348" height="241" frameX="-258" frameY="-167" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car down-alt0002" x="2680" y="909" width="339" height="328" frameX="-249" frameY="-73" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car up-alt0000" x="2705" y="1288" width="314" height="273" frameX="-274" frameY="0" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car up-alt0001" x="2687" y="1799" width="353" height="257" frameX="-256" frameY="-59" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car up-alt0002" x="189" y="2302" width="347" height="246" frameX="-251" frameY="-110" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car left-alt0000" x="769" y="2235" width="355" height="392" frameX="0" frameY="-43" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car left-alt0001" x="1699" y="2237" width="296" height="392" frameX="-99" frameY="-45" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car left-alt0002" x="2649" y="2265" width="283" height="336" frameX="-218" frameY="-73" frameWidth="893" frameHeight="520" />
+  <SubTexture name="fah-car idle0000" x="0" y="2670" width="271" height="333" frameX="-62" frameY="-74" frameWidth="444" frameHeight="493" />
+  <SubTexture name="fah-car idle0001" x="385" y="2667" width="273" height="330" frameX="-65" frameY="-71" frameWidth="444" frameHeight="493" />
+</TextureAtlas>

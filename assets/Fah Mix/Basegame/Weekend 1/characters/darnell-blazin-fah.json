@@ -1,0 +1,278 @@
+{
+	"healthbar_colors": [
+		88,
+		37,
+		163
+	],
+	"icon_hud": "Auto",
+	"icon_settings": {
+		"animations": [
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "idle0000",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "idle0001",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "idle0002",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					}
+				],
+				"name": "idle",
+				"offset": {
+					"x": 0,
+					"y": 0
+				},
+				"scale": 1
+			},
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "win0000",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "win0001",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "win0002",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					}
+				],
+				"name": "win",
+				"offset": {
+					"x": 0,
+					"y": 0
+				},
+				"scale": 1
+			},
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "lose0000",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "lose0001",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "lose0002",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					}
+				],
+				"name": "lose",
+				"offset": {
+					"x": -4,
+					"y": 0
+				},
+				"scale": 1
+			}
+		],
+		"preview": {
+			"alignToBar": true,
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 0.55
+		},
+		"name": "darnell-fah",
+		"offset": {
+			"x": -1,
+			"y": 0
+		}
+	},
+	"position": [
+		220,
+		490
+	],
+	"scale": 1,
+	"no_antialiasing": false,
+	"camera_position": [
+		120,
+		-180
+	],
+	"image": "Characters/darnell-blazin-fah",
+	"sing_duration": 4,
+	"healthicon": "darnell-fah",
+	"flip_x": false,
+	"extra_images": [],
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				164,
+				112
+			],
+			"anim": "idle",
+			"fps": 8,
+			"name": "darnell-blazin-fah idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				120,
+				186
+			],
+			"anim": "singRIGHT",
+			"fps": 18,
+			"name": "darnell-blazin-fah left",
+			"indices": [
+				0,
+				1,
+				2
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				78,
+				289
+			],
+			"anim": "singUP",
+			"fps": 18,
+			"name": "darnell-blazin-fah up",
+			"indices": [
+				0,
+				1,
+				2
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				2,
+				138
+			],
+			"anim": "singDOWN",
+			"fps": 18,
+			"name": "darnell-blazin-fah down",
+			"indices": [
+				0,
+				1,
+				2
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				21,
+				253
+			],
+			"anim": "singLEFT",
+			"fps": 18,
+			"name": "darnell-blazin-fah right",
+			"indices": [
+				0,
+				1,
+				2
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				21,
+				253
+			],
+			"anim": "singLEFT-alt",
+			"fps": 18,
+			"name": "darnell-alts right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-28,
+				78
+			],
+			"anim": "singDOWN-alt",
+			"fps": 18,
+			"name": "darnell-alts down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				78,
+				149
+			],
+			"anim": "singUP-alt",
+			"fps": 18,
+			"name": "darnell-alts up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				76
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 18,
+			"name": "darnell-alts left",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				14,
+				112
+			],
+			"anim": "idle-alt",
+			"fps": 8,
+			"name": "darnell-alts idle",
+			"indices": []
+		}
+	]
+}
