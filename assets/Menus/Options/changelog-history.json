@@ -18,5 +18,9 @@
   {
     "version": "2.5.54",
     "notes": "2.5 - Weekend1 and Spaghetti \nAdded 2Hot [FAH MIX], Addition\nAdded Playin' [FAH MIX], Addition\nAdded spaghetti [FAH MIX], Addition\nAdded christmas theme, Addition\nAdded 2 completion achievements, Addition\nAdded 1 achievement, Addition\nChanged the color of multiple overlays, Adjustment\nChanged all of the Fah Mix Menu Text, Adjustment\nMade strums scale up on note hit, Adjustment\nChanged all Fah Mix discord RPC images, Adjustment"
+  },
+  {
+    "version": "2.5.55",
+    "notes": "2.5 - Quick Hottie After\nTried to fix framedrops on pause and gameover, Bugfix"
   }
 ]
