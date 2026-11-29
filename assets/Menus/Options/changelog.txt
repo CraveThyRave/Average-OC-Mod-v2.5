@@ -1,11 +1,2 @@
-2.5 - Weekend1 and Spaghetti 
-Added 2Hot [FAH MIX], Addition
-Added Playin' [FAH MIX], Addition
-Added spaghetti [FAH MIX], Addition
-Added christmas theme, Addition
-Added 2 completion achievements, Addition
-Added 1 achievement, Addition
-Changed the color of multiple overlays, Adjustment
-Changed all of the Fah Mix Menu Text, Adjustment
-Made strums scale up on note hit, Adjustment
-Changed all Fah Mix discord RPC images, Adjustment 
+2.5 - Quick Hottie After
+Tried to fix framedrops on pause and gameover, Bugfix
