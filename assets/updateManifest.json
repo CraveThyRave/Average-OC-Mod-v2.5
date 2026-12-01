@@ -1,18 +1,26 @@
 {
   "format": 2,
-  "version": "2.5.56",
-  "baseVersion": "2.5.55",
+  "version": "2.5.57",
+  "baseVersion": "2.5.56",
   "files": [
     {
-      "path": "assets/Menus/Extras/Music Player/Covers/spaghetti.png",
-      "size": 144192,
-      "sha256": "055927694018ed06995d334872824ada345b523df7aca305fe4c88517e0fd602",
-      "change": "added"
+      "path": "assets/Menus/Options/changelog-history.json",
+      "size": 6876,
+      "sha256": "9879ad654e767ae04c72ba5da567cde8cbea6aca4bf68fff1a3bb5d73bbb3c49",
+      "textSha256": "9879ad654e767ae04c72ba5da567cde8cbea6aca4bf68fff1a3bb5d73bbb3c49",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Menus/Options/changelog.txt",
+      "size": 301,
+      "sha256": "bab6966cfc15f44fb12fbe54b0a8031193ce3e1e33b0637f1b0e26e82e0e498d",
+      "textSha256": "bab6966cfc15f44fb12fbe54b0a8031193ce3e1e33b0637f1b0e26e82e0e498d",
+      "change": "changed"
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 61787136,
-      "sha256": "85947b684672af559f9f05252a8984bb81d1c93c32537d1b501ac1932e3898ed",
+      "size": 61838336,
+      "sha256": "f0a774f816c7625111fc140ea9d76f75b24b800a044d11031513207129649659",
       "change": "changed"
     }
   ],

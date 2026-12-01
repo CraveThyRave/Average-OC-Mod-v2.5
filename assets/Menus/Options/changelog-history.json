@@ -22,5 +22,9 @@
   {
     "version": "2.5.55",
     "notes": "2.5 - Quick Hottie After\nTried to fix framedrops on pause and gameover, Bugfix"
+  },
+  {
+    "version": "2.5.57",
+    "notes": "2.5 - Silly 100% Hotfix\nfixed nola of the moth quests, Bugfix\ntried to fix what the fah mirror mode, Bugfix\nfixed timebar in skyline in middlescroll, Bugfix\nfixed skyline usingthe wrong gameover song, Bugfix\nfixed more downscroll icons, Bugfix\nAdded a key presser indicator for mousewheel in spaghetti"
   }
 ]
