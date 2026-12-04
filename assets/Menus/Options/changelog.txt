@@ -1,7 +1,2 @@
-2.5 - Silly 100% Hotfix
-fixed nola of the moth quests, Bugfix
-tried to fix what the fah mirror mode, Bugfix
-fixed timebar in skyline in middlescroll, Bugfix
-fixed skyline usingthe wrong gameover song, Bugfix
-fixed more downscroll icons, Bugfix
-Added a key presser indicator for mousewheel in spaghetti
+2.5 - You like hotfixes? I do
+Fixed layering issues with week5 walkers, bugfix
