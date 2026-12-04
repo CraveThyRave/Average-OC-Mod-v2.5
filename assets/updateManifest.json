@@ -1,26 +1,39 @@
 {
   "format": 2,
-  "version": "2.5.57",
-  "baseVersion": "2.5.56",
+  "version": "2.5.58",
+  "baseVersion": "2.5.57",
   "files": [
     {
+      "path": "assets/Fah Mix/Basegame/Common/shaders/motion-note.frag",
+      "size": 1722,
+      "sha256": "abfa0958fe053e052aaf2d285a7cbdf8025dba744472570c1357eb9379e9e841",
+      "textSha256": "43350dfc79355b765efc151898092528e989ff6ac16c5e282217c5b8396c628d",
+      "change": "added"
+    },
+    {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 6876,
-      "sha256": "9879ad654e767ae04c72ba5da567cde8cbea6aca4bf68fff1a3bb5d73bbb3c49",
-      "textSha256": "9879ad654e767ae04c72ba5da567cde8cbea6aca4bf68fff1a3bb5d73bbb3c49",
+      "size": 7005,
+      "sha256": "ae2241cc4c7f3d18e2448a4ed616dfb48c03852be937cd5083e8090d17de6732",
+      "textSha256": "ae2241cc4c7f3d18e2448a4ed616dfb48c03852be937cd5083e8090d17de6732",
       "change": "changed"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 301,
-      "sha256": "bab6966cfc15f44fb12fbe54b0a8031193ce3e1e33b0637f1b0e26e82e0e498d",
-      "textSha256": "bab6966cfc15f44fb12fbe54b0a8031193ce3e1e33b0637f1b0e26e82e0e498d",
+      "size": 78,
+      "sha256": "2ef9257448c5cf71957076e060c5f3b9bbeecb86a3474e8f0b10e1066bff0982",
+      "textSha256": "2ef9257448c5cf71957076e060c5f3b9bbeecb86a3474e8f0b10e1066bff0982",
       "change": "changed"
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 61838336,
-      "sha256": "f0a774f816c7625111fc140ea9d76f75b24b800a044d11031513207129649659",
+      "size": 62214656,
+      "sha256": "21246c78a27bb9ab9600f1b5e568d153d8ae780e2ca5c7c7d7f199f39255b877",
+      "change": "changed"
+    },
+    {
+      "path": "plugins/plugins.dat",
+      "size": 254197,
+      "sha256": "029198ea46aa051a907aa985d1a1b1e3c3f3d164350e76dc7b17e63c39204670",
       "change": "changed"
     }
   ],
