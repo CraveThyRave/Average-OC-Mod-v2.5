@@ -1,62 +1,28 @@
 {
   "format": 2,
-  "version": "2.5.59",
-  "baseVersion": "2.5.58",
+  "version": "2.5.60",
+  "baseVersion": "2.5.59",
   "files": [
     {
-      "path": "assets/Fah Mix/Pasta Bundle/images/presentation/achievements/FC/Pasta.png",
-      "size": 17643,
-      "sha256": "9d98f0abe051ac394a52088fa2a1a2c796f91cca1c6a12c7142f175bd67189d1",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Pasta Bundle/images/presentation/achievements/normal/Pasta.png",
-      "size": 9925,
-      "sha256": "7ad9d27319fcc387abf1b8f1951ba737c44bbd34698bce9a667968e313eab843",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Menus/Extras/Credits/Socials/social-gamebanana.png",
-      "size": 23450,
-      "sha256": "e713e39e06c6d4a7ae4a0754d28a6e25e155b98bd02a4b1b3387826418e9ddf3",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Main Menu/News/Song Icons/militus.png",
-      "size": 29740,
-      "sha256": "8114282d710f4fb8772f231342755edb090582993baf41717f72297060308887",
-      "change": "added"
-    },
-    {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 8085,
-      "sha256": "678c33e2a055a190b31ac56fa581b05c66390183e53192735f9550f5566d1ebe",
-      "textSha256": "678c33e2a055a190b31ac56fa581b05c66390183e53192735f9550f5566d1ebe",
+      "size": 8215,
+      "sha256": "44e4727874b65ebdf1299ef1a03f92f45b0be0a87b973cb886aac10cae72400e",
+      "textSha256": "44e4727874b65ebdf1299ef1a03f92f45b0be0a87b973cb886aac10cae72400e",
       "change": "changed"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 1010,
-      "sha256": "66861d142f19b67ee1ded0f9d12d8ad0b00ebf57f14f1d973af388734559c360",
-      "textSha256": "66861d142f19b67ee1ded0f9d12d8ad0b00ebf57f14f1d973af388734559c360",
+      "size": 79,
+      "sha256": "e69046ed8ae150fb440ecf692b67fcaad52c735e5b33510ac43e716e62a6dec4",
+      "textSha256": "e69046ed8ae150fb440ecf692b67fcaad52c735e5b33510ac43e716e62a6dec4",
       "change": "changed"
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 62342656,
-      "sha256": "7fc601224f49a088357e565f66ce02bbea701fac45d949657ac129b5734d210c",
-      "change": "changed"
-    },
-    {
-      "path": "plugins/plugins.dat",
-      "size": 254197,
-      "sha256": "e2bbd492605a1105bf55ee0c1b4a4da92bb431b5d44e4dde878c62fd65b384bc",
+      "size": 62393856,
+      "sha256": "9e5676fd66004ddc1048746cc11882d98a6721c80336ead2fc718d259dbc15bf",
       "change": "changed"
     }
   ],
-  "delete": [
-    "assets/Menus/Extras/Gallery/Art/Fah Mix Portraits/week5-winter-horrorland.png",
-    "assets/Menus/Song Selection/Fah Mix/Song Names/winter-horrorland.png",
-    "assets/Menus/Song Selection/Fah Mix/Song Portraits/winter-horrorland.png"
-  ]
+  "delete": []
 }
