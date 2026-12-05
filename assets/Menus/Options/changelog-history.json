@@ -34,5 +34,9 @@
   {
     "version": "2.5.59",
     "notes": "2.5 - Do hotfixes ever end?\n- fixed some achievements being rewarded at the wrong points, Bugfix\n- changed tutorial arrows to be theme colored, Addition\n- changed \"they call me kris\" achievement to be less obscuring, Adjustment\n- made fah mix mechanic tutorials on by default, Tweak\n- changed up week4 background significantly, Addition\n- changed the audio knob, thing, Overhaul\n- messed with week6 audio mixer things, Bugfix\n- fixed steve click priority, Bugfix\n- changed week7 scoretext color, Bugfix\n- changed fall weight for stress in downscroll, Bugfix\n- moved combo counter around in stress downscroll, Bugfix\n- tried to fix some sprites looking blurry, Bugfix\n- messed with weekend1 middlescroll distractions slightly, Tweak\n- tried to fix lit-up readability in full week, Tweak\n- changed out completion achievement icons for Spaghetti, Overhaul\n- Messed with some indicators for certain things, Bugfix\n- Added Spaghetti to the new button, Addition\n- Added GameBanana credits to the mod itself, Addition"
+  },
+  {
+    "version": "2.5.60",
+    "notes": "2.5 - I can never do anything right\n- fixed like one issue with the last patch."
   }
 ]
