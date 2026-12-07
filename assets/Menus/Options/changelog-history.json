@@ -38,5 +38,9 @@
   {
     "version": "2.5.60",
     "notes": "2.5 - I can never do anything right\n- fixed like one issue with the last patch."
+  },
+  {
+    "version": "2.5.62",
+    "notes": "2.5 - When do these stop?\n- Fixed an issue with the scoretxt in main freeplay songs, Bugfix\n- Changed how \"Accomplishment\" scores are displayed, Addition\n- Fixed an issue with movement indicators in the void, Bugfix\n- Changed how song buttons in Fah Mix and their respective scores are displayed, Overhaul\n- Changed how Ghost Tapping is handled, Overhaul\n- Added Militus shop tour, Addition\n- Added slight HUD flash to Week2 HUD during thunder, Addition"
   }
 ]

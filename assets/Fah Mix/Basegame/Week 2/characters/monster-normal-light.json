@@ -197,7 +197,7 @@
 				-35
 			],
 			"anim": "tp",
-			"fps": 10,
+			"fps": 16,
 			"name": "monster-normal-light tp",
 			"indices": [
 				0,
@@ -229,7 +229,7 @@
 				-35
 			],
 			"anim": "tp-in",
-			"fps": 12,
+			"fps": 16,
 			"name": "monster-normal-light tp",
 			"indices": [
 				4,

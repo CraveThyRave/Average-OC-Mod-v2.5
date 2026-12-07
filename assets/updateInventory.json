@@ -1,5 +1,5 @@
 {
-  "version": "2.5.61",
+  "version": "2.5.62",
   "files": [
     {
       "path": ".gitattributes",
@@ -101,6 +101,28 @@
       "textSha256": "854d8accec3c523429042895daac0934d0f0866a8b183e667074c5ae5504e7c4"
     },
     {
+      "path": "assets/Fah Mix/Basegame/Common/images/Hud/blink-notes.png",
+      "size": 375740,
+      "sha256": "68ffd26d185396f1eab05cbc9626ddfbe533b5c913d17859b3ea7773d44c22f4"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Hud/blink-notes.xml",
+      "size": 3427,
+      "sha256": "ac4972db7e578f8e163246e9fb3212eea0517e096b7b5d83dac156c3962830c9",
+      "textSha256": "ca7fcdd5d604f133d6b67c0e091b5139998af60eac40c6c05a7ab4e1ead4bf9a"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Hud/burst-notes.png",
+      "size": 228235,
+      "sha256": "27426aed2ae759feedbb30f15bc73d3c4228d741839371ab6a3701c411e7ee08"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Hud/burst-notes.xml",
+      "size": 1685,
+      "sha256": "b820ce7e6bfdafed55214f1674a854519c0f0b2eaa09a3147dd84897fc95ff60",
+      "textSha256": "1b288090e5f43d98e4e2042c7ed30032673d62ff48ca40e6972b2d05221bdd06"
+    },
+    {
       "path": "assets/Fah Mix/Basegame/Common/images/Hud/fah-drop-confirms.png",
       "size": 1343952,
       "sha256": "e2631ba543bdf8a39fe296a796f32ef46bb8bc7367c83293982d0e69a56f9b8d"
@@ -143,6 +165,17 @@
       "size": 2452,
       "sha256": "c9302ca71c77d301d441b40b5c224e8c328285f6a55ac218bbc77264a4bd6754",
       "textSha256": "9c0dfe6ebd9910899272deb802e4cd23e806928830fe6439fbfa197b2af81c92"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Hud/fall-back-notes.png",
+      "size": 192171,
+      "sha256": "4c7167dee6d46e3d6ad57033b24ae6a6247ebb2e73719337b9f8c5193cc843bf"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Hud/fall-back-notes.xml",
+      "size": 1689,
+      "sha256": "026b0629a1f2ea1156e5cff6b40a02fa1cf362f280b5557adcc494aa5b5919a5",
+      "textSha256": "59869ede198bc5c141cbd7d1bac72d468c0aced794f66b1aff35ea718c44242c"
     },
     {
       "path": "assets/Fah Mix/Basegame/Common/images/Hud/font/fah-boil.png",
@@ -674,14 +707,14 @@
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-hall-light.json",
       "size": 3625,
-      "sha256": "4ebfcd0e47903a6e8d013f9c5f3f31af26c4f2a68cbb4e3ad27ae5f8686a9969",
-      "textSha256": "6c9a38004d0653bc54cb81ed4fa65036ea4ca888937e2a78e4533aadccc1fb00"
+      "sha256": "24d1f921692037b263fdbbbe85d6ec8367601e6939b0bb4455f63c228b34a15e",
+      "textSha256": "fd1f9782f050670286ca905a90011f8f8fc17a5b3e3257ce9aa4eec369849538"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-hall.json",
       "size": 3897,
-      "sha256": "bf3ef646eaf7a0e4b068a608f24a327137b2efacc118cb64c399c29f0b9dafb0",
-      "textSha256": "dc47bf98e15a4c8883868d95f327ced1e6671e22ed2fbda64488dc29f73956c9"
+      "sha256": "fc015264669fe2370ca0d7455b1c506abf11cb6e430f7be810f2d4f0685de137",
+      "textSha256": "08596496b5077c881bf6bb41d0ca21d142301871029462a5b549533b3076a5c3"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-kind.json",
@@ -698,38 +731,38 @@
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-normal-light.json",
       "size": 3227,
-      "sha256": "bfc7878054bd43e181722e58d6361dbdb0b556dd7e9dff25bc1297c474b9abd7",
-      "textSha256": "347f6d0f9efd4ca36402cb634af2aed71c3a4030d7bfb912eb84f6d77f4c9c08"
+      "sha256": "5a28fa7635ac08f61c70e2e5651d3f86cf570c75f76493de4ee13772be39e396",
+      "textSha256": "576501178afbf8bbff26ea5baf80bfbde2197ec4976f98f172e4decec26c3af3"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-normal.json",
       "size": 3149,
-      "sha256": "39b502a8acb8d8824919b4d23fb2599f70c19adc10583ec793c87713c4a62a48",
-      "textSha256": "0ee035ae5fa62195abd1daf37dc4b89f19ca1a38596fb4f2cc733477df1adc97"
+      "sha256": "69dda3d2fe8bb6a3e3a58d1e88a7c6862929dd1b0cc5afb24f012c808a963beb",
+      "textSha256": "36e3e145c0bfe5d3d6e827638982ab072b2a6519fdc0f5c8ede3e54088bd3043"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-right-light.json",
       "size": 3648,
-      "sha256": "41bcc5d4802c1ad8b0c780a1efc9ccae9495a211868f40553896c0af20d506ef",
-      "textSha256": "9f123e91a84936fbe2e7137bbb5857bf2c510689d4a85abef577d55317283f05"
+      "sha256": "af81ea5ba4b02605c3139db765357ee192627ad8ac018982f7f4cc52ea598b4c",
+      "textSha256": "93c2777657a94891b2b33ca31cbbb0114a45b483495586e521c6f6b6e56443ba"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-right.json",
       "size": 3920,
-      "sha256": "44a724b4e34ccafe772565af3f942c37832c73bd3fef644a5d765e23ff25064e",
-      "textSha256": "0eca952c2b3c80ba5fa0e4aa7b242760bf4bc24002736270abe4c673305c77cd"
+      "sha256": "ffa456db81c2342101f58d75fc8bbdaca92562a0f4c66c4019d528104eb3d01b",
+      "textSha256": "0a2e0ad6bcf5ee13284e024b5954a84788b97fd41453a7f5df6540a094a2a782"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-window-light.json",
       "size": 3625,
-      "sha256": "448da53426eff7abef92a3a0712a2e6fc58a374f19d9fd6b5b043631a682b355",
-      "textSha256": "0cd67cd1a0246f96a7153ece3b187012066cea8e04e48a5fbfd8d89ab588174a"
+      "sha256": "5baed1e41b11e6584ba9ff77d2569b165d628107ca8bf74e2240b478caac2a04",
+      "textSha256": "1b9d4e0a3cd19cd263c77bd520f0eeeadeec1261366f936f1472a2cfb1c00215"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-window.json",
-      "size": 2931,
-      "sha256": "e8383d727280aa1f141536acdeb45da785ae246d2b982517bef3f2863fd31826",
-      "textSha256": "e8383d727280aa1f141536acdeb45da785ae246d2b982517bef3f2863fd31826"
+      "size": 3172,
+      "sha256": "aa08fccc7852014bb0f4ab3d59c3e749e1dbe614c343f547b57e339c10f5a932",
+      "textSha256": "19103dd1d96b0e53eeb459eb8153f31fbeb5b6509642ab8d748969b1c5ebf99e"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/spookykids-fah.json",
@@ -12166,15 +12199,15 @@
     },
     {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 8215,
-      "sha256": "44e4727874b65ebdf1299ef1a03f92f45b0be0a87b973cb886aac10cae72400e",
-      "textSha256": "44e4727874b65ebdf1299ef1a03f92f45b0be0a87b973cb886aac10cae72400e"
+      "size": 8727,
+      "sha256": "c173753f901007a9173984ac42c8abca5d8265955101926c4711d1fa035b108e",
+      "textSha256": "c173753f901007a9173984ac42c8abca5d8265955101926c4711d1fa035b108e"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 79,
-      "sha256": "e69046ed8ae150fb440ecf692b67fcaad52c735e5b33510ac43e716e62a6dec4",
-      "textSha256": "e69046ed8ae150fb440ecf692b67fcaad52c735e5b33510ac43e716e62a6dec4"
+      "size": 453,
+      "sha256": "7e7c8633c3350422abf0eb90d321dde2d1cb03abbba2f476608c8dbca6ed37f4",
+      "textSha256": "7e7c8633c3350422abf0eb90d321dde2d1cb03abbba2f476608c8dbca6ed37f4"
     },
     {
       "path": "assets/Menus/Options/images/checkboxanim.png",
@@ -12696,6 +12729,66 @@
       "path": "assets/Menus/Song Selection/Freeplay/music/FreakyMenu-Free.ogg",
       "size": 5954342,
       "sha256": "3fb7a6475127044d95578694171a3e57fdd833c2e9709788172bce3f6da68a81"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/EVILSTICKER.png",
+      "size": 11612,
+      "sha256": "083f8bb0401530b8cc41accf8e5e3a0ecb86fc10e39d7009743dbef3225f8c75"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/FC.png",
+      "size": 21671,
+      "sha256": "c7e0685eb4ae74599cd31274bfc0bcb2bc64ee01bb8012467135037c3d06e36b"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/FCFAH.png",
+      "size": 21471,
+      "sha256": "f897097e10fbd4b118d9074dfa1d61a80c71d99452bd998776ab060cf541d0a0"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/FCMIRROR.png",
+      "size": 25933,
+      "sha256": "f373542eb4f45a0500fe51f3082c33d6d8bd6a8f3a4d269d00aabbc9e73bd19c"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/GFC.png",
+      "size": 25267,
+      "sha256": "cec4c287d235de156603d472708fd6385b663e843e8ab97ef3160e9c5429d917"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/GFCFAH.png",
+      "size": 24321,
+      "sha256": "5ba17f26c4e3f9db810c5135799268d8e0f6fe0071358ef3e13c3fbd56cab6a5"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/GFCMIRROR.png",
+      "size": 27339,
+      "sha256": "9143df09032fbe2aedfb7ed5f72321f7f9f71810bfb4545a09b9ad5a1f624fcb"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/MIL.png",
+      "size": 15443,
+      "sha256": "07476fd751c823e7ccbb8f2f1c04fe380325ac2bda89b39b6b473182cd27949f"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/SFC.png",
+      "size": 25061,
+      "sha256": "d2600207e2ce701ee424e2994c24253ca1760c176b63ec8590b19dc295f0ffdc"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/SFCFAH.png",
+      "size": 22651,
+      "sha256": "936a03e7d01c68cc03ad435cfddb93c851c32139575c5289df50cc344374d50f"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/SFCMIRROR.png",
+      "size": 28889,
+      "sha256": "1c11a27e6ecf26eb69029497bbda9f4958d6331d02ecadc847ec2ce33a6de18d"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/score-stickers/UPGRADEESTICKER.png",
+      "size": 9219,
+      "sha256": "9b6733c65336f344415ebdcff7193aaacdbb76f552d3fcfd6a9ee6c21c2f330d"
     },
     {
       "path": "assets/Menus/Startup/Intro/data/title-layout.json",
@@ -13457,8 +13550,8 @@
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 62479872,
-      "sha256": "8a74efd723867aaf532a5aaec634ebbf40646bdb2f0a03eb0e339e5ef2a518b3"
+      "size": 62407168,
+      "sha256": "cf2cae03917b790f0e7d309763d497bf91a10088f54d65ee138c23d3ddcc4a7a"
     },
     {
       "path": "icon.ico",
@@ -13482,9 +13575,9 @@
     },
     {
       "path": "manifest/default.json",
-      "size": 260506,
-      "sha256": "8f8dfb3b0dd3cf637bde6a0b599ad78f332f01aa45ef60e4f87a88f55523d40c",
-      "textSha256": "8f8dfb3b0dd3cf637bde6a0b599ad78f332f01aa45ef60e4f87a88f55523d40c"
+      "size": 286721,
+      "sha256": "0ecc23c7e4e367d5749464023f37cfdfecf647c6a9299fa9b27062bf6cd64c4a",
+      "textSha256": "0ecc23c7e4e367d5749464023f37cfdfecf647c6a9299fa9b27062bf6cd64c4a"
     },
     {
       "path": "plugins/access/libaccess_attachment_plugin.dll",
