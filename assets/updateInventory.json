@@ -3,8 +3,8 @@
   "files": [
     {
       "path": ".gitattributes",
-      "size": 74,
-      "sha256": "10d0c4cc73b44588ab63707ca0e94d3146cc98e52e2a8c84b22d185483a1f466"
+      "size": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     {
       "path": "assets/Fah Mix/Basegame/Common/characters/fah-playable-gameover.json",
@@ -293,27 +293,6 @@
       "path": "assets/Fah Mix/Basegame/Common/sounds/missfah3.ogg",
       "size": 20741,
       "sha256": "ab074d90a60f68ad04738591664b43a2559cc508285d1808274b0e5ed77258cb"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/playin/data/playin.json",
-      "size": 468,
-      "sha256": "f0d42abc60971227b4531e9d951a2803eddd3c8efea89ed9ca8904c7a86b27a7",
-      "textSha256": "f0d42abc60971227b4531e9d951a2803eddd3c8efea89ed9ca8904c7a86b27a7"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/playin/songs/BF.ogg",
-      "size": 7004308,
-      "sha256": "ca1a2dbfd61b883f752e94484f161c3110fbad87842e51e93741b486931d61ab"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/playin/songs/Dad.ogg",
-      "size": 7004308,
-      "sha256": "ca1a2dbfd61b883f752e94484f161c3110fbad87842e51e93741b486931d61ab"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/playin/songs/Inst.ogg",
-      "size": 7441631,
-      "sha256": "04f7bfa76773f7fed771109fb7cff3c88c32153c2f89f8eafa716b44435eab68"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 0/data/events.json",
@@ -655,9 +634,9 @@
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/fahger-pov-playable.json",
-      "size": 4802,
-      "sha256": "6ee16c0fce27f0bdd1ca30b02b56c3cc3d88fd314d0156838b9c8bca4db7d319",
-      "textSha256": "8a279c7e5ca69bbfb99d19bf08ae1668d6eb04c1a892bfccfb84455e31341198"
+      "size": 4806,
+      "sha256": "f2c4c21e139e9ddab3fddc7415b298ef038a3a2b6934058d4c54dac4dd8ac95d",
+      "textSha256": "9ec610813e45f2328180535823357efb4b88ecc10ba58297820c36f013ba3368"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/fahger-trans-playable-kinda-light.json",
@@ -674,14 +653,14 @@
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-hall-light.json",
       "size": 3625,
-      "sha256": "4ebfcd0e47903a6e8d013f9c5f3f31af26c4f2a68cbb4e3ad27ae5f8686a9969",
-      "textSha256": "6c9a38004d0653bc54cb81ed4fa65036ea4ca888937e2a78e4533aadccc1fb00"
+      "sha256": "24d1f921692037b263fdbbbe85d6ec8367601e6939b0bb4455f63c228b34a15e",
+      "textSha256": "fd1f9782f050670286ca905a90011f8f8fc17a5b3e3257ce9aa4eec369849538"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-hall.json",
       "size": 3897,
-      "sha256": "bf3ef646eaf7a0e4b068a608f24a327137b2efacc118cb64c399c29f0b9dafb0",
-      "textSha256": "dc47bf98e15a4c8883868d95f327ced1e6671e22ed2fbda64488dc29f73956c9"
+      "sha256": "fc015264669fe2370ca0d7455b1c506abf11cb6e430f7be810f2d4f0685de137",
+      "textSha256": "08596496b5077c881bf6bb41d0ca21d142301871029462a5b549533b3076a5c3"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-kind.json",
@@ -691,57 +670,51 @@
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-misc.json",
-      "size": 1890,
-      "sha256": "aee7145934b29aecf17e356f1e3d556a2f8b4e77d4b650238598f3e436e92ffd",
-      "textSha256": "aee7145934b29aecf17e356f1e3d556a2f8b4e77d4b650238598f3e436e92ffd"
+      "size": 2065,
+      "sha256": "7265f3bb1e24cf668c4892f6ac7088c5145bf45872de217728cc8ad33fa21e92",
+      "textSha256": "6fa14d4d6bb106f6161ec3e7afbb12c7d158d542692285041498acea13a47870"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-normal-light.json",
       "size": 3227,
-      "sha256": "bfc7878054bd43e181722e58d6361dbdb0b556dd7e9dff25bc1297c474b9abd7",
-      "textSha256": "347f6d0f9efd4ca36402cb634af2aed71c3a4030d7bfb912eb84f6d77f4c9c08"
+      "sha256": "5a28fa7635ac08f61c70e2e5651d3f86cf570c75f76493de4ee13772be39e396",
+      "textSha256": "576501178afbf8bbff26ea5baf80bfbde2197ec4976f98f172e4decec26c3af3"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-normal.json",
       "size": 3149,
-      "sha256": "39b502a8acb8d8824919b4d23fb2599f70c19adc10583ec793c87713c4a62a48",
-      "textSha256": "0ee035ae5fa62195abd1daf37dc4b89f19ca1a38596fb4f2cc733477df1adc97"
+      "sha256": "69dda3d2fe8bb6a3e3a58d1e88a7c6862929dd1b0cc5afb24f012c808a963beb",
+      "textSha256": "36e3e145c0bfe5d3d6e827638982ab072b2a6519fdc0f5c8ede3e54088bd3043"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-right-light.json",
       "size": 3648,
-      "sha256": "41bcc5d4802c1ad8b0c780a1efc9ccae9495a211868f40553896c0af20d506ef",
-      "textSha256": "9f123e91a84936fbe2e7137bbb5857bf2c510689d4a85abef577d55317283f05"
+      "sha256": "af81ea5ba4b02605c3139db765357ee192627ad8ac018982f7f4cc52ea598b4c",
+      "textSha256": "93c2777657a94891b2b33ca31cbbb0114a45b483495586e521c6f6b6e56443ba"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-right.json",
       "size": 3920,
-      "sha256": "44a724b4e34ccafe772565af3f942c37832c73bd3fef644a5d765e23ff25064e",
-      "textSha256": "0eca952c2b3c80ba5fa0e4aa7b242760bf4bc24002736270abe4c673305c77cd"
+      "sha256": "ffa456db81c2342101f58d75fc8bbdaca92562a0f4c66c4019d528104eb3d01b",
+      "textSha256": "0a2e0ad6bcf5ee13284e024b5954a84788b97fd41453a7f5df6540a094a2a782"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-window-light.json",
       "size": 3625,
-      "sha256": "448da53426eff7abef92a3a0712a2e6fc58a374f19d9fd6b5b043631a682b355",
-      "textSha256": "0cd67cd1a0246f96a7153ece3b187012066cea8e04e48a5fbfd8d89ab588174a"
+      "sha256": "5baed1e41b11e6584ba9ff77d2569b165d628107ca8bf74e2240b478caac2a04",
+      "textSha256": "1b9d4e0a3cd19cd263c77bd520f0eeeadeec1261366f936f1472a2cfb1c00215"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-window.json",
-      "size": 2931,
-      "sha256": "e8383d727280aa1f141536acdeb45da785ae246d2b982517bef3f2863fd31826",
-      "textSha256": "e8383d727280aa1f141536acdeb45da785ae246d2b982517bef3f2863fd31826"
+      "size": 3172,
+      "sha256": "aa08fccc7852014bb0f4ab3d59c3e749e1dbe614c343f547b57e339c10f5a932",
+      "textSha256": "19103dd1d96b0e53eeb459eb8153f31fbeb5b6509642ab8d748969b1c5ebf99e"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/characters/spookykids-fah.json",
       "size": 3338,
       "sha256": "e1e5d45e1dcbbccb395b2c55fc61c34ad2e8c8227d790e4f384a58ace960f794",
       "textSha256": "e1e5d45e1dcbbccb395b2c55fc61c34ad2e8c8227d790e4f384a58ace960f794"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 2/data/monster/modchart.xml",
-      "size": 10097,
-      "sha256": "374de689c8ba606c60ff48caafbf9249359241c96b83fd4c6d48b0b8af0ad88b",
-      "textSha256": "374de689c8ba606c60ff48caafbf9249359241c96b83fd4c6d48b0b8af0ad88b"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/data/monster/monster-lyrics.json",
@@ -751,9 +724,9 @@
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/data/monster/monster.json",
-      "size": 49983,
-      "sha256": "fca20998b170132e61071dffb2f1a1df6cbd5337691ba4d5aaaed4abc156f4e6",
-      "textSha256": "fca20998b170132e61071dffb2f1a1df6cbd5337691ba4d5aaaed4abc156f4e6"
+      "size": 66885,
+      "sha256": "0521a661a5476405f552ad7f503f145641eadf1de14223065b5a8de1dc9e5abb",
+      "textSha256": "0521a661a5476405f552ad7f503f145641eadf1de14223065b5a8de1dc9e5abb"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/data/south/south.json",
@@ -1420,8 +1393,8 @@
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/songs/monster/Dad.ogg",
-      "size": 2603538,
-      "sha256": "eb4a31bfced59adf46dca645e48a872d938ea1dbf0b329e24e3dde6a3b6f942c"
+      "size": 3416609,
+      "sha256": "08a09076029bdeee534a3a5cb5963a3a5e53613d248e4ba6c8812f3c39cda4ec"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 2/songs/monster/Inst.ogg",
@@ -4164,12 +4137,6 @@
       "textSha256": "6b72680660f917ef272ecea8a1d7ec186ace07f3087368499531045281cd2b4e"
     },
     {
-      "path": "assets/Fah Mix/Basegame/Weekend 1/data/playin/modchart.xml",
-      "size": 6574,
-      "sha256": "56b40504137c86b7e4b5818605275ba7d1bb64947ad3f1b78c6698665f5919c4",
-      "textSha256": "56b40504137c86b7e4b5818605275ba7d1bb64947ad3f1b78c6698665f5919c4"
-    },
-    {
       "path": "assets/Fah Mix/Basegame/Weekend 1/data/playin/playin.json",
       "size": 101533,
       "sha256": "e7d3273ae3f93435acd364ef864f5b63279dea7851d0c41a2b542f97c9526a5b",
@@ -4990,21 +4957,21 @@
     },
     {
       "path": "assets/Fah Mix/Pasta Bundle/characters/fah-car.json",
-      "size": 3398,
-      "sha256": "d7b896d663ae6fe923d933a432c8d7e0a4ceb30c79c67abc0235230baf6e36a1",
-      "textSha256": "d7b896d663ae6fe923d933a432c8d7e0a4ceb30c79c67abc0235230baf6e36a1"
+      "size": 2038,
+      "sha256": "15578ac1cfeb6c5120b884c5fb1d92142f8afeddd9a58a912270b90e2c159344",
+      "textSha256": "572e05f18d6acf46bf764ea94ada6b7e5c366b19a77c80ea4f50581d22093651"
     },
     {
       "path": "assets/Fah Mix/Pasta Bundle/characters/fah-jump.json",
-      "size": 2775,
-      "sha256": "da0553d88a9054b08823be872826bf617cd15dc710a2e2e4dc027217e961d146",
-      "textSha256": "da0553d88a9054b08823be872826bf617cd15dc710a2e2e4dc027217e961d146"
+      "size": 1262,
+      "sha256": "3fef8a9ceb5077abd82f26d50418c56e93586d38f5fabcaf0083381e33cb0958",
+      "textSha256": "9db84f0e0c8658efdb96b7bd8656458ef8af488a930e3347bf281cebbf453ece"
     },
     {
       "path": "assets/Fah Mix/Pasta Bundle/characters/small-getti.json",
-      "size": 1655,
-      "sha256": "be38607b24781b7cdbb6174acd44910e56108fa16705ef4464d8d97de30bb7b7",
-      "textSha256": "be38607b24781b7cdbb6174acd44910e56108fa16705ef4464d8d97de30bb7b7"
+      "size": 2093,
+      "sha256": "676e96ae0a79dc1284c0492fc874390270ab8f647a0b8d95b8a43dcee12fc0c0",
+      "textSha256": "89c56cff2f960c418998b15b5c5743ba6f5237de31da91f42633951155660a0a"
     },
     {
       "path": "assets/Fah Mix/Pasta Bundle/characters/spaghetti-chibi.json",
@@ -6725,9 +6692,9 @@
     },
     {
       "path": "assets/Freeplay/Phoenix/data/sunburnt.camera.json",
-      "size": 33699,
-      "sha256": "1363bf8f71ffd1d1fb28320e943df9b3d2e35cb2c756c663ba4fc308463c4081",
-      "textSha256": "1363bf8f71ffd1d1fb28320e943df9b3d2e35cb2c756c663ba4fc308463c4081"
+      "size": 33705,
+      "sha256": "62a23e306b4e315fe70a4b7c68f2e216bd7aa105e98c1e1ddaa5b5d0d67c1ff7",
+      "textSha256": "62a23e306b4e315fe70a4b7c68f2e216bd7aa105e98c1e1ddaa5b5d0d67c1ff7"
     },
     {
       "path": "assets/Freeplay/Phoenix/data/sunburnt.json",
@@ -9499,6 +9466,11 @@
       "sha256": "1a5b8c93fc3effc2645fd5694ba3ec0e3f9fe99f65d0ce65688c1500836026fb"
     },
     {
+      "path": "assets/Menus/Extras/Gallery/Art/Fah Mix Portraits/week5-winter-horrorland.png",
+      "size": 26375,
+      "sha256": "49380cd72f38d3f446a9984de4527d31b0e35f5e6f612d56424dd31ef4095619"
+    },
+    {
       "path": "assets/Menus/Extras/Gallery/Art/Fah Mix Portraits/week5.png",
       "size": 25963,
       "sha256": "398755b38244eea54b7704d411728fb86607014aef8d311f3570e12019cc5d23"
@@ -12165,16 +12137,10 @@
       "sha256": "319a1ceb5196280df107a55a54a67eebf6be62f7f710ee4ad624f6c31ac54c54"
     },
     {
-      "path": "assets/Menus/Options/changelog-history.json",
-      "size": 5296,
-      "sha256": "072251d777248dad1b0aeb128b8d4fb6409afd08759be4252a67ef370772f313",
-      "textSha256": "072251d777248dad1b0aeb128b8d4fb6409afd08759be4252a67ef370772f313"
-    },
-    {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 79,
-      "sha256": "e69046ed8ae150fb440ecf692b67fcaad52c735e5b33510ac43e716e62a6dec4",
-      "textSha256": "e69046ed8ae150fb440ecf692b67fcaad52c735e5b33510ac43e716e62a6dec4"
+      "size": 1089,
+      "sha256": "cd88927723ce5e12881d0e9f2ca98e925af8be01aa436b1ef93daeaebc565af4",
+      "textSha256": "cd88927723ce5e12881d0e9f2ca98e925af8be01aa436b1ef93daeaebc565af4"
     },
     {
       "path": "assets/Menus/Options/images/checkboxanim.png",
@@ -12438,6 +12404,11 @@
       "sha256": "6587a93dffba99908fae8c154988bc7d6ace1cdad80408e91c218ea9913b8609"
     },
     {
+      "path": "assets/Menus/Song Selection/Fah Mix/Song Names/winter-horrorland.png",
+      "size": 81318,
+      "sha256": "c7ef3a55fceac39fed4a399b91482145766efc566559748c6da93387e96af55d"
+    },
+    {
       "path": "assets/Menus/Song Selection/Fah Mix/Song Portraits/2hot.png",
       "size": 134734,
       "sha256": "bdddbd02d4c7a0fa18e43877310ccb08cf91effe18cddd35fdeb11106c789804"
@@ -12576,6 +12547,11 @@
       "path": "assets/Menus/Song Selection/Fah Mix/Song Portraits/undies.png",
       "size": 136806,
       "sha256": "393808929a18ef63ad76f4d03ea62ecb22889fb3a1ad6a6f44cdfafaae4c3b33"
+    },
+    {
+      "path": "assets/Menus/Song Selection/Fah Mix/Song Portraits/winter-horrorland.png",
+      "size": 82271,
+      "sha256": "fba7d420fb024aef28bf135ec0f3c0f24aa97cacafec7f54f933ae7c381e3973"
     },
     {
       "path": "assets/Menus/Song Selection/Fah Mix/Transition/fahmixTransitionHead.png",
@@ -13457,8 +13433,8 @@
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 62479872,
-      "sha256": "8a74efd723867aaf532a5aaec634ebbf40646bdb2f0a03eb0e339e5ef2a518b3"
+      "size": 62254080,
+      "sha256": "fb17df34744e97e84c0b5bd82e06fccfeeb5c16548bd4b334248cd21ef50b7b6"
     },
     {
       "path": "icon.ico",
@@ -13482,9 +13458,9 @@
     },
     {
       "path": "manifest/default.json",
-      "size": 260506,
-      "sha256": "8f8dfb3b0dd3cf637bde6a0b599ad78f332f01aa45ef60e4f87a88f55523d40c",
-      "textSha256": "8f8dfb3b0dd3cf637bde6a0b599ad78f332f01aa45ef60e4f87a88f55523d40c"
+      "size": 286721,
+      "sha256": "0ecc23c7e4e367d5749464023f37cfdfecf647c6a9299fa9b27062bf6cd64c4a",
+      "textSha256": "0ecc23c7e4e367d5749464023f37cfdfecf647c6a9299fa9b27062bf6cd64c4a"
     },
     {
       "path": "plugins/access/libaccess_attachment_plugin.dll",
@@ -14292,6 +14268,11 @@
       "sha256": "43d7bc7dc4e068da2afc1bb2ff0f65bcea2ce2841f2a443cb6306f03bdd7f5cf"
     },
     {
+      "path": "plugins/lua/liblua_plugin.dll",
+      "size": 312339,
+      "sha256": "50b53e5de635e016e31ed99992c43f290272974d88dfbd78d17e52259c64b29f"
+    },
+    {
       "path": "plugins/meta_engine/libfolder_plugin.dll",
       "size": 39955,
       "sha256": "e5ed61eec67ae469c85b67b16b99375ab583bd97c73c4e9cfbfe213f4be86961"
@@ -14443,8 +14424,8 @@
     },
     {
       "path": "plugins/plugins.dat",
-      "size": 254197,
-      "sha256": "e2bbd492605a1105bf55ee0c1b4a4da92bb431b5d44e4dde878c62fd65b384bc"
+      "size": 256718,
+      "sha256": "a8aee0ae215d7312390e832888505f95db5f796b016ddf1284b7654c06f57c3a"
     },
     {
       "path": "plugins/services_discovery/libmediadirs_plugin.dll",
