@@ -1,200 +1,26 @@
 {
   "format": 2,
-  "version": "2.5.62",
-  "baseVersion": "2.5.61",
+  "version": "2.5.63",
+  "baseVersion": "2.5.62",
   "files": [
     {
-      "path": "assets/Fah Mix/Basegame/Common/images/Hud/blink-notes.png",
-      "size": 375740,
-      "sha256": "68ffd26d185396f1eab05cbc9626ddfbe533b5c913d17859b3ea7773d44c22f4",
-      "change": "added"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Common/images/Hud/blink-notes.xml",
-      "size": 3427,
-      "sha256": "ac4972db7e578f8e163246e9fb3212eea0517e096b7b5d83dac156c3962830c9",
-      "textSha256": "ca7fcdd5d604f133d6b67c0e091b5139998af60eac40c6c05a7ab4e1ead4bf9a",
-      "change": "added"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Common/images/Hud/burst-notes.png",
-      "size": 228235,
-      "sha256": "27426aed2ae759feedbb30f15bc73d3c4228d741839371ab6a3701c411e7ee08",
-      "change": "added"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Common/images/Hud/burst-notes.xml",
-      "size": 1685,
-      "sha256": "b820ce7e6bfdafed55214f1674a854519c0f0b2eaa09a3147dd84897fc95ff60",
-      "textSha256": "1b288090e5f43d98e4e2042c7ed30032673d62ff48ca40e6972b2d05221bdd06",
-      "change": "added"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Common/images/Hud/fall-back-notes.png",
-      "size": 192171,
-      "sha256": "4c7167dee6d46e3d6ad57033b24ae6a6247ebb2e73719337b9f8c5193cc843bf",
-      "change": "added"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Common/images/Hud/fall-back-notes.xml",
-      "size": 1689,
-      "sha256": "026b0629a1f2ea1156e5cff6b40a02fa1cf362f280b5557adcc494aa5b5919a5",
-      "textSha256": "59869ede198bc5c141cbd7d1bac72d468c0aced794f66b1aff35ea718c44242c",
-      "change": "added"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-hall-light.json",
-      "size": 3625,
-      "sha256": "24d1f921692037b263fdbbbe85d6ec8367601e6939b0bb4455f63c228b34a15e",
-      "textSha256": "fd1f9782f050670286ca905a90011f8f8fc17a5b3e3257ce9aa4eec369849538",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-hall.json",
-      "size": 3897,
-      "sha256": "fc015264669fe2370ca0d7455b1c506abf11cb6e430f7be810f2d4f0685de137",
-      "textSha256": "08596496b5077c881bf6bb41d0ca21d142301871029462a5b549533b3076a5c3",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-normal-light.json",
-      "size": 3227,
-      "sha256": "5a28fa7635ac08f61c70e2e5651d3f86cf570c75f76493de4ee13772be39e396",
-      "textSha256": "576501178afbf8bbff26ea5baf80bfbde2197ec4976f98f172e4decec26c3af3",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-normal.json",
-      "size": 3149,
-      "sha256": "69dda3d2fe8bb6a3e3a58d1e88a7c6862929dd1b0cc5afb24f012c808a963beb",
-      "textSha256": "36e3e145c0bfe5d3d6e827638982ab072b2a6519fdc0f5c8ede3e54088bd3043",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-right-light.json",
-      "size": 3648,
-      "sha256": "af81ea5ba4b02605c3139db765357ee192627ad8ac018982f7f4cc52ea598b4c",
-      "textSha256": "93c2777657a94891b2b33ca31cbbb0114a45b483495586e521c6f6b6e56443ba",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-right.json",
-      "size": 3920,
-      "sha256": "ffa456db81c2342101f58d75fc8bbdaca92562a0f4c66c4019d528104eb3d01b",
-      "textSha256": "0a2e0ad6bcf5ee13284e024b5954a84788b97fd41453a7f5df6540a094a2a782",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-window-light.json",
-      "size": 3625,
-      "sha256": "5baed1e41b11e6584ba9ff77d2569b165d628107ca8bf74e2240b478caac2a04",
-      "textSha256": "1b9d4e0a3cd19cd263c77bd520f0eeeadeec1261366f936f1472a2cfb1c00215",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 2/characters/monster-window.json",
-      "size": 3172,
-      "sha256": "aa08fccc7852014bb0f4ab3d59c3e749e1dbe614c343f547b57e339c10f5a932",
-      "textSha256": "19103dd1d96b0e53eeb459eb8153f31fbeb5b6509642ab8d748969b1c5ebf99e",
-      "change": "changed"
-    },
-    {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 8727,
-      "sha256": "c173753f901007a9173984ac42c8abca5d8265955101926c4711d1fa035b108e",
-      "textSha256": "c173753f901007a9173984ac42c8abca5d8265955101926c4711d1fa035b108e",
+      "size": 8837,
+      "sha256": "232a9029280ded12b71782aa7bc58beb75b2f3d1c85304670a5435c52dc87376",
+      "textSha256": "232a9029280ded12b71782aa7bc58beb75b2f3d1c85304670a5435c52dc87376",
       "change": "changed"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 453,
-      "sha256": "7e7c8633c3350422abf0eb90d321dde2d1cb03abbba2f476608c8dbca6ed37f4",
-      "textSha256": "7e7c8633c3350422abf0eb90d321dde2d1cb03abbba2f476608c8dbca6ed37f4",
+      "size": 59,
+      "sha256": "4202649ea4f39f8f4123ca394383c2f4db13791eb08436734b41816c8077f7cd",
+      "textSha256": "4202649ea4f39f8f4123ca394383c2f4db13791eb08436734b41816c8077f7cd",
       "change": "changed"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/EVILSTICKER.png",
-      "size": 11612,
-      "sha256": "083f8bb0401530b8cc41accf8e5e3a0ecb86fc10e39d7009743dbef3225f8c75",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/FC.png",
-      "size": 21671,
-      "sha256": "c7e0685eb4ae74599cd31274bfc0bcb2bc64ee01bb8012467135037c3d06e36b",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/FCFAH.png",
-      "size": 21471,
-      "sha256": "f897097e10fbd4b118d9074dfa1d61a80c71d99452bd998776ab060cf541d0a0",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/FCMIRROR.png",
-      "size": 25933,
-      "sha256": "f373542eb4f45a0500fe51f3082c33d6d8bd6a8f3a4d269d00aabbc9e73bd19c",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/GFC.png",
-      "size": 25267,
-      "sha256": "cec4c287d235de156603d472708fd6385b663e843e8ab97ef3160e9c5429d917",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/GFCFAH.png",
-      "size": 24321,
-      "sha256": "5ba17f26c4e3f9db810c5135799268d8e0f6fe0071358ef3e13c3fbd56cab6a5",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/GFCMIRROR.png",
-      "size": 27339,
-      "sha256": "9143df09032fbe2aedfb7ed5f72321f7f9f71810bfb4545a09b9ad5a1f624fcb",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/MIL.png",
-      "size": 15443,
-      "sha256": "07476fd751c823e7ccbb8f2f1c04fe380325ac2bda89b39b6b473182cd27949f",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/SFC.png",
-      "size": 25061,
-      "sha256": "d2600207e2ce701ee424e2994c24253ca1760c176b63ec8590b19dc295f0ffdc",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/SFCFAH.png",
-      "size": 22651,
-      "sha256": "936a03e7d01c68cc03ad435cfddb93c851c32139575c5289df50cc344374d50f",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/SFCMIRROR.png",
-      "size": 28889,
-      "sha256": "1c11a27e6ecf26eb69029497bbda9f4958d6331d02ecadc847ec2ce33a6de18d",
-      "change": "added"
-    },
-    {
-      "path": "assets/Menus/Song Selection/images/score-stickers/UPGRADEESTICKER.png",
-      "size": 9219,
-      "sha256": "9b6733c65336f344415ebdcff7193aaacdbb76f552d3fcfd6a9ee6c21c2f330d",
-      "change": "added"
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 62407168,
-      "sha256": "cf2cae03917b790f0e7d309763d497bf91a10088f54d65ee138c23d3ddcc4a7a",
-      "change": "changed"
-    },
-    {
-      "path": "manifest/default.json",
-      "size": 286721,
-      "sha256": "0ecc23c7e4e367d5749464023f37cfdfecf647c6a9299fa9b27062bf6cd64c4a",
-      "textSha256": "0ecc23c7e4e367d5749464023f37cfdfecf647c6a9299fa9b27062bf6cd64c4a",
+      "size": 62405632,
+      "sha256": "94cef50e25b3bedad2cc0840e31827d9bb50a2ed7faf46be1d572f09c54aa335",
       "change": "changed"
     }
   ],
