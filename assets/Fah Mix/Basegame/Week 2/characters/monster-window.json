@@ -194,7 +194,7 @@
 				-83
 			],
 			"anim": "tp",
-			"fps": 12,
+			"fps": 16,
 			"name": "monster-window tp",
 			"indices": [
 				0,
@@ -226,7 +226,7 @@
 				-76
 			],
 			"anim": "tp-in",
-			"fps": 12,
+			"fps": 16,
 			"name": "monster-window tp",
 			"indices": [
 				4,

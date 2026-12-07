@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="burst-notes.png">
+<SubTexture name="right0000" x="317" y="0" width="139" height="111" frameX="-30" frameY="-34" frameWidth="200" frameHeight="180" />
+<SubTexture name="right0001" x="317" y="111" width="132" height="109" frameX="-32" frameY="-36" frameWidth="200" frameHeight="180" />
+<SubTexture name="right0002" x="0" y="282" width="128" height="107" frameX="-32" frameY="-35" frameWidth="200" frameHeight="180" />
+<SubTexture name="down0000" x="95" y="144" width="101" height="136" frameX="-49" frameY="-22" frameWidth="200" frameHeight="180" />
+<SubTexture name="down0001" x="0" y="144" width="95" height="138" frameX="-53" frameY="-18" frameWidth="200" frameHeight="180" />
+<SubTexture name="down0002" x="196" y="144" width="89" height="135" frameX="-55" frameY="-16" frameWidth="200" frameHeight="180" />
+<SubTexture name="up0000" x="0" y="0" width="108" height="144" frameX="-46" frameY="-18" frameWidth="200" frameHeight="180" />
+<SubTexture name="up0001" x="108" y="0" width="106" height="144" frameX="-46" frameY="-20" frameWidth="200" frameHeight="180" />
+<SubTexture name="up0002" x="214" y="0" width="103" height="139" frameX="-47" frameY="-24" frameWidth="200" frameHeight="180" />
+<SubTexture name="left0000" x="266" y="282" width="143" height="105" frameX="-28" frameY="-37" frameWidth="200" frameHeight="180" />
+<SubTexture name="left0001" x="128" y="282" width="138" height="106" frameX="-29" frameY="-37" frameWidth="200" frameHeight="180" />
+<SubTexture name="left0002" x="456" y="0" width="130" height="102" frameX="-35" frameY="-39" frameWidth="200" frameHeight="180" />
+</TextureAtlas>

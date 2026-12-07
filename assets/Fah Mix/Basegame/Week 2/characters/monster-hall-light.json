@@ -177,7 +177,7 @@
         -52.46
       ],
       "loop": false,
-      "fps": 12,
+      "fps": 16,
       "anim": "tp",
       "indices": [
         0,
@@ -209,7 +209,7 @@
         -52.46
       ],
       "loop": false,
-      "fps": 12,
+      "fps": 16,
       "anim": "tp-in",
       "indices": [
         4,
