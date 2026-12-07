@@ -1,8 +1,2 @@
-2.5 - When do these stop?
-- Fixed an issue with the scoretxt in main freeplay songs, Bugfix
-- Changed how "Accomplishment" scores are displayed, Addition
-- Fixed an issue with movement indicators in the void, Bugfix
-- Changed how song buttons in Fah Mix and their respective scores are displayed, Overhaul
-- Changed how Ghost Tapping is handled, Overhaul
-- Added Militus shop tour, Addition
-- Added slight HUD flash to Week2 HUD during thunder, Addition
+2.5 - I'm sorry
+- Fixed the freeplay No-score thing, Bugfix
