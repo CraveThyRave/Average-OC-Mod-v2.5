@@ -46,5 +46,9 @@
   {
     "version": "2.5.63",
     "notes": "2.5 - I'm sorry\n- Fixed the freeplay No-score thing, Bugfix"
+  },
+  {
+    "version": "2.5.64",
+    "notes": "2.5 - just kill me bro\n- Fixed an issue with week5, Bugfix"
   }
 ]

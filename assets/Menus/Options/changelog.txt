@@ -1,2 +1,2 @@
-2.5 - I'm sorry
-- Fixed the freeplay No-score thing, Bugfix
+2.5 - just kill me bro
+- Fixed an issue with week5, Bugfix
