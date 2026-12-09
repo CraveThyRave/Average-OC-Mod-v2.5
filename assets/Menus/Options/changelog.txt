@@ -1,4 +1,2 @@
-2.5 - but why
-Fixed keyboard inputs being... eaten? Yeah idk, Bugfix
-Fixed an issue with the 100% reward song, Bugfix 
-Fixed an issue with save data restarting, Bugfix
+2.5 - hmm
+Secret..., Addition

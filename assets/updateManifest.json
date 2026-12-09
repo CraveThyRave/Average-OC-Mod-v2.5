@@ -1,26 +1,32 @@
 {
   "format": 2,
-  "version": "2.5.65",
-  "baseVersion": "2.5.64",
+  "version": "2.5.66",
+  "baseVersion": "2.5.65",
   "files": [
     {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 9166,
-      "sha256": "b8c9ec63539244ce79d209c367d06c9960a8e224324686b9e35a0c84ae1de83b",
-      "textSha256": "b8c9ec63539244ce79d209c367d06c9960a8e224324686b9e35a0c84ae1de83b",
+      "size": 9246,
+      "sha256": "9006bc981b7aa3291ab43d67c4526152c309eec376c9c123bb0b4fe09ee6b8fc",
+      "textSha256": "9006bc981b7aa3291ab43d67c4526152c309eec376c9c123bb0b4fe09ee6b8fc",
       "change": "changed"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 167,
-      "sha256": "3a41a1df3f507c16c4a530bd8af52eed2e80e5d8aa219e9eac706f7afc28e5f7",
-      "textSha256": "3a41a1df3f507c16c4a530bd8af52eed2e80e5d8aa219e9eac706f7afc28e5f7",
+      "size": 29,
+      "sha256": "442c85e826c68b0fc06990665bacf22e7bc20bbbd4af19fe9568cb40c698b34b",
+      "textSha256": "442c85e826c68b0fc06990665bacf22e7bc20bbbd4af19fe9568cb40c698b34b",
       "change": "changed"
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 62409728,
-      "sha256": "f422f217eb06ed53c65e8368462c17166665ac3888b3854c2e62073d22c183c5",
+      "size": 62943232,
+      "sha256": "9c83ca7544f0297744a2d8cdaf7a44ba7be2879dca55e7af6e802de8a8337eac",
+      "change": "changed"
+    },
+    {
+      "path": "plugins/plugins.dat",
+      "size": 254197,
+      "sha256": "6179cdf199941d914403c935a04ae27ef5521b473901e5dab36c64f306d6f9a2",
       "change": "changed"
     }
   ],
