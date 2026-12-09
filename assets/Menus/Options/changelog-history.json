@@ -46,5 +46,13 @@
   {
     "version": "2.5.63",
     "notes": "2.5 - I'm sorry\n- Fixed the freeplay No-score thing, Bugfix"
+  },
+  {
+    "version": "2.5.64",
+    "notes": "2.5 - just kill me bro\n- Fixed an issue with week5, Bugfix"
+  },
+  {
+    "version": "2.5.65",
+    "notes": "2.5 - but why\nFixed keyboard inputs being... eaten? Yeah idk, Bugfix\nFixed an issue with the 100% reward song, Bugfix \nFixed an issue with save data restarting, Bugfix"
   }
 ]
