@@ -54,5 +54,9 @@
   {
     "version": "2.5.65",
     "notes": "2.5 - but why\nFixed keyboard inputs being... eaten? Yeah idk, Bugfix\nFixed an issue with the 100% reward song, Bugfix \nFixed an issue with save data restarting, Bugfix"
+  },
+  {
+    "version": "2.5.66",
+    "notes": "2.5 - hmm\nSecret..., Addition"
   }
 ]
