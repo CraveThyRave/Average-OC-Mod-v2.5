@@ -1,2 +1,3 @@
-2.5 - hmm
-Secret..., Addition
+2.5 - BRO IM SORRY OKAY
+fixed an issue with week2 and its loading, Bugfix
+reverted the input system until a later time, Bugfix

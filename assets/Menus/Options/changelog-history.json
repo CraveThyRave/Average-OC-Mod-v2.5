@@ -58,5 +58,9 @@
   {
     "version": "2.5.66",
     "notes": "2.5 - hmm\nSecret..., Addition"
+  },
+  {
+    "version": "2.5.67",
+    "notes": "2.5 - BRO IM SORRY OKAY\nfixed an issue with week2 and its loading, Bugfix\nreverted the input system until a later time, Bugfix"
   }
 ]
