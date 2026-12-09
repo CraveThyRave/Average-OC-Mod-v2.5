@@ -12205,9 +12205,9 @@
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 167,
-      "sha256": "3a41a1df3f507c16c4a530bd8af52eed2e80e5d8aa219e9eac706f7afc28e5f7",
-      "textSha256": "3a41a1df3f507c16c4a530bd8af52eed2e80e5d8aa219e9eac706f7afc28e5f7"
+      "size": 29,
+      "sha256": "442c85e826c68b0fc06990665bacf22e7bc20bbbd4af19fe9568cb40c698b34b",
+      "textSha256": "442c85e826c68b0fc06990665bacf22e7bc20bbbd4af19fe9568cb40c698b34b"
     },
     {
       "path": "assets/Menus/Options/images/checkboxanim.png",
@@ -13550,8 +13550,8 @@
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 62943232,
-      "sha256": "9c83ca7544f0297744a2d8cdaf7a44ba7be2879dca55e7af6e802de8a8337eac"
+      "size": 62943744,
+      "sha256": "2c7e35e66ab89d882022b65781a24f45efe421d8e2a873be7f2fbfe03eb10512"
     },
     {
       "path": "icon.ico",
