@@ -1,5 +1,5 @@
 {
-  "version": "2.5.68",
+  "version": "2.5.69",
   "files": [
     {
       "path": ".gitattributes",
@@ -3145,18 +3145,18 @@
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 5/songs/winter-horrorland/BF.ogg",
-      "size": 3736872,
-      "sha256": "2586dd87ee72f75e8357f0539685267342b504b94a7d7504a9fa2e33c73f5ca3"
+      "size": 3735940,
+      "sha256": "7dfcd0d15e7096e45ea7fe2dc9393af70ca7cfb4fb55f092a678d9a940309594"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 5/songs/winter-horrorland/Dad.ogg",
-      "size": 4130941,
-      "sha256": "1ce40e42cf7e43d35359c5709491a4d373dd23aadf42e48d22a7a95fc38daa4b"
+      "size": 4130027,
+      "sha256": "fe45fa1bd0eb085fa9992763639659fa64dc47137fb684951dd7a67d88c15e08"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 5/songs/winter-horrorland/Inst.ogg",
-      "size": 4666764,
-      "sha256": "fb31a85e60768f333cbc8ae453d89da61206839e80b25bacd59f76002acafe0f"
+      "size": 4665850,
+      "sha256": "10b09d4e754ef085307f17983387609f750baefc0c432e2a692bae4b4e6bc2ed"
     },
     {
       "path": "assets/Fah Mix/Basegame/Week 5/stages/fah-week5.json",
@@ -12788,15 +12788,15 @@
     },
     {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 9860,
-      "sha256": "f1246bfd1c2ece3171e78a3fecc39ccf19504ce03e415093efb44e837a40f998",
-      "textSha256": "f1246bfd1c2ece3171e78a3fecc39ccf19504ce03e415093efb44e837a40f998"
+      "size": 9986,
+      "sha256": "0c74882c29d010c2f32d99189e9dc5b6ce0b5be2755bde8e5eef0ccf44e871e0",
+      "textSha256": "0c74882c29d010c2f32d99189e9dc5b6ce0b5be2755bde8e5eef0ccf44e871e0"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 377,
-      "sha256": "ee9b7d4573ccf20fec41b479699cc69a2158e9eae83c116327aa70b88939e970",
-      "textSha256": "ee9b7d4573ccf20fec41b479699cc69a2158e9eae83c116327aa70b88939e970"
+      "size": 75,
+      "sha256": "b400670ded0664aae53a54e59885259af52dbf32dbfd2734e3fc3d964ee0f79c",
+      "textSha256": "b400670ded0664aae53a54e59885259af52dbf32dbfd2734e3fc3d964ee0f79c"
     },
     {
       "path": "assets/Menus/Options/images/checkboxanim.png",
@@ -14159,8 +14159,8 @@
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 65335296,
-      "sha256": "3d664f9602bf77a7b26ae08cff2b37cbf95a63cb4f27edd2104d213ec83e368a"
+      "size": 65338880,
+      "sha256": "4352ce665b1cd85522030e03dd3aa614bd42ec5d268f17317000094b2dcbbd85"
     },
     {
       "path": "icon.ico",

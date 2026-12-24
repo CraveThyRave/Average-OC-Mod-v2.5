@@ -1,10 +1,2 @@
-2.5 - Merry Christmas (Eve)!
-Added Winter Horrorland [FAH MIX], Addition
-Added full Basegame Fah Mix Completion reward, Addition
-Added 1 Achievement, Addition
-Added 1 Loading Screen, Addition
-Added 1 Completion Achievement, Addition
-Added 1 Bin prize, Addition
-Added Edd to credits, Addition
-Made the next note you have to hit light up slightly, Tweak
-Changed pixel font, Tweak
+2.5 - Merry Bugfix!
+Like 8 bug fixes I won't list to avoid spoilers, Bugfix
