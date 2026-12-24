@@ -1,0 +1,95 @@
+{
+	"healthbar_colors": [
+		217,
+		210,
+		116
+	],
+	"position": [
+		0,
+		0
+	],
+	"icon_hud": "Auto",
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"alignToBar": true,
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 0.67247191011236
+		},
+		"name": "horrorland-monster-icons",
+		"offset": {
+			"x": 0,
+			"y": -6
+		}
+	},
+	"scale": 0.318139534883721,
+	"no_antialiasing": false,
+	"camera_position": [
+		0,
+		0
+	],
+	"image": "Stage/Fog/monster-fog",
+	"sing_duration": 4,
+	"healthicon": "horrorland-monster-icons",
+	"flip_x": false,
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 6,
+			"anim": "idle",
+			"loop": true,
+			"name": "monster-fog idle"
+		},
+		{
+			"offsets": [
+				-20,
+				0
+			],
+			"indices": [],
+			"fps": 8,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "monster-fog left"
+		},
+		{
+			"offsets": [
+				10,
+				0
+			],
+			"indices": [],
+			"fps": 8,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "monster-fog down"
+		},
+		{
+			"offsets": [
+				90,
+				0
+			],
+			"indices": [],
+			"fps": 8,
+			"anim": "singUP",
+			"loop": false,
+			"name": "monster-fog up"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 8,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "monster-fog right"
+		}
+	],
+	"extra_images": []
+}

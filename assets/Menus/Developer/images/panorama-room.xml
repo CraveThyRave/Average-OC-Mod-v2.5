@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="panorama-room.png">
+<SubTexture name="bg idle0000" x="0" y="0" width="25000" height="1828" frameX="0" frameY="0" frameWidth="25000" frameHeight="1828" />
+<SubTexture name="bg idle0001" x="0" y="1828" width="25000" height="1828" frameX="0" frameY="0" frameWidth="25000" frameHeight="1828" />
+<SubTexture name="bg idle0002" x="0" y="3656" width="25000" height="1828" frameX="0" frameY="0" frameWidth="25000" frameHeight="1828" />
+</TextureAtlas>

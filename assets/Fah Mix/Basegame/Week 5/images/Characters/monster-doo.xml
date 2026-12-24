@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="monster-doo.png" aomPadding="4">
+  <SubTexture name="monster-doo idle0000" x="4" y="1359" width="597" height="757" frameX="-319" frameY="-194" frameWidth="1118" frameHeight="1086" />
+  <SubTexture name="monster-doo idle0001" x="1522" y="1415" width="603" height="752" frameX="-309" frameY="-196" frameWidth="1118" frameHeight="1086" />
+  <SubTexture name="monster-doo down0000" x="1522" y="809" width="771" height="598" frameX="-333" frameY="-479" frameWidth="1118" frameHeight="1086" />
+  <SubTexture name="monster-doo down0001" x="4" y="737" width="818" height="614" frameX="-300" frameY="-472" frameWidth="1118" frameHeight="1086" />
+  <SubTexture name="monster-doo left0000" x="840" y="4" width="786" height="701" frameX="0" frameY="-267" frameWidth="1118" frameHeight="1086" />
+  <SubTexture name="monster-doo left0001" x="4" y="4" width="828" height="725" frameX="-24" frameY="-225" frameWidth="1118" frameHeight="1086" />
+  <SubTexture name="monster-doo right0000" x="840" y="713" width="674" height="808" frameX="-385" frameY="-140" frameWidth="1118" frameHeight="1086" />
+  <SubTexture name="monster-doo right0001" x="1634" y="4" width="597" height="797" frameX="-408" frameY="-152" frameWidth="1118" frameHeight="1086" />
+  <SubTexture name="monster-doo up0000" x="1081" y="1529" width="397" height="952" frameX="-374" frameY="0" frameWidth="1118" frameHeight="1086" />
+  <SubTexture name="monster-doo up0001" x="609" y="1529" width="464" height="895" frameX="-318" frameY="-52" frameWidth="1118" frameHeight="1086" />
+</TextureAtlas>

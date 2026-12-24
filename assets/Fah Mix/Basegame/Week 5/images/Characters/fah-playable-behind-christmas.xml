@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fah-playable-behind-christmas.png" aomPadding="4">
+  <SubTexture name="fah-playable-behind-christmas idle0000" x="4" y="2314" width="206" height="294" frameX="-136" frameY="-152" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas idle0001" x="302" y="2620" width="207" height="285" frameX="-139" frameY="-161" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas idle0002" x="545" y="3200" width="212" height="278" frameX="-135" frameY="-167" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas idle0003" x="4" y="1059" width="199" height="318" frameX="-149" frameY="-113" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas down0000" x="228" y="4033" width="235" height="191" frameX="-142" frameY="-255" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas down0001" x="4" y="4026" width="216" height="207" frameX="-162" frameY="-240" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas down0002" x="560" y="1689" width="191" height="276" frameX="-166" frameY="-172" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas left0000" x="290" y="3766" width="251" height="259" frameX="-81" frameY="-182" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas left0001" x="548" y="3486" width="197" height="262" frameX="-129" frameY="-178" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas left0002" x="593" y="991" width="165" height="278" frameX="-140" frameY="-167" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas right0000" x="565" y="4" width="198" height="331" frameX="-182" frameY="-75" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas right0001" x="339" y="351" width="203" height="338" frameX="-162" frameY="-103" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas right0002" x="568" y="680" width="190" height="303" frameX="-146" frameY="-139" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas up0000" x="517" y="2911" width="228" height="281" frameX="-173" frameY="-160" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas up0001" x="517" y="2620" width="212" height="283" frameX="-165" frameY="-158" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas up0002" x="579" y="1366" width="185" height="280" frameX="-162" frameY="-164" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas down-miss0000" x="4" y="2916" width="249" height="279" frameX="-156" frameY="-162" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas down-miss0001" x="4" y="3203" width="223" height="275" frameX="-153" frameY="-162" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas left-miss0000" x="290" y="3486" width="250" height="272" frameX="-101" frameY="-144" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas left-miss0001" x="218" y="2314" width="224" height="289" frameX="-121" frameY="-137" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas up-miss0000" x="339" y="4" width="218" height="339" frameX="-175" frameY="-50" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas up-miss0001" x="565" y="343" width="197" height="329" frameX="-166" frameY="-73" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas right-miss0000" x="475" y="2313" width="247" height="299" frameX="-190" frameY="-130" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas right-miss0001" x="243" y="2005" width="224" height="301" frameX="-174" frameY="-120" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas down-alt0000" x="4" y="3486" width="278" height="274" frameX="-142" frameY="-166" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas down-alt0001" x="4" y="3768" width="223" height="250" frameX="-162" frameY="-197" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas down-alt0002" x="4" y="1385" width="191" height="283" frameX="-166" frameY="-165" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas left-alt0000" x="211" y="1366" width="360" height="315" frameX="0" frameY="-125" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas left-alt0001" x="261" y="3200" width="276" height="278" frameX="-56" frameY="-162" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas left-alt0002" x="302" y="2913" width="200" height="278" frameX="-105" frameY="-167" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas right-alt0000" x="4" y="4" width="327" height="369" frameX="-155" frameY="-72" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas right-alt0001" x="280" y="697" width="280" height="333" frameX="-165" frameY="-108" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas right-alt0002" x="4" y="2009" width="227" height="297" frameX="-162" frameY="-147" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas up-alt0000" x="4" y="381" width="268" height="336" frameX="-147" frameY="0" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas up-alt0001" x="4" y="725" width="245" height="326" frameX="-141" frameY="-53" frameWidth="482" frameHeight="448" />
+  <SubTexture name="fah-playable-behind-christmas up-alt0002" x="4" y="1689" width="231" height="312" frameX="-152" frameY="-115" frameWidth="482" frameHeight="448" />
+  <SubTexture name="brace0000" x="257" y="1038" width="328" height="320" frameX="-40" frameY="-72" frameWidth="433" frameHeight="428" />
+  <SubTexture name="brace0001" x="243" y="1689" width="309" height="308" frameX="-57" frameY="-83" frameWidth="433" frameHeight="428" />
+  <SubTexture name="brace0002" x="475" y="2005" width="283" height="300" frameX="-67" frameY="-91" frameWidth="433" frameHeight="428" />
+  <SubTexture name="brace0003" x="4" y="2616" width="290" height="292" frameX="-71" frameY="-98" frameWidth="433" frameHeight="428" />
+</TextureAtlas>

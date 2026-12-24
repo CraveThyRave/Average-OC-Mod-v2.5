@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="monster-screen.png" aomPadding="4" aomIncludes="Characters/monster-screen-alts">
+  <SubTexture name="monster-screen retract0000" x="8337" y="4" width="2536" height="1597" frameX="0" frameY="0" frameWidth="2536" frameHeight="1597" />
+  <SubTexture name="monster-screen retract0001" x="8319" y="8522" width="2174" height="1546" frameX="-252" frameY="-4" frameWidth="2536" frameHeight="1597" />
+  <SubTexture name="monster-screen retract0002" x="4914" y="14784" width="1576" height="1473" frameX="-446" frameY="-8" frameWidth="2536" frameHeight="1597" />
+  <SubTexture name="monster-screen retract0003" x="6498" y="14684" width="1050" height="1252" frameX="-742" frameY="-15" frameWidth="2536" frameHeight="1597" />
+  <SubTexture name="monster-screen idle0000" x="5431" y="6851" width="2781" height="1606" frameX="-191" frameY="-413" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen idle0001" x="4" y="6864" width="2752" height="1620" frameX="-222" frameY="-383" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen idle0002" x="2764" y="6864" width="2563" height="1586" frameX="-310" frameY="-416" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen idle0003" x="7998" y="11707" width="2148" height="1665" frameX="-564" frameY="-385" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen idle0004" x="5547" y="1845" width="2803" height="1735" frameX="-203" frameY="-314" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen left0000" x="8645" y="3092" width="2178" height="1688" frameX="-663" frameY="-390" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen left0001" x="8319" y="6944" width="2544" height="1570" frameX="-315" frameY="-449" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen left0002" x="2729" y="11689" width="2670" height="1603" frameX="-259" frameY="-415" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen left0003" x="4" y="13380" width="2582" height="1533" frameX="-324" frameY="-471" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen down0000" x="4" y="14921" width="2502" height="1405" frameX="-413" frameY="-618" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen down0001" x="8358" y="1609" width="2510" height="1475" frameX="-364" frameY="-558" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen down0002" x="2868" y="2015" width="2657" height="1529" frameX="-257" frameY="-503" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen down0003" x="4" y="10126" width="2717" height="1610" frameX="-202" frameY="-422" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen right0000" x="5348" y="13317" width="2595" height="1359" frameX="-460" frameY="-666" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen right0001" x="4" y="5432" width="2657" height="1410" frameX="-399" frameY="-607" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen right0002" x="2617" y="13300" width="2723" height="1476" frameX="-341" frameY="-526" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen right0003" x="5475" y="10076" width="2701" height="1605" frameX="-243" frameY="-399" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen up0000" x="8220" y="5228" width="2587" height="1708" frameX="-267" frameY="-301" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen up0001" x="2756" y="5164" width="2667" height="1692" frameX="-289" frameY="-308" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen up0002" x="8184" y="10076" width="2658" height="1623" frameX="-276" frameY="-402" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen up0003" x="2729" y="10071" width="2738" height="1610" frameX="-232" frameY="-414" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts down0000" x="7951" y="14598" width="2819" height="1179" frameX="-310" frameY="-1015" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts down0001" x="7951" y="13380" width="2785" height="1210" frameX="-308" frameY="-920" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts down0002" x="2764" y="8465" width="2785" height="1598" frameX="-269" frameY="-426" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts down0003" x="5557" y="8465" width="2754" height="1603" frameX="-220" frameY="-410" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts left0000" x="2868" y="3588" width="2982" height="1568" frameX="0" frameY="-442" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts left0001" x="4" y="2054" width="2856" height="1689" frameX="-133" frameY="-324" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts left0002" x="4" y="8492" width="2717" height="1626" frameX="-261" frameY="-375" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts left0003" x="5431" y="5228" width="2768" height="1615" frameX="-191" frameY="-418" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts right0000" x="2594" y="14784" width="2312" height="1556" frameX="-761" frameY="-472" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts right0001" x="5407" y="11689" width="2583" height="1620" frameX="-394" frameY="-413" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts right0002" x="4" y="11744" width="2605" height="1628" frameX="-338" frameY="-406" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts right0003" x="5858" y="3588" width="2779" height="1632" frameX="-195" frameY="-395" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts up0000" x="4" y="4" width="2802" height="2042" frameX="-162" frameY="0" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts up0001" x="2814" y="4" width="2725" height="2003" frameX="-189" frameY="-6" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts up0002" x="5547" y="4" width="2782" height="1833" frameX="-204" frameY="-189" frameWidth="3129" frameHeight="2194" />
+  <SubTexture name="monster-screen-alts up0003" x="4" y="3751" width="2744" height="1673" frameX="-217" frameY="-367" frameWidth="3129" frameHeight="2194" />
+</TextureAtlas>

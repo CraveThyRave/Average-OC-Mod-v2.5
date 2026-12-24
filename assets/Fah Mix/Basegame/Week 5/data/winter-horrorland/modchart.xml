@@ -1,0 +1,1301 @@
+<Modchart>
+	
+	
+	
+	
+	<Init>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern4">
+			
+			
+			
+			
+			<SubMod name="pattern" value="4"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="64.0166666666667"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/segment" color="#EFA548" name="segmentPattern7">
+			
+			
+			
+			
+			<SubMod name="pattern" value="7"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="79.9628094814815"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/segment" color="#EFA548" name="segmentPattern7_2">
+			
+			
+			
+			
+			<SubMod name="pattern" value="7"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="64.0607502222222"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/segment" color="#EFA548" name="segmentPattern7_3">
+			
+			
+			
+			
+			<SubMod name="pattern" value="7"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="95.9513333333335"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/segment" color="#EFA548" name="segmentPattern7_4">
+			
+			
+			
+			
+			<SubMod name="pattern" value="7"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="112.016148148148"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern6">
+			
+			
+			
+			
+			<SubMod name="pattern" value="6"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="127.98176237037"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern6_2">
+			
+			
+			
+			
+			<SubMod name="pattern" value="6"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="143.931357511111"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern6_3">
+			
+			
+			
+			
+			<SubMod name="pattern" value="6"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="159.931357511111"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern6_2_2">
+			
+			
+			
+			
+			<SubMod name="pattern" value="6"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="176.078592"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern6_3_2">
+			
+			
+			
+			
+			<SubMod name="pattern" value="6"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="191.918592"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern3">
+			
+			
+			
+			
+			<SubMod name="pattern" value="3"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="127.445248"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/segment" color="#EFA548" name="segmentPattern1">
+			
+			
+			
+			
+			<SubMod name="pattern" value="1"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="189.01824"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/segment" color="#EFA548" name="segmentPattern1_2">
+			
+			
+			
+			
+			<SubMod name="pattern" value="1"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="224.020778666667"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/segment" color="#EFA548" name="segmentPattern8">
+			
+			
+			
+			
+			<SubMod name="pattern" value="8"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="255.780778666667"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="standard/beatBounce" color="#5BA8DA" name="beatBounce">
+			
+			
+			
+			
+			<SubMod name="amount" value="26"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="287.943452444448"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="standard/fanOut" color="#5BA8DA" name="fanOut">
+			
+			
+			
+			
+			<SubMod name="amount" value="34"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="351.837184"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/segment" color="#EFA548" name="segmentPattern8_2">
+			
+			
+			
+			
+			<SubMod name="pattern" value="8"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="368.157184"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern13">
+			
+			
+			
+			
+			<SubMod name="pattern" value="13"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="503.681109333333"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern42">
+			
+			
+			
+			
+			<SubMod name="pattern" value="4"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="561.917364156234"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/segment" color="#EFA548" name="segmentPattern82">
+			
+			
+			
+			
+			<SubMod name="pattern" value="8"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="576.110953332343"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="standard/beatBounce" color="#5BA8DA" name="beatBounce2">
+			
+			
+			
+			
+			<SubMod name="amount" value="26"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="704.030301012351"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern32">
+			
+			
+			
+			
+			<SubMod name="pattern" value="3"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="831.686526389575"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern1">
+			
+			
+			
+			
+			<SubMod name="pattern" value="1"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="911.975786696845"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern33">
+			
+			
+			
+			
+			<SubMod name="pattern" value="3"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="951.843058764492"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern132">
+			
+			
+			
+			
+			<SubMod name="pattern" value="13"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="1024.17233144307"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern43">
+			
+			
+			
+			
+			<SubMod name="pattern" value="4"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="1103.64137783539"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern12">
+			
+			
+			
+			
+			<SubMod name="pattern" value="1"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="1664.31472735528"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+		
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="showcase/redux" color="#E456D9" name="reduxPattern34">
+			
+			
+			
+			
+			<SubMod name="pattern" value="3"/>
+			
+			
+			
+			
+			<SubMod name="startStep" value="1791.92954405487"/>
+			
+			
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			
+			
+			<SubMod name="travel" value="1"/>
+			
+			
+			
+			
+			<SubMod name="twist" value="1"/>
+			
+			
+		
+		
+		</Modifier>
+		
+		
+	
+		
+		<Modifier strumLineID="-1" strumID="-1" value="0" modifier="standard/beatBounce" color="#5BA8DA" name="beatBounce3">
+			
+			
+			<SubMod name="amount" value="26"/>
+			
+			
+			<SubMod name="speed" value="1"/>
+			
+			
+			<SubMod name="startStep" value="447.712056888881"/>
+			
+		
+		</Modifier>
+		
+	
+	</Init>
+	
+	
+	
+	
+	<Events>
+		
+		
+		
+		
+		<Event step="64.0166666666667" property="value" time="2.0" value="0.35" type="tweenModifierValue" ease="sineInOut" name="reduxPattern4" startValue="0"/>
+		
+		
+		
+		
+		<Event step="124.15295999999967" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern4" startValue="0.35"/>
+		
+		
+		
+		
+		<Event step="79.9628094814815" property="value" time="1.7993686913580207" value="1" type="tweenModifierValue" ease="sineInOut" name="segmentPattern7" startValue="0"/>
+		
+		
+		
+		
+		<Event step="85.36091555555556" property="value" time="3.5987373827160414" value="0" type="tweenModifierValue" ease="sineInOut" name="segmentPattern7" startValue="1"/>
+		
+		
+		
+		
+		<Event step="64.0607502222222" property="value" time="1.7993686913580207" value="1" type="tweenModifierValue" ease="sineInOut" name="segmentPattern7_2" startValue="0"/>
+		
+		
+		
+		
+		<Event step="69.45885629629626" property="value" time="3.5987373827160414" value="0" type="tweenModifierValue" ease="sineInOut" name="segmentPattern7_2" startValue="1"/>
+		
+		
+		
+		
+		<Event step="95.9513333333335" property="value" time="1.8178872098767016" value="1" type="tweenModifierValue" ease="sineInOut" name="segmentPattern7_3" startValue="0"/>
+		
+		
+		
+		
+		<Event step="101.4049949629636" property="value" time="3.635774419753403" value="0" type="tweenModifierValue" ease="sineInOut" name="segmentPattern7_3" startValue="1"/>
+		
+		
+		
+		
+		<Event step="112.016148148148" property="value" time="1.8086279506171992" value="1" type="tweenModifierValue" ease="sineInOut" name="segmentPattern7_4" startValue="0"/>
+		
+		
+		
+		
+		<Event step="117.4420319999996" property="value" time="3.6172559012343983" value="0" type="tweenModifierValue" ease="sineInOut" name="segmentPattern7_4" startValue="1"/>
+		
+		
+		
+		
+		<Event step="127.98176237037" property="value" time="0.6242508799999996" value="1" type="tweenModifierValue" ease="sineInOut" name="reduxPattern6" startValue="0"/>
+		
+		
+		
+		
+		<Event step="129.85451501037" property="value" time="1.2485017599999992" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern6" startValue="1"/>
+		
+		
+		
+		
+		<Event step="143.931357511111" property="value" time="0.5922508800000003" value="-1" type="tweenModifierValue" ease="sineInOut" name="reduxPattern6_2" startValue="0"/>
+		
+		
+		
+		
+		<Event step="145.70811015111101" property="value" time="1.1845017600000005" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern6_2" startValue="-1"/>
+		
+		
+		
+		
+		<Event step="159.931357511111" property="value" time="0.6242508799999996" value="1" type="tweenModifierValue" ease="sineInOut" name="reduxPattern6_3" startValue="0"/>
+		
+		
+		
+		
+		<Event step="161.804110151111" property="value" time="1.2485017599999992" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern6_3" startValue="1"/>
+		
+		
+		
+		
+		<Event step="176.078592" property="value" time="0.592250880000006" value="-1" type="tweenModifierValue" ease="sineInOut" name="reduxPattern6_2_2" startValue="0"/>
+		
+		
+		
+		
+		<Event step="177.85534464" property="value" time="1.184501760000012" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern6_2_2" startValue="-1"/>
+		
+		
+		
+		
+		<Event step="191.918592" property="value" time="0.6242508799999996" value="1" type="tweenModifierValue" ease="sineInOut" name="reduxPattern6_3_2" startValue="0"/>
+		
+		
+		
+		
+		<Event step="193.79134463999998" property="value" time="1.2485017599999992" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern6_3_2" startValue="1"/>
+		
+		
+		
+		
+		<Event step="127.445248" property="value" time="2.0" value="0.25" type="tweenModifierValue" ease="sineInOut" name="reduxPattern3" startValue="0"/>
+		
+		
+		
+		
+		<Event step="189.38060800000002" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern3" startValue="0.25"/>
+		
+		
+		
+		
+		<Event step="189.01824" property="value" time="2.0" value="1" type="tweenModifierValue" ease="sineInOut" name="segmentPattern1" startValue="0"/>
+		
+		
+		
+		
+		<Event step="220.05824" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="segmentPattern1" startValue="1"/>
+		
+		
+		
+		
+		<Event step="224.020778666667" property="value" time="2.0" value="1.2" type="tweenModifierValue" ease="sineInOut" name="segmentPattern1_2" startValue="0"/>
+		
+		
+		
+		
+		<Event step="252.100778666667" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="segmentPattern1_2" startValue="1.2"/>
+		
+		
+		
+		
+		<Event step="255.780778666667" property="value" time="2.0" value="1" type="tweenModifierValue" ease="sineInOut" name="segmentPattern8" startValue="0"/>
+		
+		
+		
+		
+		<Event step="315.780778666667" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="segmentPattern8" startValue="1"/>
+		
+		
+		
+		
+		<Event step="287.943452444448" property="value" time="2.0" value="1" type="tweenModifierValue" ease="sineInOut" name="beatBounce" startValue="0"/>
+		
+		
+		
+		
+		<Event step="347.943452444448" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="beatBounce" startValue="1"/>
+		
+		
+		
+		
+		<Event step="351.837184" property="value" time="2.0" value="1" type="tweenModifierValue" ease="sineInOut" name="fanOut" startValue="0"/>
+		
+		
+		
+		
+		<Event step="411.837184" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="fanOut" startValue="1"/>
+		
+		
+		
+		
+		<Event step="368.157184" property="value" time="2.0" value="1" type="tweenModifierValue" ease="sineInOut" name="segmentPattern8_2" startValue="0"/>
+		
+		
+		
+		
+		<Event step="411.757184" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="segmentPattern8_2" startValue="1"/>
+		
+		
+		
+		
+		
+		
+		<Event step="503.681109333333" property="value" time="1.7850368000000119" value="1" type="tweenModifierValue" ease="sineInOut" name="reduxPattern13" startValue="0"/>
+		
+		
+		
+		
+		<Event step="509.03621973333304" property="value" time="3.5700736000000237" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern13" startValue="1"/>
+		
+		
+		
+		
+		
+		
+		<Event step="561.917364156234" property="value" time="5.07622174061445" value="0.5" type="tweenModifierValue" ease="sineInOut" name="reduxPattern42" startValue="0"/>
+		
+		
+		
+		
+		<Event step="876.643112074325" property="value" time="10.1524434812289" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern42" startValue="0.5"/>
+		
+		
+		
+		
+		<Event step="576.110953332343" property="value" time="2.082485650738045" value="1" type="tweenModifierValue" ease="sineInOut" name="segmentPattern82" startValue="0"/>
+		
+		
+		
+		
+		<Event step="705.2250636781" property="value" time="4.16497130147609" value="0" type="tweenModifierValue" ease="sineInOut" name="segmentPattern82" startValue="1"/>
+		
+		
+		
+		
+		<Event step="704.030301012351" property="value" time="2.006787042395405" value="1" type="tweenModifierValue" ease="sineInOut" name="beatBounce2" startValue="0"/>
+		
+		
+		
+		
+		<Event step="828.451097640866" property="value" time="4.01357408479081" value="0" type="tweenModifierValue" ease="sineInOut" name="beatBounce2" startValue="1"/>
+		
+		
+		
+		
+		<Event step="831.686526389575" property="value" time="2.0" value="1" type="tweenModifierValue" ease="sineInOut" name="reduxPattern32" startValue="0"/>
+		
+		
+		
+		
+		<Event step="882.9791789958851" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern32" startValue="1"/>
+		
+		
+		
+		
+		<Event step="911.975786696845" property="value" time="2.0" value="1" type="tweenModifierValue" ease="sineInOut" name="reduxPattern1" startValue="0"/>
+		
+		
+		
+		
+		<Event step="944.1968264397912" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern1" startValue="1"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event step="951.843058764492" property="value" time="2.0" value="1" type="tweenModifierValue" ease="sineInOut" name="reduxPattern33" startValue="0"/>
+		
+		
+		
+		
+		<Event step="1011.84305876449" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern33" startValue="1"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event step="1024.17233144307" property="value" time="2.00050770533265" value="1" type="tweenModifierValue" ease="sineInOut" name="reduxPattern132" startValue="0"/>
+		
+		
+		
+		
+		<Event step="1148.20380917369" property="value" time="4.0010154106653" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern132" startValue="1"/>
+		
+		
+		
+		
+		<Event step="1103.64137783539" property="value" time="2.0" value="0.5" type="tweenModifierValue" ease="sineInOut" name="reduxPattern43" startValue="0"/>
+		
+		
+		
+		
+		<Event step="1148.236070908092" property="value" time="4.0" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern43" startValue="0.5"/>
+		
+		
+		
+		
+		<Event step="1664.31472735528" property="value" time="4.506835937500075" value="0.3" type="tweenModifierValue" ease="sineInOut" name="reduxPattern12" startValue="0"/>
+		
+		
+		
+		
+		<Event step="1943.73855548028" property="value" time="9.01367187500015" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern12" startValue="0.3"/>
+		
+		
+		
+		
+		<Event step="1791.92954405487" property="value" time="2.515625000000005" value="0.25" type="tweenModifierValue" ease="sineInOut" name="reduxPattern34" startValue="0"/>
+		
+		
+		
+		
+		<Event step="1947.89829405487" property="value" time="5.03125000000001" value="0" type="tweenModifierValue" ease="sineInOut" name="reduxPattern34" startValue="0.25"/>
+		
+		
+	
+		
+		<Event step="447.712056888881" property="value" time="3.741824" value="1" type="tweenModifierValue" ease="sineInOut" name="beatBounce3" startValue="0"/>
+		
+		
+		<Event step="559.966776888881" property="value" time="7.48364799999999" value="0" type="tweenModifierValue" ease="sineInOut" name="beatBounce3" startValue="1"/>
+		
+	
+	</Events>
+	
+	
+
+
+</Modchart>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fah-playable-confused-christmas.png" aomPadding="4">
+  <SubTexture name="fah-playable-confused-christmas idle0000" x="308" y="3568" width="227" height="295" frameX="-151" frameY="-125" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas idle0001" x="4" y="3831" width="241" height="293" frameX="-129" frameY="-115" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas idle0002" x="4" y="5050" width="202" height="271" frameX="-193" frameY="-134" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas idle0003" x="4" y="3248" width="231" height="297" frameX="-201" frameY="-119" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas right0000" x="4" y="3568" width="296" height="255" frameX="-213" frameY="-171" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas right0001" x="4" y="5335" width="266" height="274" frameX="-205" frameY="-153" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas right0002" x="247" y="4466" width="253" height="284" frameX="-179" frameY="-143" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas left0000" x="4" y="442" width="527" height="430" frameX="-76" frameY="0" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas left0001" x="278" y="5580" width="258" height="263" frameX="-94" frameY="-158" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas left0002" x="4" y="4466" width="235" height="287" frameX="-145" frameY="-137" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas up0000" x="243" y="3264" width="235" height="296" frameX="-143" frameY="-53" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas up0001" x="377" y="880" width="219" height="320" frameX="-142" frameY="-71" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas up0002" x="340" y="1448" width="256" height="314" frameX="-132" frameY="-110" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas down0000" x="325" y="2098" width="267" height="179" frameX="-131" frameY="-253" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas down0001" x="4" y="5883" width="252" height="217" frameX="-139" frameY="-212" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas down0002" x="4" y="4761" width="227" height="281" frameX="-153" frameY="-154" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas down-miss0000" x="245" y="6112" width="201" height="174" frameX="-148" frameY="-256" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas down-miss0001" x="359" y="1208" width="248" height="201" frameX="-136" frameY="-217" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas left-miss0000" x="4" y="6108" width="233" height="236" frameX="-85" frameY="-180" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas left-miss0001" x="274" y="5851" width="233" height="253" frameX="-109" frameY="-162" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas right-miss0000" x="278" y="5335" width="274" height="237" frameX="-225" frameY="-172" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas right-miss0001" x="4" y="5617" width="262" height="258" frameX="-208" frameY="-151" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas up-miss0000" x="239" y="5047" width="237" height="280" frameX="-147" frameY="-47" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas up-miss0001" x="4" y="4132" width="216" height="290" frameX="-146" frameY="-82" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas down-alt0000" x="4" y="880" width="365" height="222" frameX="-33" frameY="-212" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas down-alt0001" x="4" y="1776" width="317" height="232" frameX="-76" frameY="-194" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas down-alt0002" x="247" y="4758" width="276" height="281" frameX="-104" frameY="-154" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas left-alt0000" x="4" y="4" width="603" height="430" frameX="0" frameY="0" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas left-alt0001" x="4" y="2964" width="308" height="276" frameX="-44" frameY="-145" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas left-alt0002" x="228" y="4171" width="271" height="287" frameX="-109" frameY="-137" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas right-alt0000" x="4" y="1110" width="347" height="330" frameX="-216" frameY="-96" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas right-alt0001" x="4" y="2016" width="313" height="306" frameX="-205" frameY="-121" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas right-alt0002" x="321" y="2956" width="266" height="300" frameX="-179" frameY="-127" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas up-alt0000" x="4" y="2330" width="292" height="310" frameX="-173" frameY="-2" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas up-alt0001" x="304" y="2330" width="286" height="310" frameX="-142" frameY="-66" frameWidth="603" frameHeight="435" />
+  <SubTexture name="fah-playable-confused-christmas up-alt0002" x="329" y="1776" width="276" height="314" frameX="-132" frameY="-110" frameWidth="603" frameHeight="435" />
+  <SubTexture name="brace0000" x="4" y="1448" width="328" height="320" frameX="-40" frameY="-72" frameWidth="433" frameHeight="428" />
+  <SubTexture name="brace0001" x="4" y="2648" width="309" height="308" frameX="-57" frameY="-83" frameWidth="433" frameHeight="428" />
+  <SubTexture name="brace0002" x="321" y="2648" width="283" height="300" frameX="-67" frameY="-91" frameWidth="433" frameHeight="428" />
+  <SubTexture name="brace0003" x="253" y="3871" width="290" height="292" frameX="-71" frameY="-98" frameWidth="433" frameHeight="428" />
+</TextureAtlas>

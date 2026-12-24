@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="candy-dealer.png">
+<SubTexture name="candy-dealer left0000" x="0" y="0" width="1696" height="2266" frameX="0" frameY="0" frameWidth="2132" frameHeight="2271" />
+<SubTexture name="candy-dealer left0001" x="3409" y="0" width="1285" height="1982" frameX="-399" frameY="-289" frameWidth="2132" frameHeight="2271" />
+<SubTexture name="candy-dealer right0000" x="1847" y="4192" width="1576" height="1525" frameX="-556" frameY="-675" frameWidth="2132" frameHeight="2271" />
+<SubTexture name="candy-dealer right0001" x="4694" y="1910" width="1623" height="1717" frameX="-461" frameY="-459" frameWidth="2132" frameHeight="2271" />
+<SubTexture name="candy-dealer down0000" x="3423" y="4192" width="1793" height="1425" frameX="-252" frameY="-792" frameWidth="2132" frameHeight="2271" />
+<SubTexture name="candy-dealer down0001" x="0" y="4192" width="1847" height="1641" frameX="-211" frameY="-590" frameWidth="2132" frameHeight="2271" />
+<SubTexture name="candy-dealer up0000" x="1696" y="0" width="1713" height="2189" frameX="-362" frameY="-79" frameWidth="2132" frameHeight="2271" />
+<SubTexture name="candy-dealer up0001" x="1756" y="2266" width="1685" height="1922" frameX="-306" frameY="-320" frameWidth="2132" frameHeight="2271" />
+<SubTexture name="candy-dealer idle0000" x="0" y="2266" width="1756" height="1926" frameX="-244" frameY="-279" frameWidth="2132" frameHeight="2271" />
+<SubTexture name="candy-dealer idle0001" x="4694" y="0" width="1754" height="1910" frameX="-246" frameY="-285" frameWidth="2132" frameHeight="2271" />
+</TextureAtlas>

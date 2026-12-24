@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="monster-tree-dance.png" aomPadding="4">
+  <SubTexture name="monster-tree-dance idle0000" x="4" y="4475" width="643" height="770" frameX="-191" frameY="-273" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance idle0001" x="628" y="5283" width="598" height="757" frameX="-214" frameY="-287" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance idle0002" x="1494" y="3312" width="550" height="782" frameX="-202" frameY="-262" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance idle0003" x="1234" y="5960" width="580" height="794" frameX="-206" frameY="-256" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance idle0004" x="628" y="6048" width="575" height="780" frameX="-176" frameY="-270" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance down0000" x="1109" y="4" width="896" height="892" frameX="-159" frameY="-380" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance down0001" x="861" y="1580" width="828" height="677" frameX="-193" frameY="-470" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance down0002" x="4" y="3130" width="743" height="648" frameX="-149" frameY="-388" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance down0003" x="4" y="3786" width="682" height="681" frameX="-186" frameY="-358" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance left0000" x="1354" y="5108" width="600" height="844" frameX="0" frameY="-188" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance left0001" x="4" y="6053" width="565" height="811" frameX="-35" frameY="-221" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance left0002" x="4" y="5253" width="616" height="792" frameX="-166" frameY="-247" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance left0003" x="1354" y="4347" width="606" height="753" frameX="-194" frameY="-276" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance right0000" x="4" y="4" width="1097" height="776" frameX="-275" frameY="-275" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance right0001" x="4" y="788" width="1079" height="737" frameX="-276" frameY="-310" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance right0002" x="1091" y="904" width="880" height="668" frameX="-197" frameY="-400" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance right0003" x="4" y="1533" width="849" height="689" frameX="-124" frameY="-367" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance up0000" x="755" y="3312" width="731" height="1027" frameX="-152" frameY="-23" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance up0001" x="797" y="2265" width="771" height="1039" frameX="-151" frameY="0" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance up0002" x="4" y="2230" width="785" height="892" frameX="-73" frameY="-128" frameWidth="1372" frameHeight="1272" />
+  <SubTexture name="monster-tree-dance up0003" x="694" y="4347" width="652" height="928" frameX="-150" frameY="-122" frameWidth="1372" frameHeight="1272" />
+</TextureAtlas>

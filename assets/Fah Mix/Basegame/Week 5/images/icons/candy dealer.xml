@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="candy dealer.png">
+<SubTexture name="candy dealer idle0000" x="174" y="0" width="168" height="122" frameX="-5" frameY="0" frameWidth="185" frameHeight="126" />
+<SubTexture name="candy dealer idle0001" x="342" y="0" width="168" height="119" frameX="-5" frameY="-3" frameWidth="185" frameHeight="126" />
+<SubTexture name="candy dealer idle0002" x="0" y="0" width="174" height="124" frameX="-3" frameY="0" frameWidth="185" frameHeight="126" />
+<SubTexture name="candy dealer idle0003" x="0" y="124" width="185" height="120" frameX="0" frameY="-6" frameWidth="185" frameHeight="126" />
+</TextureAtlas>

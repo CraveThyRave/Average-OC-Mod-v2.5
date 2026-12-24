@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="front-back.png">
+<SubTexture name="front-back full-transition0000" x="3326" y="3661" width="1622" height="1417" frameX="-601" frameY="-575" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back full-transition0001" x="0" y="5083" width="1798" height="1326" frameX="-744" frameY="-643" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back full-transition0002" x="1751" y="6409" width="1886" height="1042" frameX="-687" frameY="-936" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back full-transition0003" x="7355" y="1180" width="1628" height="891" frameX="-737" frameY="-1143" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back full-transition0004" x="7355" y="2798" width="1736" height="726" frameX="-613" frameY="-1319" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back full-transition0005" x="0" y="6409" width="1751" height="1078" frameX="-569" frameY="-885" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back idle10000" x="5733" y="0" width="1622" height="1417" frameX="-601" frameY="-575" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back idle10001" x="0" y="3661" width="1617" height="1422" frameX="-607" frameY="-566" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back idle20000" x="3637" y="6409" width="1886" height="1042" frameX="-687" frameY="-936" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back idle20001" x="5523" y="6409" width="1872" height="1030" frameX="-694" frameY="-947" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back idle30000" x="7355" y="3524" width="1736" height="726" frameX="-613" frameY="-1319" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back idle30001" x="7355" y="2071" width="1736" height="727" frameX="-615" frameY="-1323" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back down0000" x="0" y="7487" width="1914" height="988" frameX="-516" frameY="-1076" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back down0001" x="1914" y="7487" width="1998" height="912" frameX="-569" frameY="-1120" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back down0002" x="7355" y="0" width="1748" height="1180" frameX="-616" frameY="-812" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back left0000" x="1430" y="2020" width="2434" height="1537" frameX="0" frameY="-519" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back left0001" x="3874" y="5083" width="1843" height="1229" frameX="-405" frameY="-767" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back left0002" x="5733" y="1417" width="1562" height="1331" frameX="-639" frameY="-665" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back right0000" x="1654" y="0" width="2512" height="1727" frameX="-425" frameY="-162" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back right0001" x="1798" y="5083" width="2076" height="1310" frameX="-394" frameY="-592" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back right0002" x="1617" y="3661" width="1709" height="1420" frameX="-536" frameY="-539" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back up0000" x="0" y="0" width="1654" height="2020" frameX="-1004" frameY="0" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back up0001" x="0" y="2020" width="1430" height="1641" frameX="-878" frameY="-297" frameWidth="2937" frameHeight="2064" />
+<SubTexture name="front-back up0002" x="4166" y="0" width="1567" height="1481" frameX="-674" frameY="-434" frameWidth="2937" frameHeight="2064" />
+</TextureAtlas>

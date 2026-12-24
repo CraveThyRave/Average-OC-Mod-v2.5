@@ -1,20 +1,32 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TextureAtlas imagePath="fah-tiger.png">
-<SubTexture name="fah-tiger idle0000" x="510" y="0" width="304" height="365" frameX="-46" frameY="-22" frameWidth="387" frameHeight="398" />
-<SubTexture name="fah-tiger idle0001" x="512" y="754" width="312" height="332" frameX="-48" frameY="-55" frameWidth="387" frameHeight="398" />
-<SubTexture name="fah-tiger idle0002" x="1060" y="754" width="299" height="326" frameX="-54" frameY="-67" frameWidth="387" frameHeight="398" />
-<SubTexture name="fah-tiger right0000" x="249" y="389" width="282" height="359" frameX="-14" frameY="-11" frameWidth="294" frameHeight="389" />
-<SubTexture name="fah-tiger right0001" x="814" y="358" width="282" height="356" frameX="-15" frameY="-17" frameWidth="294" frameHeight="389" />
-<SubTexture name="fah-tiger right0002" x="814" y="0" width="284" height="358" frameX="-13" frameY="-15" frameWidth="294" frameHeight="389" />
-<SubTexture name="fah-tiger left0000" x="0" y="754" width="270" height="342" frameX="-21" frameY="-34" frameWidth="294" frameHeight="389" />
-<SubTexture name="fah-tiger left0001" x="1098" y="0" width="292" height="349" frameX="0" frameY="-34" frameWidth="294" frameHeight="389" />
-<SubTexture name="fah-tiger left0002" x="1098" y="349" width="283" height="348" frameX="-4" frameY="-37" frameWidth="294" frameHeight="389" />
-<SubTexture name="fah-tiger down0000" x="531" y="389" width="221" height="352" frameX="-33" frameY="-23" frameWidth="277" frameHeight="382" />
-<SubTexture name="fah-tiger down0001" x="824" y="754" width="236" height="330" frameX="-18" frameY="-45" frameWidth="277" frameHeight="382" />
-<SubTexture name="fah-tiger down0002" x="270" y="754" width="242" height="341" frameX="-13" frameY="-36" frameWidth="277" frameHeight="382" />
-<SubTexture name="fah-tiger down0003" x="270" y="754" width="242" height="341" frameX="-13" frameY="-36" frameWidth="277" frameHeight="382" />
-<SubTexture name="fah-tiger down0004" x="270" y="754" width="242" height="341" frameX="-13" frameY="-36" frameWidth="277" frameHeight="382" />
-<SubTexture name="fah-tiger up0000" x="0" y="389" width="249" height="365" frameX="-28" frameY="-35" frameWidth="317" frameHeight="408" />
-<SubTexture name="fah-tiger up0001" x="0" y="0" width="259" height="389" frameX="-23" frameY="-15" frameWidth="317" frameHeight="408" />
-<SubTexture name="fah-tiger up0002" x="259" y="0" width="251" height="380" frameX="-31" frameY="-23" frameWidth="317" frameHeight="408" />
+<TextureAtlas imagePath="fah-tiger.png" aomPadding="4">
+<SubTexture name="fah-tiger idle0000" x="826" y="4" width="304" height="365" frameX="-46" frameY="-22" frameWidth="387" frameHeight="398" />
+<SubTexture name="fah-tiger idle0001" x="4" y="1128" width="312" height="332" frameX="-48" frameY="-55" frameWidth="387" frameHeight="398" />
+<SubTexture name="fah-tiger idle0002" x="4" y="1468" width="299" height="326" frameX="-54" frameY="-67" frameWidth="387" frameHeight="398" />
+<SubTexture name="fah-tiger right0000" x="4" y="401" width="282" height="359" frameX="-14" frameY="-11" frameWidth="294" frameHeight="389" />
+<SubTexture name="fah-tiger right0001" x="586" y="401" width="282" height="356" frameX="-15" frameY="-17" frameWidth="294" frameHeight="389" />
+<SubTexture name="fah-tiger right0002" x="294" y="401" width="284" height="358" frameX="-13" frameY="-15" frameWidth="294" frameHeight="389" />
+<SubTexture name="fah-tiger left0000" x="1129" y="768" width="270" height="342" frameX="-21" frameY="-34" frameWidth="294" frameHeight="389" />
+<SubTexture name="fah-tiger left0001" x="233" y="768" width="292" height="349" frameX="0" frameY="-34" frameWidth="294" frameHeight="389" />
+<SubTexture name="fah-tiger left0002" x="533" y="768" width="283" height="348" frameX="-4" frameY="-37" frameWidth="294" frameHeight="389" />
+<SubTexture name="fah-tiger down0000" x="4" y="768" width="221" height="352" frameX="-33" frameY="-23" frameWidth="277" frameHeight="382" />
+<SubTexture name="fah-tiger down0001" x="669" y="1128" width="236" height="330" frameX="-18" frameY="-45" frameWidth="277" frameHeight="382" />
+<SubTexture name="fah-tiger down0002" x="1407" y="768" width="242" height="341" frameX="-13" frameY="-36" frameWidth="277" frameHeight="382" />
+<SubTexture name="fah-tiger down0003" x="1407" y="768" width="242" height="341" frameX="-13" frameY="-36" frameWidth="277" frameHeight="382" />
+<SubTexture name="fah-tiger down0004" x="1407" y="768" width="242" height="341" frameX="-13" frameY="-36" frameWidth="277" frameHeight="382" />
+<SubTexture name="fah-tiger up0000" x="1138" y="4" width="249" height="365" frameX="-28" frameY="-35" frameWidth="317" frameHeight="408" />
+<SubTexture name="fah-tiger up0001" x="4" y="4" width="259" height="389" frameX="-23" frameY="-15" frameWidth="317" frameHeight="408" />
+<SubTexture name="fah-tiger up0002" x="271" y="4" width="251" height="380" frameX="-31" frameY="-23" frameWidth="317" frameHeight="408" />
+<SubTexture name="fah-tiger alt down0000" x="824" y="768" width="297" height="343" frameX="-53" frameY="-18" frameWidth="378" frameHeight="370" />
+<SubTexture name="fah-tiger alt down0001" x="311" y="1468" width="328" height="326" frameX="-35" frameY="-33" frameWidth="378" frameHeight="370" />
+<SubTexture name="fah-tiger alt down0002" x="1273" y="1468" width="308" height="309" frameX="-58" frameY="-51" frameWidth="378" frameHeight="370" />
+<SubTexture name="fah-tiger alt up0000" x="1395" y="4" width="299" height="360" frameX="-45" frameY="-23" frameWidth="397" frameHeight="411" />
+<SubTexture name="fah-tiger alt up0001" x="876" y="401" width="296" height="353" frameX="-53" frameY="-21" frameWidth="397" frameHeight="411" />
+<SubTexture name="fah-tiger alt up0002" x="530" y="4" width="288" height="374" frameX="-46" frameY="-4" frameWidth="397" frameHeight="411" />
+<SubTexture name="fah-tiger alt right0000" x="647" y="1468" width="308" height="321" frameX="-29" frameY="-20" frameWidth="377" frameHeight="353" />
+<SubTexture name="fah-tiger alt right0001" x="324" y="1128" width="337" height="332" frameX="-34" frameY="-6" frameWidth="377" frameHeight="353" />
+<SubTexture name="fah-tiger alt right0002" x="913" y="1128" width="310" height="329" frameX="-52" frameY="-5" frameWidth="377" frameHeight="353" />
+<SubTexture name="fah-tiger alt left0000" x="963" y="1468" width="302" height="319" frameX="-34" frameY="-23" frameWidth="342" frameHeight="354" />
+<SubTexture name="fah-tiger alt left0001" x="1180" y="401" width="309" height="353" frameX="0" frameY="-1" frameWidth="342" frameHeight="354" />
+<SubTexture name="fah-tiger alt left0002" x="1231" y="1128" width="304" height="328" frameX="-3" frameY="-12" frameWidth="342" frameHeight="354" />
 </TextureAtlas>

@@ -1,0 +1,139 @@
+{
+  "healthbar_colors": [
+    217,
+    210,
+    116
+  ],
+  "position": [
+    0,
+    90
+  ],
+  "icon_hud": "Auto",
+  "icon_settings": {
+    "animations": [],
+    "preview": {
+      "alignToBar": true,
+      "player": false,
+      "downscroll": false,
+      "layout": "fah",
+      "scale": 0.6724719101123596
+    },
+    "name": "horrorland-monster-icons",
+    "offset": {
+      "x": 0,
+      "y": -6
+    }
+  },
+  "scale": 1,
+  "no_antialiasing": false,
+  "camera_position": [
+    0,
+    0
+  ],
+  "image": "Characters/monster-doo",
+  "sing_duration": 4,
+  "healthicon": "horrorland-monster-icons",
+  "flip_x": false,
+  "animations": [
+    {
+      "loop": true,
+      "offsets": [
+        0,
+        0
+      ],
+      "anim": "idle",
+      "fps": 8,
+      "name": "monster-doo idle",
+      "indices": []
+    },
+    {
+      "loop": false,
+      "offsets": [
+        -7,
+        0
+      ],
+      "anim": "singLEFT",
+      "fps": 14,
+      "name": "monster-doo left",
+      "indices": []
+    },
+    {
+      "loop": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "anim": "singLEFT-alt",
+      "fps": 14,
+      "name": "monster-doo left",
+      "indices": []
+    },
+    {
+      "loop": false,
+      "offsets": [
+        6,
+        -10
+      ],
+      "anim": "singDOWN",
+      "fps": 14,
+      "name": "monster-doo down",
+      "indices": []
+    },
+    {
+      "loop": false,
+      "offsets": [
+        6,
+        -10
+      ],
+      "anim": "singDOWN-alt",
+      "fps": 14,
+      "name": "monster-doo down",
+      "indices": []
+    },
+    {
+      "loop": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "anim": "singUP",
+      "fps": 14,
+      "name": "monster-doo up",
+      "indices": []
+    },
+    {
+      "loop": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "anim": "singUP-alt",
+      "fps": 14,
+      "name": "monster-doo up",
+      "indices": []
+    },
+    {
+      "loop": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "anim": "singRIGHT",
+      "fps": 14,
+      "name": "monster-doo right",
+      "indices": []
+    },
+    {
+      "loop": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "anim": "singRIGHT-alt",
+      "fps": 14,
+      "name": "monster-doo right",
+      "indices": []
+    }
+  ],
+  "extra_images": []
+}

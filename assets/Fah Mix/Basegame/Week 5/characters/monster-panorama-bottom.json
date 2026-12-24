@@ -1,0 +1,117 @@
+{
+  "healthbar_colors": [
+    217,
+    210,
+    116
+  ],
+  "icon_settings": {
+    "animations": [],
+    "preview": {
+      "alignToBar": true,
+      "player": false,
+      "downscroll": false,
+      "layout": "fah",
+      "scale": 0.6724719101123596
+    },
+    "name": "horrorland-monster-icons",
+    "offset": {
+      "x": 0,
+      "y": -6
+    }
+  },
+  "icon_hud": "Auto",
+  "position": [
+    0,
+    0
+  ],
+  "no_antialiasing": false,
+  "scale": 1,
+  "image": "Stage/Fog/bottom",
+  "camera_position": [
+    0,
+    0
+  ],
+  "sing_duration": 4,
+  "healthicon": "horrorland-monster-icons",
+  "flip_x": false,
+  "extra_images": [],
+  "animations": [
+    {
+      "anim": "idle",
+      "name": "bottom idle1",
+      "fps": 6,
+      "loop": true,
+      "indices": [],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "idle2",
+      "name": "bottom idle2",
+      "fps": 6,
+      "loop": true,
+      "indices": [],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "transition",
+      "name": "bottom transition",
+      "fps": 12,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singLEFT",
+      "name": "bottom left",
+      "fps": 14,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singDOWN",
+      "name": "bottom down",
+      "fps": 14,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singUP",
+      "name": "bottom up",
+      "fps": 14,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singRIGHT",
+      "name": "bottom right",
+      "fps": 14,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        0,
+        0
+      ]
+    }
+  ]
+}

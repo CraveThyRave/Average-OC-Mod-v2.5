@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fog-bg.png">
+<SubTexture name="fog-bg bg-lines0000" x="3422" y="0" width="3425" height="2006" frameX="-31" frameY="-16" frameWidth="3485" frameHeight="2045" />
+<SubTexture name="fog-bg bg-lines0001" x="0" y="0" width="3422" height="2027" frameX="-26" frameY="-18" frameWidth="3485" frameHeight="2045" />
+<SubTexture name="fog-bg bg-lines0002" x="0" y="2027" width="3485" height="1999" frameX="0" frameY="0" frameWidth="3485" frameHeight="2045" />
+</TextureAtlas>
