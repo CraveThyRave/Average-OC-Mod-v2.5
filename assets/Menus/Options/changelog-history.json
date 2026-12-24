@@ -66,5 +66,9 @@
   {
     "version": "2.5.68",
     "notes": "2.5 - Merry Christmas (Eve)!\nAdded Winter Horrorland [FAH MIX], Addition\nAdded full Basegame Fah Mix Completion reward, Addition\nAdded 1 Achievement, Addition\nAdded 1 Loading Screen, Addition\nAdded 1 Completion Achievement, Addition\nAdded 1 Bin prize, Addition\nAdded Edd to credits, Addition\nMade the next note you have to hit light up slightly, Tweak\nChanged pixel font, Tweak"
+  },
+  {
+    "version": "2.5.69",
+    "notes": "2.5 - Merry Bugfix!\nLike 8 bug fixes I won't list to avoid spoilers, Bugfix"
   }
 ]
