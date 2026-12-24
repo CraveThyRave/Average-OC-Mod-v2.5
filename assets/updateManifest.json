@@ -1,44 +1,12 @@
 {
   "format": 2,
-  "version": "2.5.69",
-  "baseVersion": "2.5.68",
+  "version": "2.5.70",
+  "baseVersion": "2.5.69",
   "files": [
     {
-      "path": "assets/Fah Mix/Basegame/Week 5/songs/winter-horrorland/BF.ogg",
-      "size": 3735940,
-      "sha256": "7dfcd0d15e7096e45ea7fe2dc9393af70ca7cfb4fb55f092a678d9a940309594",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 5/songs/winter-horrorland/Dad.ogg",
-      "size": 4130027,
-      "sha256": "fe45fa1bd0eb085fa9992763639659fa64dc47137fb684951dd7a67d88c15e08",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 5/songs/winter-horrorland/Inst.ogg",
-      "size": 4665850,
-      "sha256": "10b09d4e754ef085307f17983387609f750baefc0c432e2a692bae4b4e6bc2ed",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Menus/Options/changelog-history.json",
-      "size": 9986,
-      "sha256": "0c74882c29d010c2f32d99189e9dc5b6ce0b5be2755bde8e5eef0ccf44e871e0",
-      "textSha256": "0c74882c29d010c2f32d99189e9dc5b6ce0b5be2755bde8e5eef0ccf44e871e0",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Menus/Options/changelog.txt",
-      "size": 75,
-      "sha256": "b400670ded0664aae53a54e59885259af52dbf32dbfd2734e3fc3d964ee0f79c",
-      "textSha256": "b400670ded0664aae53a54e59885259af52dbf32dbfd2734e3fc3d964ee0f79c",
-      "change": "changed"
-    },
-    {
       "path": "Average OC Mod.exe",
-      "size": 65338880,
-      "sha256": "4352ce665b1cd85522030e03dd3aa614bd42ec5d268f17317000094b2dcbbd85",
+      "size": 65340416,
+      "sha256": "434d56893a2453ce077a162ac5ee299a8146c61a50423f0a94eb5571f0830df6",
       "change": "changed"
     }
   ],
