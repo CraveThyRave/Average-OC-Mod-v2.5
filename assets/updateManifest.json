@@ -1,5 +1,5 @@
 {
-  "version": "2.5.69",
+  "version": "2.5.70",
   "files": [
     {
       "path": ".gitattributes",
@@ -14159,8 +14159,8 @@
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 65338880,
-      "sha256": "4352ce665b1cd85522030e03dd3aa614bd42ec5d268f17317000094b2dcbbd85"
+      "size": 65340416,
+      "sha256": "434d56893a2453ce077a162ac5ee299a8146c61a50423f0a94eb5571f0830df6"
     },
     {
       "path": "icon.ico",
