@@ -62,5 +62,9 @@
   {
     "version": "2.5.67",
     "notes": "2.5 - BRO IM SORRY OKAY\nfixed an issue with week2 and its loading, Bugfix\nreverted the input system until a later time, Bugfix"
+  },
+  {
+    "version": "2.5.68",
+    "notes": "2.5 - Merry Christmas (Eve)!\nAdded Winter Horrorland [FAH MIX], Addition\nAdded full Basegame Fah Mix Completion reward, Addition\nAdded 1 Achievement, Addition\nAdded 1 Loading Screen, Addition\nAdded 1 Completion Achievement, Addition\nAdded 1 Bin prize, Addition\nAdded Edd to credits, Addition\nMade the next note you have to hit light up slightly, Tweak\nChanged pixel font, Tweak"
   }
 ]

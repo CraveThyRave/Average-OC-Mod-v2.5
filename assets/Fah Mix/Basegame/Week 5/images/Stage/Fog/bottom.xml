@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bottom.png">
+<SubTexture name="bottom idle10000" x="5753" y="0" width="1741" height="1219" frameX="-492" frameY="-796" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom idle10001" x="5753" y="0" width="1741" height="1219" frameX="-492" frameY="-796" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom idle10002" x="0" y="5184" width="1756" height="1203" frameX="-468" frameY="-812" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom idle10003" x="0" y="5184" width="1756" height="1203" frameX="-468" frameY="-812" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom idle20000" x="0" y="2015" width="1281" height="1745" frameX="-731" frameY="-270" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom idle20001" x="1281" y="2015" width="1270" height="1730" frameX="-736" frameY="-285" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom idle20002" x="1281" y="2015" width="1270" height="1730" frameX="-736" frameY="-285" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom idle20003" x="1281" y="2015" width="1270" height="1730" frameX="-736" frameY="-285" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom transition0000" x="5753" y="0" width="1741" height="1219" frameX="-492" frameY="-796" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom transition0001" x="4152" y="1520" width="1521" height="1427" frameX="-623" frameY="-588" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom transition0002" x="1281" y="2015" width="1270" height="1730" frameX="-736" frameY="-285" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom down0000" x="1756" y="5184" width="2427" height="948" frameX="-501" frameY="-1067" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom down0001" x="5753" y="3510" width="1626" height="1050" frameX="-550" frameY="-965" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom down0002" x="5753" y="2438" width="1636" height="1072" frameX="-505" frameY="-943" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom left0000" x="1234" y="0" width="1638" height="1947" frameX="0" frameY="-68" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom left0001" x="4152" y="0" width="1601" height="1520" frameX="-265" frameY="-495" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom left0002" x="1957" y="3760" width="1675" height="1322" frameX="-358" frameY="-693" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom right0000" x="0" y="3760" width="1957" height="1424" frameX="-1177" frameY="-591" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom right0001" x="3632" y="3760" width="1693" height="1293" frameX="-826" frameY="-722" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom right0002" x="5753" y="1219" width="1443" height="1219" frameX="-741" frameY="-796" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom up0000" x="0" y="0" width="1234" height="2015" frameX="-856" frameY="0" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom up0001" x="2872" y="0" width="1280" height="1792" frameX="-1023" frameY="-223" frameWidth="3134" frameHeight="2015" />
+<SubTexture name="bottom up0002" x="2551" y="2015" width="1441" height="1564" frameX="-698" frameY="-451" frameWidth="3134" frameHeight="2015" />
+</TextureAtlas>

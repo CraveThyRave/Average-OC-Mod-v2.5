@@ -1,3 +1,10 @@
-2.5 - BRO IM SORRY OKAY
-fixed an issue with week2 and its loading, Bugfix
-reverted the input system until a later time, Bugfix
+2.5 - Merry Christmas (Eve)!
+Added Winter Horrorland [FAH MIX], Addition
+Added full Basegame Fah Mix Completion reward, Addition
+Added 1 Achievement, Addition
+Added 1 Loading Screen, Addition
+Added 1 Completion Achievement, Addition
+Added 1 Bin prize, Addition
+Added Edd to credits, Addition
+Made the next note you have to hit light up slightly, Tweak
+Changed pixel font, Tweak

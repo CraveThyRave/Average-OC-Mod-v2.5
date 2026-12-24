@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="cieling.png">
+<SubTexture name="cieling down0000" x="6376" y="4519" width="1905" height="1466" frameX="-784" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling down0001" x="6376" y="3032" width="1935" height="1487" frameX="-850" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling down0002" x="6376" y="1543" width="1762" height="1489" frameX="-904" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling idle0000" x="6376" y="0" width="2287" height="1543" frameX="-762" frameY="-40" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling idle0001" x="3810" y="4311" width="2103" height="1560" frameX="-767" frameY="-34" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling idle0002" x="3810" y="4311" width="2103" height="1560" frameX="-767" frameY="-34" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling idle0003" x="3810" y="4311" width="2103" height="1560" frameX="-767" frameY="-34" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling left0000" x="2649" y="0" width="1999" height="1977" frameX="0" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling left0001" x="4648" y="1798" width="1722" height="1689" frameX="-274" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling left0002" x="2325" y="4311" width="1485" height="1687" frameX="-564" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling right0000" x="0" y="4311" width="2325" height="1709" frameX="-1202" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling right0001" x="1542" y="2415" width="1850" height="1875" frameX="-1136" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling right0002" x="4648" y="0" width="1728" height="1798" frameX="-1007" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling up0000" x="0" y="0" width="1402" height="2415" frameX="-999" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling up0001" x="1402" y="0" width="1247" height="2279" frameX="-724" frameY="0" frameWidth="3527" frameHeight="2438" />
+<SubTexture name="cieling up0002" x="0" y="2415" width="1542" height="1896" frameX="-843" frameY="0" frameWidth="3527" frameHeight="2438" />
+</TextureAtlas>

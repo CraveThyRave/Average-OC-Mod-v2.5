@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="monster-behind.png" aomPadding="4">
+  <SubTexture name="monster-behind trans0000" x="1029" y="10380" width="450" height="727" frameX="-1" frameY="-20" frameWidth="451" frameHeight="753" />
+  <SubTexture name="monster-behind trans0001" x="1487" y="10380" width="422" height="749" frameX="0" frameY="-4" frameWidth="451" frameHeight="753" />
+  <SubTexture name="monster-behind trans0002" x="4" y="10778" width="389" height="612" frameX="-15" frameY="-9" frameWidth="451" frameHeight="753" />
+  <SubTexture name="monster-behind trans0003" x="1610" y="8897" width="298" height="409" frameX="-35" frameY="0" frameWidth="451" frameHeight="753" />
+  <SubTexture name="monster-behind idle0000" x="490" y="10571" width="433" height="825" frameX="-335" frameY="-308" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind idle0001" x="643" y="6021" width="622" height="769" frameX="-295" frameY="-400" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind idle0002" x="4" y="8328" width="546" height="985" frameX="-333" frameY="-191" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind idle0003" x="660" y="4194" width="645" height="1124" frameX="-362" frameY="-25" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind idle0004" x="1242" y="6869" width="583" height="1016" frameX="-266" frameY="-149" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind down0000" x="4" y="9321" width="509" height="573" frameX="-224" frameY="-596" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind down0001" x="1448" y="1609" width="468" height="551" frameX="-348" frameY="-592" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind down0002" x="558" y="9144" width="512" height="620" frameX="-279" frameY="-510" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind down0003" x="1089" y="8897" width="513" height="690" frameX="-305" frameY="-433" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind right0000" x="4" y="741" width="841" height="822" frameX="-279" frameY="-308" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind right0001" x="4" y="1571" width="715" height="735" frameX="-267" frameY="-400" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind right0002" x="630" y="6798" width="604" height="689" frameX="-269" frameY="-465" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind right0003" x="521" y="9772" width="500" height="791" frameX="-288" frameY="-350" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind up0000" x="4" y="7231" width="600" height="1089" frameX="-234" frameY="-42" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind up0001" x="689" y="3204" width="650" height="982" frameX="-245" frameY="-148" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind up0002" x="612" y="7495" width="580" height="912" frameX="-238" frameY="-222" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind up0003" x="1448" y="2168" width="455" height="821" frameX="-285" frameY="-298" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind left0000" x="975" y="672" width="876" height="929" frameX="0" frameY="-209" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind left0001" x="4" y="5646" width="631" height="807" frameX="-163" frameY="-290" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind left0002" x="4" y="6461" width="618" height="762" frameX="-214" frameY="-382" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind left0003" x="1078" y="9595" width="505" height="777" frameX="-253" frameY="-359" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind up0004" x="4" y="3663" width="648" height="1102" frameX="-150" frameY="-12" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind up0005" x="1313" y="4194" width="602" height="1039" frameX="-165" frameY="-99" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind up0006" x="1273" y="6021" width="614" height="840" frameX="-164" frameY="-272" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind up0007" x="1347" y="3204" width="541" height="799" frameX="-269" frameY="-328" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind left0004" x="727" y="1609" width="713" height="980" frameX="-124" frameY="-126" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind left0005" x="4" y="4773" width="645" height="865" frameX="-166" frameY="-243" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind left0006" x="1200" y="7893" width="533" height="996" frameX="-249" frameY="-142" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind left0007" x="4" y="9902" width="478" height="868" frameX="-296" frameY="-258" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind down0004" x="4" y="2314" width="702" height="679" frameX="-67" frameY="-481" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind down0005" x="4" y="3001" width="677" height="654" frameX="-128" frameY="-469" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind down0006" x="657" y="5326" width="639" height="687" frameX="-196" frameY="-454" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind down0007" x="558" y="8415" width="523" height="721" frameX="-228" frameY="-408" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind right0004" x="4" y="4" width="963" height="729" frameX="-333" frameY="-434" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind right0005" x="975" y="4" width="911" height="660" frameX="-264" frameY="-511" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind right0006" x="714" y="2597" width="687" height="599" frameX="-285" frameY="-540" frameWidth="1296" frameHeight="1176" />
+  <SubTexture name="monster-behind right0007" x="1313" y="5241" width="602" height="604" frameX="-294" frameY="-518" frameWidth="1296" frameHeight="1176" />
+</TextureAtlas>

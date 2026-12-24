@@ -238,6 +238,66 @@
 				0
 			],
 			"name": "fah screech"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				215,
+				77
+			],
+			"anim": "singLEFT-alt",
+			"fps": 10,
+			"name": "fah alt left",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"offsets": [
+				188,
+				103
+			],
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"fps": 10,
+			"anim": "singDOWN-alt",
+			"loop": false,
+			"name": "fah alt down"
+		},
+		{
+			"offsets": [
+				166,
+				107
+			],
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"fps": 10,
+			"anim": "singUP-alt",
+			"loop": false,
+			"name": "fah alt up"
+		},
+		{
+			"offsets": [
+				91,
+				81
+			],
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"fps": 10,
+			"anim": "singRIGHT-alt",
+			"loop": false,
+			"name": "fah alt right"
 		}
 	],
 	"extra_images": []

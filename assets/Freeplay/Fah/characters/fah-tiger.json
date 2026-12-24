@@ -4,11 +4,6 @@
 		157,
 		57
 	],
-	"position": [
-		220,
-		0
-	],
-	"icon_hud": "Auto",
 	"icon_settings": {
 		"animations": [],
 		"preview": {
@@ -23,88 +18,153 @@
 			"y": 0
 		}
 	},
-	"no_antialiasing": false,
+	"icon_hud": "Auto",
+	"position": [
+		220,
+		0
+	],
 	"scale": 1,
-	"image": "characters/fah/fah-tiger",
+	"no_antialiasing": false,
 	"camera_position": [
 		-220,
 		-180
 	],
+	"image": "characters/fah/fah-tiger",
 	"sing_duration": 4,
 	"healthicon": "fah-tiger",
 	"flip_x": false,
+	"extra_images": [],
 	"animations": [
 		{
-			"loop": true,
 			"offsets": [
 				170,
 				109
 			],
-			"anim": "idle",
+			"loop": true,
 			"fps": 8,
-			"name": "fah-tiger idle",
-			"indices": []
+			"anim": "idle",
+			"indices": [],
+			"name": "fah-tiger idle"
 		},
 		{
+			"loop": false,
 			"offsets": [
 				160,
 				129
 			],
+			"anim": "singUP",
+			"fps": 10,
+			"name": "fah-tiger up",
 			"indices": [
 				1,
 				2,
 				0
-			],
-			"fps": 10,
-			"anim": "singUP",
-			"loop": false,
-			"name": "fah-tiger up"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				113,
 				98
 			],
+			"anim": "singDOWN",
+			"fps": 10,
+			"name": "fah-tiger down",
 			"indices": [
 				1,
 				2,
 				0
-			],
-			"fps": 10,
-			"anim": "singDOWN",
-			"loop": false,
-			"name": "fah-tiger down"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				156,
 				105
 			],
+			"anim": "singLEFT",
+			"fps": 10,
+			"name": "fah-tiger left",
 			"indices": [
 				1,
 				2,
 				0
-			],
-			"fps": 10,
-			"anim": "singLEFT",
-			"loop": false,
-			"name": "fah-tiger left"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				81,
 				99
 			],
+			"anim": "singRIGHT",
+			"fps": 10,
+			"name": "fah-tiger right",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				170,
+				100
+			],
+			"anim": "singDOWN-alt",
+			"fps": 10,
+			"name": "fah-tiger alt down",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				180,
+				120
+			],
+			"anim": "singUP-alt",
+			"fps": 10,
+			"name": "fah-tiger alt up",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"offsets": [
+				110,
+				80
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singRIGHT-alt",
 			"indices": [
 				1,
 				2,
 				0
 			],
-			"fps": 10,
-			"anim": "singRIGHT",
+			"name": "fah-tiger alt right"
+		},
+		{
+			"offsets": [
+				190,
+				68
+			],
 			"loop": false,
-			"name": "fah-tiger right"
+			"fps": 10,
+			"anim": "singLEFT-alt",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "fah-tiger alt left"
 		}
-	],
-	"extra_images": []
+	]
 }

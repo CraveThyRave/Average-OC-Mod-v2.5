@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="monster-peeker.png" aomPadding="4">
+  <SubTexture name="monster-peeker peeker0000" x="2619" y="7143" width="832" height="1736" frameX="-74" frameY="-220" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker peeker0001" x="1766" y="7143" width="845" height="1742" frameX="-63" frameY="-216" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker peeker0002" x="890" y="6986" width="868" height="1774" frameX="-61" frameY="-228" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker peeker0003" x="4" y="5461" width="878" height="1759" frameX="-63" frameY="-217" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker peeker0004" x="898" y="4107" width="881" height="1755" frameX="-63" frameY="-217" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker down0000" x="1568" y="13241" width="677" height="1609" frameX="-39" frameY="-189" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker down0001" x="2361" y="13071" width="715" height="1406" frameX="-79" frameY="-262" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker down0002" x="802" y="11734" width="782" height="1407" frameX="-9" frameY="-254" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker down0003" x="4" y="4061" width="886" height="1392" frameX="-44" frameY="-260" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker left0000" x="1635" y="10458" width="782" height="1473" frameX="-88" frameY="-35" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker left0001" x="2671" y="5641" width="773" height="1459" frameX="-86" frameY="-116" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker left0002" x="833" y="10248" width="794" height="1478" frameX="-67" frameY="-128" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker left0003" x="4" y="8610" width="866" height="1465" frameX="-18" frameY="-199" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker right0000" x="1008" y="1311" width="975" height="1414" frameX="-11" frameY="-602" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker right0001" x="1991" y="1508" width="955" height="1403" frameX="-42" frameY="-463" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker right0002" x="4" y="7228" width="868" height="1374" frameX="-58" frameY="-372" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker right0003" x="1787" y="4408" width="876" height="1350" frameX="-74" frameY="-315" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker up0000" x="2317" y="4" width="997" height="1496" frameX="-56" frameY="-271" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker up0001" x="4" y="2633" width="968" height="1420" frameX="-32" frameY="-248" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker up0002" x="980" y="2733" width="939" height="1366" frameX="-12" frameY="-282" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker up0003" x="1927" y="2919" width="883" height="1481" frameX="-43" frameY="-228" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker down-alt0000" x="890" y="5870" width="869" height="1108" frameX="0" frameY="-378" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker down-alt0001" x="2425" y="11822" width="769" height="1241" frameX="0" frameY="-345" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker down-alt0002" x="2818" y="2919" width="607" height="1405" frameX="-28" frameY="-251" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker down-alt0003" x="1481" y="14858" width="638" height="1447" frameX="-51" frameY="-202" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker left-alt0000" x="802" y="13149" width="758" height="1174" frameX="-97" frameY="0" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker left-alt0001" x="2671" y="4408" width="779" height="1225" frameX="-101" frameY="-70" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker left-alt0002" x="1592" y="11939" width="761" height="1294" frameX="-117" frameY="-208" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker left-alt0003" x="2538" y="10388" width="786" height="1426" frameX="-130" frameY="-233" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker right-alt0000" x="757" y="14846" width="716" height="1517" frameX="-79" frameY="-700" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker right-alt0001" x="4" y="14846" width="745" height="1472" frameX="-90" frameY="-670" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker right-alt0002" x="1711" y="8893" width="819" height="1557" frameX="-55" frameY="-502" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker right-alt0003" x="4" y="10083" width="821" height="1578" frameX="-62" frameY="-355" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker up-alt0000" x="1170" y="4" width="1139" height="1299" frameX="-48" frameY="-309" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker up-alt0001" x="4" y="4" width="1158" height="1296" frameX="-55" frameY="-278" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker up-alt0002" x="4" y="1308" width="996" height="1317" frameX="-20" frameY="-256" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker up-alt0003" x="1787" y="5766" width="872" height="1369" frameX="-37" frameY="-270" frameWidth="1219" frameHeight="2217" />
+  <SubTexture name="monster-peeker trans-out0000" x="2619" y="8887" width="832" height="1493" frameX="-49" frameY="-36" frameWidth="881" frameHeight="1589" />
+  <SubTexture name="monster-peeker trans-out0001" x="878" y="8768" width="825" height="1472" frameX="0" frameY="-44" frameWidth="881" frameHeight="1589" />
+  <SubTexture name="monster-peeker trans-out0002" x="4" y="11669" width="790" height="1572" frameX="0" frameY="-11" frameWidth="881" frameHeight="1589" />
+  <SubTexture name="monster-peeker trans-out0003" x="4" y="13249" width="756" height="1589" frameX="0" frameY="0" frameWidth="881" frameHeight="1589" />
+</TextureAtlas>

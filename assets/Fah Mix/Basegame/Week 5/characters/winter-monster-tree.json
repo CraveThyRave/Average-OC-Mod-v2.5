@@ -1,0 +1,206 @@
+{
+  "healthbar_colors": [
+    217,
+    210,
+    116
+  ],
+  "icon_settings": {
+    "animations": [],
+    "preview": {
+      "alignToBar": true,
+      "player": false,
+      "downscroll": false,
+      "layout": "fah",
+      "scale": 0.6724719101123596
+    },
+    "name": "horrorland-monster-icons",
+    "offset": {
+      "x": 0,
+      "y": -6
+    }
+  },
+  "icon_hud": "Auto",
+  "position": [
+    0,
+    0
+  ],
+  "no_antialiasing": false,
+  "scale": 1,
+  "image": "Characters/tree-monster",
+  "camera_position": [
+    0,
+    0
+  ],
+  "sing_duration": 4,
+  "healthicon": "horrorland-monster-icons",
+  "flip_x": false,
+  "extra_images": [],
+  "animations": [
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "loop": true,
+      "fps": 8,
+      "anim": "idle",
+      "indices": [],
+      "name": "tree-monster idle"
+    },
+    {
+      "offsets": [
+        230,
+        10
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singLEFT",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "tree-monster left"
+    },
+    {
+      "offsets": [
+        230,
+        40
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singLEFT-alt",
+      "indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "name": "tree-monster left"
+    },
+    {
+      "offsets": [
+        210,
+        30
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singDOWN",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "tree-monster down"
+    },
+    {
+      "offsets": [
+        220,
+        40
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singDOWN-alt",
+      "indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "name": "tree-monster down"
+    },
+    {
+      "offsets": [
+        211,
+        40
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singUP",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "tree-monster up"
+    },
+    {
+      "offsets": [
+        220,
+        60
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singUP-alt",
+      "indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "name": "tree-monster up"
+    },
+    {
+      "offsets": [
+        220,
+        40
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singRIGHT",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "tree-monster right"
+    },
+    {
+      "offsets": [
+        220,
+        40
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singRIGHT-alt",
+      "indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "name": "tree-monster right"
+    },
+    {
+      "offsets": [
+        -113,
+        -156
+      ],
+      "loop": false,
+      "fps": 16,
+      "anim": "tp",
+      "indices": [],
+      "name": "tree-monster tree-out"
+    },
+    {
+      "offsets": [
+        -113,
+        -156
+      ],
+      "loop": false,
+      "fps": 16,
+      "anim": "tp-in",
+      "indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "name": "tree-monster tree-out"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="tree-monster.png" aomPadding="4">
+  <SubTexture name="tree-monster idle0000" x="3257" y="3509" width="655" height="815" frameX="-53" frameY="-156" frameWidth="769" frameHeight="997" />
+  <SubTexture name="tree-monster idle0001" x="782" y="4313" width="696" height="749" frameX="-11" frameY="-248" frameWidth="769" frameHeight="997" />
+  <SubTexture name="tree-monster idle0002" x="1931" y="925" width="722" height="889" frameX="-15" frameY="-74" frameWidth="769" frameHeight="997" />
+  <SubTexture name="tree-monster idle0003" x="1931" y="4" width="731" height="913" frameX="0" frameY="0" frameWidth="769" frameHeight="997" />
+  <SubTexture name="tree-monster idle0004" x="4" y="955" width="696" height="863" frameX="-73" frameY="-63" frameWidth="769" frameHeight="997" />
+  <SubTexture name="tree-monster left0000" x="1318" y="4" width="605" height="920" frameX="-166" frameY="-34" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster left0001" x="3308" y="910" width="590" height="893" frameX="-251" frameY="-80" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster left0002" x="4" y="2682" width="676" height="811" frameX="-192" frameY="-156" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster left0003" x="4" y="1843" width="721" height="831" frameX="-266" frameY="-104" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster up0000" x="1531" y="1822" width="906" height="852" frameX="-134" frameY="-46" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster up0001" x="2286" y="3532" width="901" height="797" frameX="-140" frameY="-64" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster up0002" x="2445" y="2672" width="804" height="852" frameX="-166" frameY="-104" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster up0003" x="782" y="3501" width="755" height="804" frameX="-209" frameY="-171" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster right0000" x="1376" y="2682" width="763" height="811" frameX="-386" frameY="-157" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster right0001" x="2661" y="1811" width="763" height="853" frameX="-355" frameY="-97" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster right0002" x="733" y="2670" width="635" height="815" frameX="-321" frameY="-152" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster right0003" x="733" y="1843" width="761" height="819" frameX="-353" frameY="-149" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster down0000" x="4" y="4314" width="647" height="741" frameX="-289" frameY="-216" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster down0001" x="1486" y="5047" width="729" height="678" frameX="-249" frameY="-297" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster down0002" x="4" y="5063" width="696" height="727" frameX="-243" frameY="-275" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster down0003" x="3195" y="4332" width="660" height="765" frameX="-277" frameY="-207" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster down0004" x="708" y="5070" width="618" height="672" frameX="-320" frameY="-339" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster down0005" x="2223" y="5729" width="630" height="587" frameX="-309" frameY="-373" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster down0006" x="722" y="4" width="588" height="938" frameX="-347" frameY="-52" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster down0007" x="2670" y="910" width="630" height="893" frameX="-312" frameY="-81" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster left0004" x="2253" y="5034" width="893" height="687" frameX="-45" frameY="-350" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster left0005" x="708" y="5750" width="946" height="582" frameX="0" frameY="-389" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster left0006" x="2253" y="4337" width="853" height="689" frameX="-103" frameY="-268" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster left0007" x="4" y="3501" width="770" height="805" frameX="-185" frameY="-167" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster right0004" x="2861" y="5734" width="924" height="586" frameX="-196" frameY="-376" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster right0005" x="3154" y="5105" width="801" height="621" frameX="-184" frameY="-335" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster right0006" x="1486" y="4313" width="759" height="726" frameX="-171" frameY="-255" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster right0007" x="1545" y="3501" width="733" height="804" frameX="-216" frameY="-160" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster up0004" x="3257" y="2672" width="647" height="829" frameX="-311" frameY="-158" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster up0005" x="4" y="4" width="710" height="943" frameX="-338" frameY="-21" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster up0006" x="2670" y="4" width="715" height="898" frameX="-310" frameY="-76" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster up0007" x="722" y="950" width="801" height="885" frameX="-251" frameY="-126" frameWidth="1149" frameHeight="1037" />
+  <SubTexture name="tree-monster tree-out0000" x="3393" y="4" width="543" height="696" frameX="0" frameY="-8" frameWidth="543" frameHeight="704" />
+  <SubTexture name="tree-monster tree-out0001" x="3432" y="1811" width="482" height="623" frameX="-29" frameY="-3" frameWidth="543" frameHeight="704" />
+  <SubTexture name="tree-monster tree-out0002" x="1531" y="932" width="365" height="559" frameX="-89" frameY="0" frameWidth="543" frameHeight="704" />
+  <SubTexture name="tree-monster tree-out0003" x="1662" y="5733" width="301" height="427" frameX="-130" frameY="-1" frameWidth="543" frameHeight="704" />
+</TextureAtlas>
