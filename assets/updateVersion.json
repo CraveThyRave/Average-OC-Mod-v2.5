@@ -1,8 +1,8 @@
 {
   "format": 2,
   "version": "2.5.0",
-  "manifestSize": 563,
-  "manifestSha256": "0687ab20d3e17e10d0431cde340d229f1ff1a0352ab38fd77a02114139f0a7f0",
-  "inventorySize": 606132,
-  "inventorySha256": "a3779bd889f64c4164d5567590b011262f63cb247d1704956561e28aeb898395"
+  "manifestSize": 282,
+  "manifestSha256": "c7e86984a21edc9634855a557086169bc2380cb73911e89811ca680c90755d8a",
+  "inventorySize": 630870,
+  "inventorySha256": "63dc2b170afe8a46a28e917237b32611fd531c1b1ace86116f08daa0785e57ab"
 }

@@ -1,0 +1,190 @@
+{
+  "healthbar_colors": [
+    217,
+    210,
+    116
+  ],
+  "icon_settings": {
+    "animations": [],
+    "preview": {
+      "alignToBar": true,
+      "player": false,
+      "downscroll": false,
+      "layout": "fah",
+      "scale": 0.6724719101123596
+    },
+    "name": "horrorland-monster-icons",
+    "offset": {
+      "x": 0,
+      "y": -6
+    }
+  },
+  "icon_hud": "Auto",
+  "position": [
+    0,
+    0
+  ],
+  "no_antialiasing": false,
+  "scale": 1,
+  "image": "Characters/monster-topleft",
+  "camera_position": [
+    0,
+    0
+  ],
+  "sing_duration": 4,
+  "healthicon": "horrorland-monster-icons",
+  "flip_x": false,
+  "extra_images": [],
+  "animations": [
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "loop": true,
+      "fps": 8,
+      "anim": "idle",
+      "indices": [],
+      "name": "monster-topleft idle"
+    },
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singLEFT",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "monster-topleft left"
+    },
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singLEFT-alt",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "monster-topleft left-alt"
+    },
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singDOWN",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "monster-topleft down"
+    },
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singDOWN-alt",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "monster-topleft down-alt"
+    },
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singUP",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "monster-topleft up"
+    },
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singUP-alt",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "monster-topleft up-alt"
+    },
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singRIGHT",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "monster-topleft right"
+    },
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "loop": false,
+      "fps": 14,
+      "anim": "singRIGHT-alt",
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "name": "monster-topleft right-alt"
+    },
+    {
+      "offsets": [
+        -118,
+        -133.5
+      ],
+      "loop": false,
+      "fps": 16,
+      "anim": "tp",
+      "indices": [],
+      "name": "monster-topleft retract"
+    }
+  ]
+}

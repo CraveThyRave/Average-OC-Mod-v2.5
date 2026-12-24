@@ -4,16 +4,9 @@
   "baseVersion": "2.5.0",
   "files": [
     {
-      "path": "assets/Menus/Options/changelog.txt",
-      "size": 29,
-      "sha256": "442c85e826c68b0fc06990665bacf22e7bc20bbbd4af19fe9568cb40c698b34b",
-      "textSha256": "442c85e826c68b0fc06990665bacf22e7bc20bbbd4af19fe9568cb40c698b34b",
-      "change": "changed"
-    },
-    {
       "path": "Average OC Mod.exe",
-      "size": 62943744,
-      "sha256": "2c7e35e66ab89d882022b65781a24f45efe421d8e2a873be7f2fbfe03eb10512",
+      "size": 64342016,
+      "sha256": "55ad4c91b5a4a0cd19d7f9657426b1229a9b77a7e2191ff4fbd4f68f5d80aa4a",
       "change": "changed"
     }
   ],

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="twinkle.png">
+<SubTexture name="twinkle idle0000" x="0" y="0" width="186" height="250" frameX="-6" frameY="0" frameWidth="231" frameHeight="280" />
+<SubTexture name="twinkle idle0001" x="186" y="0" width="203" height="225" frameX="-21" frameY="-48" frameWidth="231" frameHeight="280" />
+<SubTexture name="twinkle idle0002" x="389" y="0" width="220" height="193" frameX="0" frameY="-80" frameWidth="231" frameHeight="280" />
+</TextureAtlas>

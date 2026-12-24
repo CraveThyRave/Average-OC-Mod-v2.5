@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="monster-smash.png" aomPadding="4">
+  <SubTexture name="monster-smash initial0000" x="3100" y="6530" width="2611" height="1607" frameX="-195" frameY="-492" frameWidth="3252" frameHeight="2284" />
+  <SubTexture name="monster-smash initial0001" x="4" y="6566" width="2417" height="1723" frameX="-220" frameY="-371" frameWidth="3252" frameHeight="2284" />
+  <SubTexture name="monster-smash initial0002" x="3264" y="4" width="2850" height="1891" frameX="-5" frameY="-211" frameWidth="3252" frameHeight="2284" />
+  <SubTexture name="monster-smash initial0003" x="4" y="4" width="3252" height="2086" frameX="0" frameY="-46" frameWidth="3252" frameHeight="2284" />
+  <SubTexture name="monster-smash explode0000" x="4" y="4287" width="3088" height="2271" frameX="-57" frameY="0" frameWidth="3252" frameHeight="2284" />
+  <SubTexture name="monster-smash explode0001" x="3264" y="1903" width="2701" height="2223" frameX="-156" frameY="0" frameWidth="3252" frameHeight="2284" />
+  <SubTexture name="monster-smash explode0002" x="3100" y="4287" width="3018" height="2235" frameX="-110" frameY="0" frameWidth="3252" frameHeight="2284" />
+  <SubTexture name="monster-smash explode0003" x="4" y="2098" width="3223" height="2181" frameX="-14" frameY="0" frameWidth="3252" frameHeight="2284" />
+</TextureAtlas>

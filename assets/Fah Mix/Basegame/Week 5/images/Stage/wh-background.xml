@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="wh-background.png" aomPadding="4">
+  <SubTexture name="background tree0000" x="1100" y="7630" width="1041" height="1377" frameX="-1047" frameY="-106" frameWidth="3208" frameHeight="1828" />
+  <SubTexture name="background tree0001" x="2180" y="7105" width="1012" height="1432" frameX="-1055" frameY="-65" frameWidth="3208" frameHeight="1828" />
+  <SubTexture name="background tree0002" x="4" y="7630" width="1088" height="1366" frameX="-1023" frameY="-120" frameWidth="3208" frameHeight="1828" />
+  <SubTexture name="background rafters0000" x="4" y="5786" width="3109" height="1045" frameX="-15" frameY="-73" frameWidth="3208" frameHeight="1439" />
+  <SubTexture name="background rafters0001" x="4" y="1087" width="3154" height="1041" frameX="-9" frameY="-59" frameWidth="3208" frameHeight="1439" />
+  <SubTexture name="background rafters0002" x="4" y="4" width="3207" height="1075" frameX="0" frameY="-36" frameWidth="3208" frameHeight="1439" />
+  <SubTexture name="background windows0000" x="4" y="7105" width="2168" height="246" frameX="-483" frameY="-17" frameWidth="3208" frameHeight="1439" />
+  <SubTexture name="background windows0001" x="4" y="6839" width="2235" height="258" frameX="-435" frameY="-5" frameWidth="3208" frameHeight="1439" />
+  <SubTexture name="background windows0002" x="4" y="7359" width="2159" height="263" frameX="-499" frameY="0" frameWidth="3208" frameHeight="1439" />
+  <SubTexture name="background other0000" x="4" y="3972" width="3110" height="1806" frameX="-37" frameY="-7" frameWidth="3208" frameHeight="1828" />
+  <SubTexture name="background other0001" x="4" y="2136" width="3113" height="1828" frameX="-39" frameY="0" frameWidth="3208" frameHeight="1828" />
+</TextureAtlas>

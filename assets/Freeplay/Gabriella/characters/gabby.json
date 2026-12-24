@@ -4,11 +4,6 @@
 		158,
 		67
 	],
-	"position": [
-		0,
-		-90
-	],
-	"icon_hud": "Auto",
 	"icon_settings": {
 		"animations": [],
 		"preview": {
@@ -23,72 +18,142 @@
 			"y": 0
 		}
 	},
-	"no_antialiasing": false,
+	"icon_hud": "Auto",
+	"position": [
+		0,
+		-90
+	],
 	"scale": 1,
-	"image": "characters/gabby/gabby",
+	"no_antialiasing": false,
 	"camera_position": [
 		50,
 		-80
 	],
+	"image": "characters/gabby/gabby",
 	"sing_duration": 4,
 	"healthicon": "gab",
 	"flip_x": false,
+	"extra_images": [],
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				8
 			],
-			"anim": "idle",
+			"loop": false,
 			"fps": 12,
-			"name": "gabby idle",
-			"indices": []
+			"anim": "idle",
+			"indices": [],
+			"name": "gabby idle"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				1,
 				9
 			],
-			"anim": "singDOWN",
+			"loop": false,
 			"fps": 12,
-			"name": "gabby down",
-			"indices": []
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "gabby down"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-23,
 				7
 			],
-			"anim": "singLEFT",
+			"loop": false,
 			"fps": 12,
-			"name": "gabby left",
-			"indices": []
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "gabby left"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-6,
 				5
 			],
-			"anim": "singRIGHT",
+			"loop": false,
 			"fps": 12,
-			"name": "gabby right",
-			"indices": []
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "gabby right"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				8
 			],
-			"anim": "singUP",
+			"loop": false,
 			"fps": 12,
-			"name": "gabby up",
-			"indices": []
+			"anim": "singUP",
+			"indices": [],
+			"name": "gabby up"
+		},
+		{
+			"offsets": [
+				71,
+				10
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "gabbyalts singLEFTalt"
+		},
+		{
+			"offsets": [
+				91,
+				11
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN-alt",
+			"frame_offsets": [
+				null,
+				[
+					0,
+					-1
+				]
+			],
+			"indices": [],
+			"name": "gabbyalts singDOWNalt"
+		},
+		{
+			"offsets": [
+				105,
+				10
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP-alt",
+			"frame_offsets": [
+				null,
+				[
+					0,
+					-1
+				]
+			],
+			"indices": [],
+			"name": "gabbyalts singUPalt"
+		},
+		{
+			"offsets": [
+				112,
+				15
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT-alt",
+			"frame_offsets": [
+				null,
+				[
+					0,
+					-1
+				]
+			],
+			"indices": [],
+			"name": "gabbyalts singRIGHTalt"
 		}
-	],
-	"extra_images": []
+	]
 }

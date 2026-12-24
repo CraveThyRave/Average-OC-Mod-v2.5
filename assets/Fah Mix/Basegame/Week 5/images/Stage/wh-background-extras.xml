@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="wh-background-extras.png" aomPadding="4">
+  <SubTexture name="wh background walker0000" x="3125" y="1489" width="630" height="729" frameX="-5" frameY="-9" frameWidth="643" frameHeight="738" />
+  <SubTexture name="wh background walker0001" x="3132" y="750" width="635" height="731" frameX="0" frameY="-7" frameWidth="643" frameHeight="738" />
+  <SubTexture name="wh background walker0002" x="3132" y="4" width="643" height="738" frameX="0" frameY="0" frameWidth="643" frameHeight="738" />
+  <SubTexture name="wh background mini0000" x="4" y="5541" width="2719" height="1166" frameX="0" frameY="0" frameWidth="2721" frameHeight="1167" />
+  <SubTexture name="wh background mini0001" x="4" y="6715" width="2718" height="1162" frameX="-3" frameY="-4" frameWidth="2721" frameHeight="1167" />
+  <SubTexture name="wh background mini0002" x="4" y="7885" width="2716" height="1164" frameX="-1" frameY="-3" frameWidth="2721" frameHeight="1167" />
+  <SubTexture name="wh background bg0000" x="4" y="2862" width="3110" height="1419" frameX="-13" frameY="-394" frameWidth="3128" frameHeight="1828" />
+  <SubTexture name="wh background bg0001" x="4" y="1415" width="3113" height="1439" frameX="-15" frameY="-389" frameWidth="3128" frameHeight="1828" />
+  <SubTexture name="wh background bg0002" x="4" y="4" width="3120" height="1403" frameX="0" frameY="-406" frameWidth="3128" frameHeight="1828" />
+  <SubTexture name="wh background rafter0000" x="4" y="4727" width="2770" height="408" frameX="-172" frameY="-7" frameWidth="3128" frameHeight="1828" />
+  <SubTexture name="wh background rafter0001" x="4" y="4289" width="2796" height="430" frameX="-160" frameY="0" frameWidth="3128" frameHeight="1828" />
+  <SubTexture name="wh background rafter0002" x="4" y="5143" width="2740" height="390" frameX="-173" frameY="-2" frameWidth="3128" frameHeight="1828" />
+  <SubTexture name="wh background tree0000" x="2730" y="7114" width="1088" height="1366" frameX="-999" frameY="-120" frameWidth="3128" frameHeight="1828" />
+  <SubTexture name="wh background tree0001" x="2731" y="5729" width="1041" height="1377" frameX="-1023" frameY="-106" frameWidth="3128" frameHeight="1828" />
+  <SubTexture name="wh background tree0002" x="2808" y="4289" width="1012" height="1432" frameX="-1031" frameY="-65" frameWidth="3128" frameHeight="1828" />
+  <SubTexture name="winter mini tree 0000" x="1064" y="5541" width="210" height="170" frameX="0" frameY="0" frameWidth="210" frameHeight="170" />
+  <SubTexture name="winter mini tree 0001" x="1061" y="6715" width="210" height="166" frameX="0" frameY="-4" frameWidth="210" frameHeight="170" />
+  <SubTexture name="winter mini tree 0002" x="1063" y="7885" width="210" height="167" frameX="0" frameY="-3" frameWidth="210" frameHeight="170" />
+  <SubTexture name="winter mini left-rafter 0000" x="4" y="5621" width="190" height="180" frameX="0" frameY="0" frameWidth="190" frameHeight="180" />
+  <SubTexture name="winter mini left-rafter 0001" x="4" y="6791" width="187" height="180" frameX="-3" frameY="0" frameWidth="190" frameHeight="180" />
+  <SubTexture name="winter mini left-rafter 0002" x="4" y="7962" width="189" height="180" frameX="-1" frameY="0" frameWidth="190" frameHeight="180" />
+  <SubTexture name="winter mini far-right-rafter 0000" x="2494" y="5651" width="229" height="140" frameX="0" frameY="0" frameWidth="231" frameHeight="140" />
+  <SubTexture name="winter mini far-right-rafter 0001" x="2491" y="6821" width="231" height="140" frameX="0" frameY="0" frameWidth="231" frameHeight="140" />
+  <SubTexture name="winter mini far-right-rafter 0002" x="2493" y="7992" width="227" height="140" frameX="0" frameY="0" frameWidth="231" frameHeight="140" />
+  <SubTexture name="winter mini left-balcony 0000" x="404" y="5681" width="210" height="220" frameX="0" frameY="0" frameWidth="210" frameHeight="220" />
+  <SubTexture name="winter mini left-balcony 0001" x="401" y="6851" width="210" height="220" frameX="0" frameY="0" frameWidth="210" frameHeight="220" />
+  <SubTexture name="winter mini left-balcony 0002" x="403" y="8022" width="210" height="220" frameX="0" frameY="0" frameWidth="210" frameHeight="220" />
+  <SubTexture name="winter mini right-balcony 0000" x="2184" y="5761" width="210" height="130" frameX="0" frameY="0" frameWidth="210" frameHeight="130" />
+  <SubTexture name="winter mini right-balcony 0001" x="2181" y="6931" width="210" height="130" frameX="0" frameY="0" frameWidth="210" frameHeight="130" />
+  <SubTexture name="winter mini right-balcony 0002" x="2183" y="8102" width="210" height="130" frameX="0" frameY="0" frameWidth="210" frameHeight="130" />
+  <SubTexture name="winter mini center-left 0000" x="694" y="5781" width="280" height="160" frameX="0" frameY="0" frameWidth="280" frameHeight="160" />
+  <SubTexture name="winter mini center-left 0001" x="691" y="6951" width="280" height="160" frameX="0" frameY="0" frameWidth="280" frameHeight="160" />
+  <SubTexture name="winter mini center-left 0002" x="693" y="8122" width="280" height="160" frameX="0" frameY="0" frameWidth="280" frameHeight="160" />
+  <SubTexture name="winter mini right-post 0000" x="1934" y="5971" width="170" height="160" frameX="0" frameY="0" frameWidth="170" frameHeight="160" />
+  <SubTexture name="winter mini right-post 0001" x="1931" y="7141" width="170" height="160" frameX="0" frameY="0" frameWidth="170" frameHeight="160" />
+  <SubTexture name="winter mini right-post 0002" x="1933" y="8312" width="170" height="160" frameX="0" frameY="0" frameWidth="170" frameHeight="160" />
+  <SubTexture name="winter mini left-post 0000" x="314" y="5991" width="200" height="300" frameX="0" frameY="0" frameWidth="200" frameHeight="300" />
+  <SubTexture name="winter mini left-post 0001" x="311" y="7161" width="200" height="300" frameX="0" frameY="0" frameWidth="200" frameHeight="300" />
+  <SubTexture name="winter mini left-post 0002" x="313" y="8332" width="200" height="300" frameX="0" frameY="0" frameWidth="200" frameHeight="300" />
+  <SubTexture name="winter mini lower-tree 0000" x="1604" y="6321" width="220" height="220" frameX="0" frameY="0" frameWidth="220" frameHeight="220" />
+  <SubTexture name="winter mini lower-tree 0001" x="1601" y="7491" width="220" height="220" frameX="0" frameY="0" frameWidth="220" frameHeight="220" />
+  <SubTexture name="winter mini lower-tree 0002" x="1603" y="8662" width="220" height="220" frameX="0" frameY="0" frameWidth="220" frameHeight="220" />
+  <SubTexture name="winter mini ground 0000" x="1254" y="6631" width="280" height="76" frameX="0" frameY="0" frameWidth="280" frameHeight="77" />
+  <SubTexture name="winter mini ground 0001" x="1251" y="7801" width="280" height="76" frameX="0" frameY="0" frameWidth="280" frameHeight="77" />
+  <SubTexture name="winter mini ground 0002" x="1253" y="8972" width="280" height="77" frameX="0" frameY="0" frameWidth="280" frameHeight="77" />
+</TextureAtlas>

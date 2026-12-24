@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="monster-dazzle.png" aomPadding="4">
+  <SubTexture name="monster-dazzle idle0000" x="4" y="6063" width="2493" height="1677" frameX="-176" frameY="-157" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle idle0001" x="4" y="7748" width="2378" height="1520" frameX="-182" frameY="-313" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle idle0002" x="2676" y="1614" width="2638" height="1673" frameX="-269" frameY="-147" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle idle0003" x="4" y="4" width="2871" height="1562" frameX="-37" frameY="-267" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle idle0004" x="2883" y="4" width="2706" height="1602" frameX="-88" frameY="-229" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle down0000" x="2625" y="3295" width="2599" height="988" frameX="-187" frameY="-893" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle down0001" x="5322" y="3102" width="2404" height="1031" frameX="-293" frameY="-812" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle down0002" x="5322" y="1614" width="2481" height="1480" frameX="-218" frameY="-342" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle down0003" x="4" y="3076" width="2613" height="1512" frameX="-157" frameY="-290" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle left0000" x="4291" y="9513" width="1957" height="1675" frameX="0" frameY="-127" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle left0001" x="4" y="9276" width="2256" height="1647" frameX="-139" frameY="-160" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle left0002" x="2505" y="7720" width="2393" height="1673" frameX="-170" frameY="-163" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle left0003" x="2505" y="6069" width="2483" height="1643" frameX="-207" frameY="-159" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle right0000" x="2268" y="9401" width="2015" height="1493" frameX="-738" frameY="-331" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle right0001" x="5597" y="4" width="2172" height="1458" frameX="-690" frameY="-383" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle right0002" x="4" y="1574" width="2664" height="1494" frameX="-353" frameY="-345" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle right0003" x="4" y="4596" width="2519" height="1459" frameX="-286" frameY="-355" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle up0000" x="4996" y="7688" width="2424" height="1817" frameX="-330" frameY="0" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle up0001" x="2625" y="4291" width="2576" height="1770" frameX="-174" frameY="-29" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle up0002" x="5209" y="5949" width="2539" height="1731" frameX="-197" frameY="-83" frameWidth="3017" frameHeight="1881" />
+  <SubTexture name="monster-dazzle up0003" x="5209" y="4291" width="2576" height="1650" frameX="-194" frameY="-176" frameWidth="3017" frameHeight="1881" />
+</TextureAtlas>

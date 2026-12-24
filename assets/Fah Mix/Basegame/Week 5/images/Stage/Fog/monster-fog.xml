@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="monster-fog.png">
+<SubTexture name="monster-fog idle0000" x="0" y="2489" width="2020" height="2106" frameX="-298" frameY="-383" frameWidth="2796" frameHeight="2489" />
+<SubTexture name="monster-fog idle0001" x="3199" y="0" width="1991" height="2118" frameX="-325" frameY="-371" frameWidth="2796" frameHeight="2489" />
+<SubTexture name="monster-fog up0000" x="1445" y="0" width="1754" height="2220" frameX="-438" frameY="-269" frameWidth="2796" frameHeight="2489" />
+<SubTexture name="monster-fog up0001" x="0" y="0" width="1445" height="2489" frameX="-543" frameY="0" frameWidth="2796" frameHeight="2489" />
+<SubTexture name="monster-fog right0000" x="5190" y="0" width="2230" height="1915" frameX="-566" frameY="-574" frameWidth="2796" frameHeight="2489" />
+<SubTexture name="monster-fog right0001" x="1708" y="4595" width="2097" height="1799" frameX="-485" frameY="-690" frameWidth="2796" frameHeight="2489" />
+<SubTexture name="monster-fog left0000" x="2020" y="2489" width="1831" height="1946" frameX="-234" frameY="-543" frameWidth="2796" frameHeight="2489" />
+<SubTexture name="monster-fog left0001" x="5190" y="1915" width="1964" height="1892" frameX="-317" frameY="-597" frameWidth="2796" frameHeight="2489" />
+<SubTexture name="monster-fog down0000" x="3805" y="4595" width="1550" height="1475" frameX="-582" frameY="-1014" frameWidth="2796" frameHeight="2489" />
+<SubTexture name="monster-fog down0001" x="0" y="4595" width="1708" height="1887" frameX="-621" frameY="-602" frameWidth="2796" frameHeight="2489" />
+</TextureAtlas>

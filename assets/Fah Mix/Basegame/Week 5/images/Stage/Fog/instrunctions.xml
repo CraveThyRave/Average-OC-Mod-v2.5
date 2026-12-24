@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="instrunctions.png">
+<SubTexture name="instrunctions arrow-right0000" x="0" y="1018" width="387" height="427" frameX="-32" frameY="-31" frameWidth="444" frameHeight="498" />
+<SubTexture name="instrunctions arrow-right0001" x="387" y="1018" width="353" height="358" frameX="-76" frameY="-50" frameWidth="444" frameHeight="498" />
+<SubTexture name="instrunctions find-him0000" x="0" y="0" width="910" height="1018" frameX="0" frameY="0" frameWidth="911" frameHeight="1018" />
+<SubTexture name="instrunctions find-him0001" x="910" y="0" width="883" height="971" frameX="-28" frameY="-22" frameWidth="911" frameHeight="1018" />
+</TextureAtlas>

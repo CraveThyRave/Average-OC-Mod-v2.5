@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fog-teeth.png">
+<SubTexture name="fog-teeth idle0000" x="0" y="1764" width="2926" height="1586" frameX="-21" frameY="-103" frameWidth="2947" frameHeight="1764" />
+<SubTexture name="fog-teeth idle0001" x="0" y="1764" width="2926" height="1586" frameX="-21" frameY="-103" frameWidth="2947" frameHeight="1764" />
+<SubTexture name="fog-teeth idle0002" x="2926" y="0" width="2832" height="1613" frameX="-56" frameY="-114" frameWidth="2947" frameHeight="1764" />
+<SubTexture name="fog-teeth idle0003" x="2926" y="0" width="2832" height="1613" frameX="-56" frameY="-114" frameWidth="2947" frameHeight="1764" />
+<SubTexture name="fog-teeth idle0004" x="0" y="0" width="2926" height="1764" frameX="0" frameY="0" frameWidth="2947" frameHeight="1764" />
+<SubTexture name="fog-teeth idle0005" x="0" y="0" width="2926" height="1764" frameX="0" frameY="0" frameWidth="2947" frameHeight="1764" />
+</TextureAtlas>

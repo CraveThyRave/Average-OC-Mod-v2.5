@@ -1,0 +1,363 @@
+{
+	"healthbar_colors": [
+		115,
+		144,
+		127
+	],
+	"position": [
+		60,
+		-20
+	],
+	"icon_hud": "Auto",
+	"icon_settings": {
+		"animations": [
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "idle0000",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "idle0001",
+						"offset": {
+							"x": 0,
+							"y": 4
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "idle0002",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					}
+				],
+				"name": "idle",
+				"offset": {
+					"x": 0,
+					"y": 2
+				},
+				"scale": 1
+			},
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "win0000",
+						"offset": {
+							"x": 1,
+							"y": 1
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "win0001",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "win0002",
+						"offset": {
+							"x": 0,
+							"y": 1
+						},
+						"scale": 1
+					}
+				],
+				"name": "win",
+				"offset": {
+					"x": 8,
+					"y": 3
+				},
+				"scale": 1
+			},
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "lose0000",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "lose0001",
+						"offset": {
+							"x": 0,
+							"y": 1
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "lose0002",
+						"offset": {
+							"x": 0,
+							"y": 0
+						},
+						"scale": 1
+					}
+				],
+				"name": "lose",
+				"offset": {
+					"x": 1,
+					"y": 11
+				},
+				"scale": 1
+			}
+		],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "christmas",
+			"scale": 0.65
+		},
+		"name": "fahmas-playable",
+		"offset": {
+			"x": 6,
+			"y": -20
+		}
+	},
+	"no_antialiasing": false,
+	"scale": 1,
+	"image": "Characters/fah-playable-up-christmas",
+	"camera_position": [
+		120,
+		-180
+	],
+	"sing_duration": 4,
+	"healthicon": "fahmas-playable",
+	"flip_x": true,
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				269,
+				164
+			],
+			"anim": "idle",
+			"fps": 8,
+			"name": "fah-playable-up-christmas idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				291,
+				156
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singUP",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "fah-playable-up-christmas up"
+		},
+		{
+			"offsets": [
+				251,
+				156
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singDOWN",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "fah-playable-up-christmas down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				233,
+				156
+			],
+			"anim": "singDOWNmiss",
+			"fps": 10,
+			"name": "fah-playable-up-christmas down-miss",
+			"indices": [
+				1,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				268,
+				123
+			],
+			"anim": "singUPmiss",
+			"fps": 10,
+			"name": "fah-playable-up-christmas up-miss",
+			"indices": [
+				1,
+				0
+			]
+		},
+		{
+			"offsets": [
+				284,
+				147
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singRIGHT",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "fah-playable-up-christmas left"
+		},
+		{
+			"offsets": [
+				291,
+				163
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singLEFT",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "fah-playable-up-christmas right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				292,
+				136
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 10,
+			"name": "fah-playable-up-christmas left-miss",
+			"indices": [
+				1,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				298,
+				146
+			],
+			"anim": "singLEFTmiss",
+			"fps": 10,
+			"name": "fah-playable-up-christmas right-miss",
+			"indices": [
+				1,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				220,
+				118
+			],
+			"anim": "brace",
+			"fps": 8,
+			"name": "brace",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				228,
+				138
+			],
+			"anim": "brace-hold",
+			"fps": 8,
+			"name": "brace",
+			"indices": [
+				3,
+				3
+			]
+		},
+		{
+			"offsets": [
+				275,
+				166
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singDOWN-alt",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "fah-playable-up-christmas down-alt"
+		},
+		{
+			"offsets": [
+				280,
+				146
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singUP-alt",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "fah-playable-up-christmas up-alt"
+		},
+		{
+			"offsets": [
+				281,
+				146
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singLEFT-alt",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "fah-playable-up-christmas left-alt"
+		},
+		{
+			"offsets": [
+				273,
+				166
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singRIGHT-alt",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "fah-playable-up-christmas right-alt"
+		}
+	],
+	"extra_images": []
+}
