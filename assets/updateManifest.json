@@ -1,12 +1,46 @@
 {
   "format": 2,
-  "version": "2.5.82",
-  "baseVersion": "2.5.81",
+  "version": "2.5.83",
+  "baseVersion": "2.5.82",
   "files": [
     {
+      "path": "assets/Freeplay/Common/shaders/ntsc.frag",
+      "size": 2976,
+      "sha256": "3ab253a23284f646ac6f5a3cb88431a69b8e094c79da95aca24d6a77dbd094b3",
+      "textSha256": "3ab253a23284f646ac6f5a3cb88431a69b8e094c79da95aca24d6a77dbd094b3",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/uh.frag",
+      "size": 3486,
+      "sha256": "48484d5fa9ae251fc9036fc30785c59fb8f86f05a241b6e45a4ab35f6323450f",
+      "textSha256": "48484d5fa9ae251fc9036fc30785c59fb8f86f05a241b6e45a4ab35f6323450f",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Phoenix/images/Presentation/sunburnt-rebound-logo.png",
+      "size": 415921,
+      "sha256": "27bc8270677daa0d89d7f7dddcc17dab9f73b77d0d50e0e8298e6c40c51c0a42",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Options/changelog-history.json",
+      "size": 12251,
+      "sha256": "acfe2f95f72681e03e253f10bd37af8ea5e9839f8b35314ee380c66a3a46b686",
+      "textSha256": "acfe2f95f72681e03e253f10bd37af8ea5e9839f8b35314ee380c66a3a46b686",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Menus/Options/changelog.txt",
+      "size": 152,
+      "sha256": "9cffab617668ed0a9f99143af2a4a208304f33aee4aa62afd6bfde1c17f8fc2e",
+      "textSha256": "bd993a6556ec3e58bd1cf796af6e515ca5c75634268e673401efa358403f2b8c",
+      "change": "changed"
+    },
+    {
       "path": "Average OC Mod.exe",
-      "size": 65602048,
-      "sha256": "36857934bc894a6734383b4787697599c4837969cc10d1b61866d9056b50770c",
+      "size": 65608192,
+      "sha256": "d29700869c8ca02ecc65e24a1f1df35a95fd340af0a6398fdd7498622eebbdbe",
       "change": "changed"
     }
   ],
