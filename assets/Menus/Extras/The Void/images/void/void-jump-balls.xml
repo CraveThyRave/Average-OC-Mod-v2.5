@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="void-jump-balls.png">
+<SubTexture name="void-jump-balls phoenix0000" x="894" y="938" width="433" height="443" frameX="-21" frameY="-9" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls phoenix0001" x="898" y="469" width="447" height="449" frameX="-9" frameY="-9" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls phoenix0002" x="0" y="0" width="449" height="469" frameX="0" frameY="0" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls fah0000" x="1327" y="938" width="433" height="443" frameX="-21" frameY="-9" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls fah0001" x="1347" y="0" width="447" height="449" frameX="-9" frameY="-9" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls fah0002" x="449" y="0" width="449" height="469" frameX="0" frameY="0" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls gabby0000" x="1794" y="0" width="433" height="443" frameX="-21" frameY="-9" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls gabby0001" x="1347" y="449" width="447" height="449" frameX="-9" frameY="-9" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls gabby0002" x="898" y="0" width="449" height="469" frameX="0" frameY="0" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls raven0000" x="1794" y="443" width="433" height="443" frameX="-21" frameY="-9" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls raven0001" x="0" y="938" width="447" height="449" frameX="-9" frameY="-9" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls raven0002" x="0" y="469" width="449" height="469" frameX="0" frameY="0" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls bf0000" x="1794" y="886" width="433" height="443" frameX="-21" frameY="-9" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls bf0001" x="447" y="938" width="447" height="449" frameX="-9" frameY="-9" frameWidth="456" frameHeight="469" />
+<SubTexture name="void-jump-balls bf0002" x="449" y="469" width="449" height="469" frameX="0" frameY="0" frameWidth="456" frameHeight="469" />
+</TextureAtlas>

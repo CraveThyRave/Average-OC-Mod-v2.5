@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-bluedance.png" aomPadding="4">
+	<SubTexture name="raven-bluedance Aclosedleft0000" x="1244" y="4" width="581" height="690" frameX="-104" frameY="-166" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aclosedleft0001" x="1244" y="702" width="576" height="676" frameX="-107" frameY="-180" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aclosedleft0002" x="4" y="722" width="553" height="668" frameX="-118" frameY="-188" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aclosedleft0003" x="1244" y="702" width="576" height="676" frameX="-107" frameY="-180" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aclosedleft0004" x="1244" y="4" width="581" height="690" frameX="-104" frameY="-166" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aclosedtransition0000" x="3590" y="697" width="330" height="644" frameX="-230" frameY="-212" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aclosedright0000" x="1833" y="4" width="581" height="690" frameX="-104" frameY="-166" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aclosedright0001" x="1828" y="702" width="576" height="676" frameX="-107" frameY="-180" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aclosedright0002" x="565" y="722" width="553" height="668" frameX="-118" frameY="-188" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aclosedright0003" x="1828" y="702" width="576" height="676" frameX="-107" frameY="-180" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aclosedright0004" x="1833" y="4" width="581" height="690" frameX="-104" frameY="-166" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopenleft0000" x="2422" y="4" width="581" height="685" frameX="-104" frameY="-171" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopenleft0001" x="2422" y="697" width="576" height="677" frameX="-107" frameY="-179" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopenleft0002" x="2412" y="1382" width="553" height="663" frameX="-118" frameY="-193" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopenleft0003" x="2422" y="697" width="576" height="677" frameX="-107" frameY="-179" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopenleft0004" x="2422" y="4" width="581" height="685" frameX="-104" frameY="-171" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopentransition0000" x="3600" y="4" width="330" height="644" frameX="-230" frameY="-212" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopenright0000" x="3011" y="4" width="581" height="685" frameX="-104" frameY="-171" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopenright0001" x="3006" y="697" width="576" height="677" frameX="-107" frameY="-179" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopenright0002" x="2973" y="1382" width="553" height="663" frameX="-118" frameY="-193" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopenright0003" x="3006" y="697" width="576" height="677" frameX="-107" frameY="-179" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Aopenright0004" x="3011" y="4" width="581" height="685" frameX="-104" frameY="-171" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Bleft0000" x="4" y="4" width="612" height="710" frameX="-89" frameY="-146" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Bleft0001" x="1126" y="1386" width="514" height="722" frameX="-138" frameY="-134" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Bleft0002" x="4" y="1398" width="478" height="730" frameX="-156" frameY="-126" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Btransition0000" x="3534" y="1382" width="396" height="652" frameX="-197" frameY="-204" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Bright0000" x="624" y="4" width="612" height="710" frameX="-89" frameY="-146" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Bright0001" x="1648" y="1386" width="514" height="722" frameX="-138" frameY="-134" frameWidth="750" frameHeight="1000" />
+	<SubTexture name="raven-bluedance Bright0002" x="490" y="1398" width="478" height="730" frameX="-156" frameY="-126" frameWidth="750" frameHeight="1000" />
+</TextureAtlas>

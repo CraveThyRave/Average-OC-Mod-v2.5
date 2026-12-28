@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-referenceposes1.png" aomPadding="4"><SubTexture name="raven-referenceposes1 singRIGHT0000" x="4" y="1529" width="439" height="680" frameX="-232" frameY="-208" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singRIGHT0001" x="4" y="839" width="437" height="682" frameX="-232" frameY="-206" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singRIGHT0002" x="1238" y="1651" width="436" height="683" frameX="-232" frameY="-205" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singDOWN0000" x="1680" y="2919" width="475" height="526" frameX="-166" frameY="-362" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singDOWN0001" x="1202" y="2895" width="470" height="541" frameX="-169" frameY="-347" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singDOWN0002" x="1202" y="2342" width="467" height="545" frameX="-171" frameY="-343" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singLEFT0000" x="846" y="1574" width="384" height="728" frameX="-124" frameY="-160" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singLEFT0001" x="466" y="838" width="372" height="733" frameX="-137" frameY="-155" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singLEFT0002" x="861" y="830" width="370" height="736" frameX="-139" frameY="-152" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singUP0000" x="466" y="4" width="387" height="826" frameX="-192" frameY="-62" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singUP0001" x="861" y="4" width="371" height="818" frameX="-220" frameY="-70" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 singUP0002" x="1689" y="4" width="370" height="816" frameX="-223" frameY="-72" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singRIGHT0000" x="803" y="2310" width="391" height="658" frameX="-246" frameY="-230" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singRIGHT0001" x="403" y="2217" width="392" height="669" frameX="-234" frameY="-219" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singRIGHT0002" x="4" y="2217" width="391" height="671" frameX="-234" frameY="-217" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singDOWN0000" x="4" y="2896" width="346" height="591" frameX="-224" frameY="-297" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singDOWN0001" x="403" y="2894" width="329" height="615" frameX="-231" frameY="-273" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singDOWN0002" x="451" y="1579" width="328" height="622" frameX="-231" frameY="-266" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singUP0000" x="4" y="4" width="454" height="827" frameX="-180" frameY="-63" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singUP0001" x="1240" y="4" width="441" height="816" frameX="-192" frameY="-74" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singUP0002" x="1240" y="828" width="436" height="815" frameX="-195" frameY="-75" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singLEFT0000" x="1682" y="2230" width="495" height="681" frameX="-86" frameY="-209" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singLEFT0001" x="1684" y="1530" width="486" height="692" frameX="-98" frameY="-198" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-referenceposes1 variant2 singLEFT0002" x="1684" y="828" width="485" height="694" frameX="-99" frameY="-196" frameWidth="750" frameHeight="1000" />
+</TextureAtlas>

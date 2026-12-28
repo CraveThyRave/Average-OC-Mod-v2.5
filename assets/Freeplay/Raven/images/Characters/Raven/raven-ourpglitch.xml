@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-ourpglitch.png" aomPadding="4"><SubTexture name="raven-ourpglitch singDOWN0000" x="4" y="615" width="669" height="592" frameX="-40" frameY="-296" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singDOWN0001" x="719" y="609" width="660" height="609" frameX="-45" frameY="-279" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singDOWN0002" x="1432" y="605" width="656" height="615" frameX="-47" frameY="-273" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singLEFT0000" x="1432" y="4" width="693" height="593" frameX="-28" frameY="-295" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singLEFT0001" x="719" y="4" width="705" height="597" frameX="-22" frameY="-291" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singLEFT0002" x="4" y="4" width="707" height="603" frameX="-21" frameY="-285" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singRIGHT0000" x="1534" y="1228" width="478" height="668" frameX="-136" frameY="-220" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singRIGHT0001" x="1033" y="1228" width="493" height="668" frameX="-128" frameY="-220" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singRIGHT0002" x="530" y="1226" width="495" height="672" frameX="-127" frameY="-216" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singUP0000" x="4" y="1215" width="518" height="688" frameX="-116" frameY="-200" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singUP0001" x="2096" y="752" width="512" height="730" frameX="-119" frameY="-158" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-ourpglitch singUP0002" x="2133" y="4" width="514" height="740" frameX="-118" frameY="-148" frameWidth="750" frameHeight="1000" />
+</TextureAtlas>

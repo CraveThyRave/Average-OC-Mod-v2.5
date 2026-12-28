@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-p3-excited.png"><SubTexture name="raven-p3-excited danceLEFTexcited0000" x="0" y="0" width="502" height="730" frameX="-75" frameY="-162" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited danceLEFTexcited0001" x="502" y="0" width="493" height="741" frameX="-90" frameY="-151" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited danceLEFTexcited0002" x="995" y="0" width="488" height="750" frameX="-98" frameY="-142" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited danceLEFTexcited0003" x="1483" y="0" width="487" height="752" frameX="-100" frameY="-140" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited danceRIGHTexcited0000" x="0" y="752" width="480" height="749" frameX="-119" frameY="-142" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited danceRIGHTexcited0001" x="480" y="752" width="483" height="752" frameX="-107" frameY="-140" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited danceRIGHTexcited0002" x="963" y="752" width="488" height="752" frameX="-100" frameY="-139" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited danceRIGHTexcited0003" x="1451" y="752" width="487" height="752" frameX="-100" frameY="-139" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singDOWNexcited0000" x="0" y="1504" width="625" height="598" frameX="-105" frameY="-294" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singDOWNexcited0001" x="625" y="1504" width="621" height="614" frameX="-107" frameY="-278" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singDOWNexcited0002" x="1246" y="1504" width="620" height="618" frameX="-108" frameY="-274" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singDOWNexcited0003" x="1866" y="1504" width="510" height="682" frameX="-63" frameY="-210" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singLEFTexcited0000" x="0" y="2186" width="510" height="737" frameX="-5" frameY="-155" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singLEFTexcited0001" x="510" y="2186" width="527" height="731" frameX="-5" frameY="-160" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singLEFTexcited0002" x="1037" y="2186" width="527" height="728" frameX="-8" frameY="-163" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singLEFTexcited0003" x="1564" y="2186" width="506" height="722" frameX="-113" frameY="-170" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singUPexcited0000" x="0" y="2923" width="478" height="859" frameX="-109" frameY="-32" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singUPexcited0001" x="478" y="2923" width="512" height="843" frameX="-104" frameY="-48" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singUPexcited0002" x="990" y="2923" width="512" height="836" frameX="-103" frameY="-55" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singUPexcited0003" x="1502" y="2923" width="478" height="791" frameX="-62" frameY="-101" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singRIGHTexcited0000" x="0" y="3782" width="530" height="677" frameX="-199" frameY="-215" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singRIGHTexcited0001" x="530" y="3782" width="529" height="682" frameX="-208" frameY="-210" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singRIGHTexcited0002" x="1059" y="3782" width="533" height="683" frameX="-200" frameY="-209" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-p3-excited singRIGHTexcited0003" x="1592" y="3782" width="492" height="739" frameX="-136" frameY="-153" frameWidth="750" frameHeight="1000" />
+</TextureAtlas>

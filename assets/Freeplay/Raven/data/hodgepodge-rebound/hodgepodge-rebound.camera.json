@@ -1,0 +1,5193 @@
+{
+	"events": [
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 1610.73825503356,
+			"value2": "4",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 2416.10738255034,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 3221.47651006711,
+			"value2": "4",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.7",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 3221.47651006711,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 4832.21476510067,
+			"value2": "6",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 4832.21476510067,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 5033.55704697987,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 5033.55704697987,
+			"value2": "9",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 6442.95302013423,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 6442.95302013423,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 8859.06040268456,
+			"value2": "2.5",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 8859.06040268456,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 9664.42953020134,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.82",
+			"time": 11275.1677852349,
+			"value2": "0.12",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.72",
+			"time": 11879.1946308725,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 11879.1946308725,
+			"value2": "2.3",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 12885.9060402685,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 12885.9060402685,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.78",
+			"time": 12885.9060402685,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 12885.9060402685,
+			"value2": "2.5",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 12885.9060402685,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 14496.644295302,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 15302.0134228188,
+			"value2": "0.6",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 15302.0134228188,
+			"value2": "3",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 16107.3825503356,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 16107.3825503356,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf, -150",
+			"after": 1000000,
+			"value2": "3.5",
+			"time": 16107.3825503356,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad, 100",
+			"time": 16510.067114094,
+			"value2": "9",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 16912.7516778524,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.67",
+			"time": 17718.1208053691,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 18523.4899328859,
+			"value2": "5",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 18523.4899328859,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 19328.8590604027,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 19328.8590604027,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.62",
+			"time": 19328.8590604027,
+			"value2": "0.25",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 20134.2281879195,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 20939.5973154362,
+			"value2": "4",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 20939.5973154362,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 21744.966442953,
+			"value2": "0.45",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 21744.966442953,
+			"value2": "0.9",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 22550.3355704698,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.73",
+			"time": 22550.3355704698,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 22550.3355704698,
+			"value2": "8.5",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 23355.7046979866,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 24161.0738255034,
+			"value2": "0.6",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 24966.4429530201,
+			"value2": "8",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 24966.4429530201,
+			"value2": "0.3",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.58",
+			"time": 25771.8120805369,
+			"value2": "0.3",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":100}",
+			"after": 1000000,
+			"value2": "",
+			"time": 25771.8120805369,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.62",
+			"time": 26979.8657718121,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.67",
+			"time": 27181.2080536913,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.56",
+			"time": 28187.9194630872,
+			"value2": "0.6",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 28791.9463087248,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.83",
+			"time": 28791.9463087248,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 28791.9463087248,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.98",
+			"time": 30604.0268456376,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 31409.3959731544,
+			"value2": "1.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 31510.067114094,
+			"value2": "1",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 31610.7382550336,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 32214.7651006711,
+			"value2": "10",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 32214.7651006711,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 32214.7651006711,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 32214.7651006711,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 32617.4496644295,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 32617.4496644295,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 33825.5033557047,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 33825.5033557047,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.78",
+			"time": 34228.1879194631,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 34228.1879194631,
+			"value2": "5",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 34429.5302013423,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 34429.5302013423,
+			"value2": "9",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 35033.5570469799,
+			"value2": "0.45",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 35436.2416107383,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 35436.2416107383,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 35436.2416107383,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 35536.9127516779,
+			"value2": "2.8",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 36241.610738255,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 37046.9798657718,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 37348.9932885906,
+			"value2": "9",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 37852.3489932886,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 38154.3624161074,
+			"value2": "0.4",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 38255.033557047,
+			"value2": "1",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 38758.389261745,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 38758.389261745,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 38758.389261745,
+			"value2": "13",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 40369.1275167785,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 40369.1275167785,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 40369.1275167785,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 41275.1677852349,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 41275.1677852349,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 41476.5100671141,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.68",
+			"time": 41476.5100671141,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 41476.5100671141,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 41677.8523489933,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 43489.932885906,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 43489.932885906,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":100}",
+			"after": 1000000,
+			"value2": "",
+			"time": 43489.932885906,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 43489.932885906,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 44798.6577181208,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 44798.6577181208,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 44798.6577181208,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 46711.4093959732,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 46711.4093959732,
+			"value2": "9",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 46711.4093959732,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 48523.4899328859,
+			"value2": "10",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 48523.4899328859,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 48523.4899328859,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 49731.5436241611,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.88",
+			"time": 50134.2281879195,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 50536.9127516779,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 50637.5838926174,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 51040.2684563758,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.88",
+			"time": 51040.2684563758,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 51442.9530201342,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 51442.9530201342,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 51442.9530201342,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 51442.9530201342,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 52348.9932885906,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 53053.6912751678,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 53959.7315436242,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 54664.4295302013,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 54966.4429530201,
+			"value2": "10",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 54966.4429530201,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 56174.4966442953,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 56577.1812080537,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 56879.1946308725,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 57181.2080536913,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 57181.2080536913,
+			"value2": "9",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 57583.8926174497,
+			"value2": "0.3",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 57986.5771812081,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 57986.5771812081,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 57986.5771812081,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 58590.6040268456,
+			"value2": "0.9",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad, ",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 59597.3154362416,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 59597.3154362416,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 59597.3154362416,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 59597.3154362416,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":100}",
+			"after": 1000000,
+			"value2": "",
+			"time": 60402.6845637584,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.79",
+			"time": 60402.6845637584,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 60402.6845637584,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 61208.0536912752,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 61208.0536912752,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 61208.0536912752,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 61912.7516778523,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 62416.1073825503,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 62718.1208053691,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 62718.1208053691,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 62718.1208053691,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":30}",
+			"after": 1000000,
+			"value2": "",
+			"time": 62718.1208053691,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 62919.4630872483,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 63020.1342281879,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 63020.1342281879,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 63221.4765100671,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.5",
+			"time": 63624.1610738255,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":50}",
+			"after": 1000000,
+			"value2": "",
+			"time": 63624.1610738255,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":90}",
+			"after": 1000000,
+			"value2": "",
+			"time": 64026.8456375839,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 64026.8456375839,
+			"value2": "0.23",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.92",
+			"time": 64429.5302013423,
+			"value2": "1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":50}",
+			"after": 1000000,
+			"value2": "",
+			"time": 65234.8993288591,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 65234.8993288591,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 65234.8993288591,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.17",
+			"time": 65234.8993288591,
+			"value2": "0.25",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.82",
+			"time": 65637.5838926174,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 65637.5838926174,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 66040.2684563758,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 66040.2684563758,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.78",
+			"time": 66644.2953020134,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 67651.0067114094,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 68456.3758389262,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 68456.3758389262,
+			"value2": "1.5",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 68758.389261745,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 68959.7315436242,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 69261.7449664429,
+			"value2": "11",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 69261.7449664429,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 69261.7449664429,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.79",
+			"time": 69664.4295302013,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 70067.1140939597,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.76",
+			"time": 70469.7986577181,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 70872.4832214765,
+			"value2": "0.8",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "12",
+			"time": 71073.8255033557,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 71476.5100671141,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "0.25",
+			"time": 71677.8523489933,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.02",
+			"time": 72080.5369127517,
+			"value2": "1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 72483.2214765101,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 72483.2214765101,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "12",
+			"time": 72483.2214765101,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.1",
+			"time": 74093.9597315436,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":120}",
+			"after": 1000000,
+			"value2": "",
+			"time": 74093.9597315436,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 74697.9865771812,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.52",
+			"time": 74697.9865771812,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "13",
+			"time": 75100.6711409396,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 75100.6711409396,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 75100.6711409396,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 75704.6979865772,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 75805.3691275168,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "18",
+			"time": 75805.3691275168,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.92",
+			"time": 76510.067114094,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 77315.4362416107,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "14",
+			"time": 77416.1073825503,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.5",
+			"time": 78120.8053691275,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 78120.8053691275,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 78523.4899328859,
+			"value2": "0.7",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 78523.4899328859,
+			"value2": "0.8",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 78926.1744966443,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.88",
+			"time": 78926.1744966443,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 78926.1744966443,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 79731.5436241611,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.02",
+			"time": 80134.2281879195,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1.15",
+			"after": 1000000,
+			"value2": "0.5",
+			"time": 80939.5973154362,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 81342.2818791946,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 81342.2818791946,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":20}",
+			"after": 1000000,
+			"value2": "",
+			"time": 81342.2818791946,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.67",
+			"time": 81744.966442953,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 81744.966442953,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 81744.966442953,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 82147.6510067114,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.02",
+			"time": 82550.3355704698,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1.15",
+			"after": 1000000,
+			"value2": "0.5",
+			"time": 82953.0201342282,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 83355.7046979866,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1.15",
+			"after": 1000000,
+			"value2": "0.5",
+			"time": 83758.389261745,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 84161.0738255034,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "10",
+			"time": 84463.0872483221,
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 84563.7583892618,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 84563.7583892618,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 84865.7718120806,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 85167.7852348993,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 85369.1275167785,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 85369.1275167785,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 85771.8120805369,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 86979.8657718121,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 86979.8657718121,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 87281.8791946309,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 87583.8926174497,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "15",
+			"time": 88590.6040268456,
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 88590.6040268456,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 88590.6040268456,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.97",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 89395.9731543624,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 90201.3422818792,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.83",
+			"after": 1000000,
+			"value2": "0.8",
+			"time": 91006.711409396,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.68",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 91610.7382550336,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 91812.0805369127,
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 92214.7651006711,
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 92214.7651006711,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 92818.7919463087,
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 92818.7919463087,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1.02",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 93120.8053691275,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "13",
+			"time": 93523.4899328859,
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 93523.4899328859,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 93624.1610738255,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 93926.1744966443,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 94228.1879194631,
+			"value2": "0.8",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 94328.8590604027,
+			"value2": "0.28",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 94832.2147651007,
+			"value2": "0.4",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 94832.2147651007,
+			"value2": "0.8",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 95033.5570469799,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 95033.5570469799,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 95838.9261744966,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 95939.5973154362,
+			"value2": "2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf,-1700",
+			"time": 96040.2684563758,
+			"value2": "0.05",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 96644.2953020134,
+			"value2": "0.01",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 96644.2953020134,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "13",
+			"time": 97046.9798657718,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 97046.9798657718,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.885",
+			"time": 97449.6644295302,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 98255.033557047,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.2",
+			"time": 98255.033557047,
+			"value2": "2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf,-1500",
+			"time": 98255.033557047,
+			"value2": "0.11",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 100067.11409396,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "0.29",
+			"time": 100067.11409396,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.97",
+			"time": 101073.825503356,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad, -200, --200",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 101879.194630872,
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 101879.194630872,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"time": 102583.89261745,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 102583.89261745,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 102583.89261745,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 102583.89261745,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.93",
+			"time": 103892.617449664,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "12",
+			"time": 104697.986577181,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.67",
+			"time": 104697.986577181,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 104697.986577181,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"time": 104697.986577181,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.57",
+			"time": 105201.342281879,
+			"value2": "0.9",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "0.5",
+			"time": 105302.013422819,
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 106308.724832215,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 106308.724832215,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "10",
+			"time": 106308.724832215,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.05",
+			"time": 107114.093959732,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "10",
+			"time": 107919.463087248,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 107919.463087248,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"time": 108322.147651007,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 108322.147651007,
+			"value2": "0.7",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 109328.859060403,
+			"value2": "0.3",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.88",
+			"time": 109630.872483221,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 109932.88590604,
+			"value2": "0.6",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 110536.912751678,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "0.25",
+			"time": 110536.912751678,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 110939.597315436,
+			"value2": "0.3",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf,-100",
+			"time": 111140.939597315,
+			"value2": "14",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 111140.939597315,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 111140.939597315,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":76}",
+			"after": 1000000,
+			"value2": "",
+			"time": 111140.939597315,
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 111644.295302013,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.78",
+			"time": 112348.993288591,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":76}",
+			"time": 112751.677852349,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.84",
+			"time": 112751.677852349,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":100}",
+			"time": 113355.704697987,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 113355.704697987,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.92",
+			"time": 113355.704697987,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":130}",
+			"time": 114362.416107383,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "1",
+			"time": 114362.416107383,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.05",
+			"time": 115268.456375839,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 115973.154362416,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 115973.154362416,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 115973.154362416,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 116778.523489933,
+			"value2": "0.8",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":150}",
+			"time": 117583.89261745,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 117583.89261745,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 117583.89261745,
+			"value2": "0.12",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.1",
+			"time": 117986.577181208,
+			"value2": "0.65",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.05",
+			"time": 118791.946308725,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 118993.288590604,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 119194.630872483,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 119194.630872483,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":110}",
+			"time": 119194.630872483,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.1",
+			"time": 120000,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 120704.697986577,
+			"value2": "0.3",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":50}",
+			"time": 121107.382550336,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 121107.382550336,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 121208.053691275,
+			"value2": "10",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 121711.409395973,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":130}",
+			"time": 121711.409395973,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.65",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 123221.476510067,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":80}",
+			"time": 124026.845637584,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 124026.845637584,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.45",
+			"time": 124026.845637584,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.55",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 124832.214765101,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.65",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 125637.583892617,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 126442.953020134,
+			"value2": "14",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 126442.953020134,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":130}",
+			"time": 126442.953020134,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "12",
+			"time": 127147.651006711,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 127248.322147651,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 127248.322147651,
+			"value2": "3",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 127248.322147651,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":80}",
+			"time": 127248.322147651,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 129060.402684564,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 129060.402684564,
+			"value2": "0.2",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 129261.744966443,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 129261.744966443,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 129664.429530201,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 130067.11409396,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 130469.798657718,
+			"value2": "11",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.67",
+			"time": 130469.798657718,
+			"value2": "0.11",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":80}",
+			"time": 130469.798657718,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.63",
+			"time": 130872.483221477,
+			"value2": "0.11",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 131275.167785235,
+			"value2": "0.8",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 131375.838926174,
+			"value2": "0.3",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 131677.852348993,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":80}",
+			"time": 132080.536912752,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 132080.536912752,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 132080.536912752,
+			"value2": "10",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.67",
+			"time": 132885.906040268,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 133288.590604027,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 133288.590604027,
+			"value2": "4",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 133892.617449664,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 133892.617449664,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":120}",
+			"time": 133892.617449664,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.78",
+			"time": 134899.32885906,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 135302.013422819,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.1",
+			"time": 135704.697986577,
+			"value2": "2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 136912.751677852,
+			"value2": "8",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 136912.751677852,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 136912.751677852,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":120}",
+			"time": 136912.751677852,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 138120.805369128,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 138523.489932886,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 138926.174496644,
+			"value2": "1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 139328.859060403,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 139328.859060403,
+			"value2": "10",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 140134.228187919,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 140134.228187919,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":60}",
+			"time": 140134.228187919,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 141744.966442953,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 141744.966442953,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":100}",
+			"time": 141744.966442953,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 142550.33557047,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 142550.33557047,
+			"value2": "10",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 142953.020134228,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":120}",
+			"time": 143355.704697987,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 143355.704697987,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 143355.704697987,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 143355.704697987,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 144161.073825503,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 144966.44295302,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 145570.469798658,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":80}",
+			"time": 146577.181208054,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 146577.181208054,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 146577.181208054,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 146979.865771812,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 147382.55033557,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 147382.55033557,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 147785.234899329,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 148187.919463087,
+			"value2": "6",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 148187.919463087,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 148187.919463087,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.98",
+			"time": 148993.288590604,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":80}",
+			"time": 149798.657718121,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 149798.657718121,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 149798.657718121,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad,200, --50",
+			"time": 149798.657718121,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 151409.395973154,
+			"value2": "0.3",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 152416.10738255,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":40}",
+			"time": 153020.134228188,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 153020.134228188,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 153020.134228188,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 154630.872483221,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 154630.872483221,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":90}",
+			"time": 154630.872483222,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 155436.241610738,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 156040.268456376,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 156241.610738255,
+			"value2": "6",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 156241.610738255,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 156241.610738255,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 156342.281879195,
+			"value2": "1.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 157046.979865772,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 157046.979865772,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 157449.66442953,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 157449.66442953,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":80}",
+			"time": 157449.66442953,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 157852.348993289,
+			"value2": "0.4",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 158657.718120805,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 159463.087248322,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.71",
+			"time": 160268.456375839,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 160268.456375839,
+			"value2": "0.5",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 161073.825503356,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 161073.825503356,
+			"value2": "10",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.82",
+			"time": 161879.194630872,
+			"value2": "0.15",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.87",
+			"time": 162281.879194631,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 162684.563758389,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.84",
+			"time": 162684.563758389,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad,-50",
+			"after": 1000000,
+			"value2": "0.6",
+			"time": 162885.906040268,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 162885.906040268,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 163087.248322148,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad,-100",
+			"after": 1000000,
+			"value2": "0.6",
+			"time": 163087.248322148,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 163489.932885906,
+			"value2": "0.7",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "10",
+			"time": 163892.617449664,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.5",
+			"time": 163892.617449664,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 163892.617449664,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":80}",
+			"time": 164295.302013423,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.56",
+			"time": 164697.986577181,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.62",
+			"time": 165100.67114094,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.68",
+			"time": 165503.355704698,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 165906.040268456,
+			"value2": "0.5",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 166711.409395973,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.94",
+			"time": 167114.093959732,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 167516.77852349,
+			"value2": "0.3",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "3",
+			"time": 167516.77852349,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 168322.147651007,
+			"value2": "0.6",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 169127.516778523,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 169127.516778524,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "8",
+			"time": 169127.516778524,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "1",
+			"time": 170738.255033557,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 170738.255033557,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "1.15",
+			"time": 171543.624161074,
+			"value2": "0.4",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 172348.993288591,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 172348.993288591,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 173959.731543624,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 173959.731543624,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 174765.100671141,
+			"value2": "0.8",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.44",
+			"time": 175167.785234899,
+			"value2": "0.4",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":130}",
+			"time": 175570.469798658,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 175570.469798658,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.55",
+			"time": 175570.469798658,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "10",
+			"time": 175570.469798658,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 177181.208053691,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 177181.208053691,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 178791.946308725,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.65",
+			"time": 178791.946308725,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.7",
+			"time": 180402.684563758,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 180402.684563758,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.75",
+			"time": 181610.738255034,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":80}",
+			"time": 182013.422818792,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 182013.422818792,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "9",
+			"time": 182013.422818792,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.5,sineOut,1.2,1.2,false",
+			"time": 182013.422818792,
+			"value2": "-373,-50,388,110",
+			"name": "Split Screen"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.5,sineOut,1.2,1.2,false",
+			"time": 186845.637583893,
+			"value2": "-373,-50,388,110",
+			"name": "Split Screen"
+		},
+		{
+			"value1": "dad",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 186845.637583893,
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 187147.651006711,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 187147.651006711,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 187348.993288591,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 187348.993288591,
+			"value2": "1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "10",
+			"time": 187348.993288591,
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 188154.362416107,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.8",
+			"time": 188154.362416107,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 188959.731543624,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.85",
+			"time": 188959.731543624,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.9",
+			"time": 189261.744966443,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 189261.744966443,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 189664.429530201,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.95",
+			"time": 189664.429530201,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.6",
+			"time": 190067.11409396,
+			"value2": "0.1",
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 190067.11409396,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 191879.194630872,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 194093.959731544,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 195805.369127517,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.65",
+			"after": 1000000,
+			"value2": "0.7",
+			"time": 196510.067114094,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 197718.120805369,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.83",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 198926.174496644,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.65",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 199932.88590604,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.6",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 200134.228187919,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 201140.939597315,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 201644.295302013,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.88",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 202147.651006711,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.63",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 202550.33557047,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 202550.33557047,
+			"value2": "0.9",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "2",
+			"time": 203355.704697987,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 204563.758389262,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.72",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 205268.456375839,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.62",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 205570.469798658,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.82",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 206375.838926174,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.92",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 206979.865771812,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.99",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 207382.550335571,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 207785.234899329,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 208389.261744966,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 208389.261744966,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.67",
+			"after": 1000000,
+			"value2": "0.25",
+			"time": 208791.946308725,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 208791.946308725,
+			"value2": "9",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 209395.973154362,
+			"value2": "1.5",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 209395.973154362,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 209395.973154362,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":80}",
+			"time": 209395.973154362,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 210201.342281879,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 211812.080536913,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 212617.44966443,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 212617.44966443,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 212617.44966443,
+			"value2": "9",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 213422.818791946,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 214228.187919463,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1.05",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 215234.899328859,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 215436.241610738,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.78",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 215436.241610738,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":75}",
+			"time": 215838.926174497,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 215838.926174497,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.65",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 215838.926174497,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 215838.926174497,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.6",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 216644.295302013,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.55",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 217248.322147651,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 217248.322147651,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.5",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 218053.691275168,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.7",
+			"after": 1000000,
+			"value2": "0.3",
+			"time": 218456.375838926,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":100}",
+			"time": 219060.402684564,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 219060.402684564,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 219060.402684564,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 219664.429530201,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 219664.429530201,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":120}",
+			"time": 219664.429530201,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "1.05",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 220268.456375839,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "1.05",
+			"time": 221073.825503356,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.6",
+			"after": 1000000,
+			"value2": "0.35",
+			"time": 221879.194630873,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":80}",
+			"time": 222080.536912752,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 222382.55033557,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 223087.248322148,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 223691.275167785,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 224295.302013423,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.66",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 226912.751677852,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 227516.77852349,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1",
+			"after": 1000000,
+			"value2": "0.6",
+			"time": 227919.463087248,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.156",
+			"time": 228523.489932886,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 228523.489932886,
+			"value2": "6",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "2",
+			"time": 229932.88590604,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1.05",
+			"after": 1000000,
+			"value2": "0.3",
+			"time": 231140.939597315,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 231946.308724832,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.65",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 232751.677852349,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 233557.046979866,
+			"value2": "7",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.6",
+			"time": 233557.046979866,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.6",
+			"after": 1000000,
+			"value2": "0.8",
+			"time": 234161.073825503,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 234161.073825503,
+			"value2": "0.25",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 235167.785234899,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 235167.785234899,
+			"value2": "9",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 235167.785234899,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":80}",
+			"time": 235167.785234899,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 235771.812080537,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 235771.812080537,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 235771.812080537,
+			"value2": "10",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 236577.181208054,
+			"value2": "10",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.65",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 237181.208053691,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 237181.208053691,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "1",
+			"time": 237583.89261745,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 237583.89261745,
+			"value2": "2",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 238389.261744966,
+			"value2": "5",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.67",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 238389.261744966,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 238389.261744966,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":100}",
+			"time": 238389.261744966,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "1",
+			"time": 239194.630872483,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 239597.315436242,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 240000,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.67",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 240000,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":100}",
+			"time": 240000,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 240805.369127517,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":100}",
+			"time": 241610.738255034,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.67",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 241610.738255034,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 241610.738255034,
+			"value2": "8",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "1",
+			"time": 242013.422818792,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 242416.10738255,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1.2",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 242818.791946309,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":100}",
+			"time": 243020.134228188,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.67",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 243020.134228188,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 243020.134228188,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 244026.845637584,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.67",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 244832.2147651,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":100}",
+			"time": 244832.214765101,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "Bf",
+			"time": 244832.214765101,
+			"value2": "8",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 245637.583892617,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 246040.268456376,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 246040.268456376,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":100}",
+			"time": 246342.281879195,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.67",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 246342.281879195,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 246342.281879195,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 247248.322147651,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":100}",
+			"time": 248053.691275168,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.67",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 248053.691275168,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "Bf",
+			"time": 248053.691275168,
+			"value2": "8",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.8",
+			"time": 248859.060402685,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 249664.429530201,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.6",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 250469.798657718,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 250469.798657718,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 250872.483221476,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 250872.483221476,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":70}",
+			"time": 251275.167785235,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 251275.167785235,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 251275.167785235,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 251275.167785235,
+			"value2": "12",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 252080.536912752,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 252483.22147651,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 252885.906040268,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 252885.906040269,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 252885.906040269,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "1.1",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 253590.604026846,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 254496.644295302,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 254496.644295302,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 254496.644295302,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "1.1",
+			"after": 1000000,
+			"value2": "0.6",
+			"time": 255302.013422819,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 255704.697986577,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 256107.382550336,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.7",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 256107.382550336,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 256107.382550336,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.8",
+			"time": 256912.751677852,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 257718.120805369,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.7",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 257718.120805369,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 257718.120805369,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 258523.489932886,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 258926.174496644,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.6",
+			"after": 1000000,
+			"value2": "1",
+			"time": 259328.859060403,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 259328.859060403,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.7",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 260134.22818792,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 260335.570469799,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":100}",
+			"time": 260536.912751678,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "1.1",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 260536.912751678,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 260536.912751678,
+			"value2": "6",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.7",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 260637.583892617,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 260939.597315436,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.55",
+			"after": 1000000,
+			"value2": "0.8",
+			"time": 260939.597315436,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 260939.597315436,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":75}",
+			"time": 260939.597315436,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.5",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 261543.624161074,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.8",
+			"time": 262147.651006711,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 262550.33557047,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 262550.33557047,
+			"value2": "snap",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.65",
+			"after": 1000000,
+			"value2": "1.4",
+			"time": 262953.020134228,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 263758.389261745,
+			"value2": "4",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.6",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 263758.389261745,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 263758.389261745,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":100}",
+			"time": 263758.389261745,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.55",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 264161.073825503,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.5",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 265771.812080537,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.9",
+			"time": 266577.181208054,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 267181.208053691,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.5",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 267382.55033557,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.45",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 268993.288590604,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.9",
+			"time": 269798.657718121,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 270402.684563758,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.5",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 270604.026845637,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.45",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 272214.765100671,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.9",
+			"time": 273020.134228188,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 273624.161073825,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.5",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 273825.503355704,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.55",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 275436.241610738,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "1",
+			"time": 276241.610738255,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 277046.979865772,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.66",
+			"after": 1000000,
+			"value2": "0.15",
+			"time": 277046.979865772,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 277046.979865772,
+			"value2": "3",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.5",
+			"after": 1000000,
+			"value2": "0.8",
+			"time": 277852.348993289,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 278255.033557047,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 278255.033557047,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.5",
+			"after": 1000000,
+			"value2": "0.8",
+			"time": 278859.060402684,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 279463.087248322,
+			"value2": "2",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 279463.087248322,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":75}",
+			"time": 280268.456375839,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 280268.456375839,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 280268.456375839,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.92",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 281073.825503356,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.99",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 281879.194630873,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1.1",
+			"after": 1000000,
+			"value2": "0.8",
+			"time": 282684.563758389,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 283087.248322148,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 283087.248322148,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 283489.932885906,
+			"value2": "3",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.65",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 283489.932885906,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 283489.932885906,
+			"name": "White Screen Flash"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":89}",
+			"time": 283489.932885906,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 283892.617449664,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 284295.302013423,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 284697.986577181,
+			"value2": "3",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.7",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 284697.986577181,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 285302.013422819,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "1.05",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 285302.013422819,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.5",
+			"time": 285906.040268456,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"on\",\"outline\":4,\"height\":100}",
+			"time": 285906.040268456,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 286711.409395973,
+			"value2": "4",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.7",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 286711.409395973,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 286711.409395973,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 287315.436241611,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "bf",
+			"time": 287315.436241611,
+			"value2": "0.6",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 288322.147651007,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 288322.147651007,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 289127.516778524,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 289127.516778524,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "{\"pulseBeats\":0.85,\"brightness\":0.4,\"transition\":0.25,\"tilt\":4,\"enabled\":\"off\",\"outline\":4,\"height\":100}",
+			"time": 289530.201342282,
+			"value2": "",
+			"name": "Turn Cinematic Bars"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 289530.201342282,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.6",
+			"after": 1000000,
+			"value2": "0.7",
+			"time": 289530.201342282,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"value1": "middle",
+			"time": 289530.201342282,
+			"value2": "0.9",
+			"name": "Camera Set Target"
+		},
+		{
+			"after": 1000000,
+			"value1": "dad",
+			"time": 291946.308724832,
+			"value2": "0.5",
+			"name": "Camera Set Target"
+		},
+		{
+			"value1": "0.5",
+			"after": 1000000,
+			"value2": "0.6",
+			"time": 291946.308724832,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.5",
+			"time": 292348.993288591,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1",
+			"after": 1000000,
+			"value2": "0.3",
+			"time": 293154.362416107,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 293154.362416107,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "1.2",
+			"after": 1000000,
+			"value2": "0.5",
+			"time": 295570.469798658,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "{\"ease\":\"quadOut\",\"duration\":4,\"opacity\":1}",
+			"after": 1000000,
+			"value2": "",
+			"time": 296375.838926175,
+			"name": "White Screen Flash"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.7",
+			"time": 296375.838926175,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1.3",
+			"after": 1000000,
+			"value2": "0.5",
+			"time": 298791.946308725,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"name": "cameraZoomerios",
+			"time": 299395.973154362,
+			"value1": "0.43",
+			"value2": "0.17"
+		},
+		{
+			"value1": "middle",
+			"after": 1000000,
+			"value2": "snap",
+			"time": 299496.644295303,
+			"name": "CameraControl"
+		}
+	],
+	"layers": [],
+	"version": 1
+}

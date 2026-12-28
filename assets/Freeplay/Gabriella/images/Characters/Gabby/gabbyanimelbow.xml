@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="gabbyanimelbow.png" aomPadding="4">
+  <SubTexture name="gabbyanimelbow gabbyelbow0000" x="1416" y="4" width="441" height="756" frameX="-137" frameY="-151" frameWidth="804" frameHeight="1004" />
+  <SubTexture name="gabbyanimelbow gabbyelbow0001" x="1865" y="4" width="393" height="748" frameX="-150" frameY="-159" frameWidth="804" frameHeight="1004" />
+  <SubTexture name="gabbyanimelbow gabbyelbow0002" x="4" y="4" width="500" height="787" frameX="-228" frameY="-134" frameWidth="804" frameHeight="1004" />
+  <SubTexture name="gabbyanimelbow gabbyelbow0003" x="960" y="4" width="448" height="769" frameX="-208" frameY="-144" frameWidth="804" frameHeight="1004" />
+  <SubTexture name="gabbyanimelbow gabbyelbow0004" x="512" y="4" width="440" height="774" frameX="-208" frameY="-145" frameWidth="804" frameHeight="1004" />
+</TextureAtlas>

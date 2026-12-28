@@ -1,0 +1,94 @@
+{
+	"healthbar_colors": [
+		103,
+		72,
+		148
+	],
+	"position": [
+		-210,
+		-120
+	],
+	"icon_hud": "Auto",
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1
+		},
+		"name": "p3",
+		"offset": {
+			"x": 0,
+			"y": 0
+		}
+	},
+	"no_antialiasing": false,
+	"scale": 1,
+	"image": "Characters/Raven/raven-zibidi",
+	"camera_position": [
+		240,
+		30
+	],
+	"sing_duration": 3,
+	"healthicon": "p3",
+	"flip_x": false,
+	"animations": [
+		{
+			"offsets": [
+				-2,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"name": "raven-zibidi idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-2,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"name": "raven-zibidi singLEFT",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-2,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"name": "raven-zibidi singDOWN",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-2,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"name": "raven-zibidi singUP",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-2,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"name": "raven-zibidi singRIGHT",
+			"indices": []
+		}
+	],
+	"extra_images": []
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Fah made you something",
+  "offer": [
+    "Fah... drew!",
+    "Purple!",
+    "Tall!",
+    "Sad?",
+    "What her name?",
+    "Give her from Fah!",
+    "Please!"
+  ],
+  "reminder": [
+    "You given?",
+    "No?",
+    "Hurry!"
+  ],
+  "accept": [
+    "Yoyai shakily accepts the crude drawing, staring into it for a long time.",
+    "After some time, you wave your hand to her, as she flinches--seemingly realizing your still waiting.",
+    "She bows slightly, smiles, hugs the artwork, and dismisses you."
+  ],
+  "ending": [
+    "What name!",
+    "th\"You inform her of Yoyai's name.\"",
+    "Yo-Yo!",
+    "Like it?",
+    "th\"You nod your head.\"",
+    "th\"Fah beams, jumping up and down.\"",
+    "th\"You feel like you've helped a friendship bloom.\""
+  ]
+}

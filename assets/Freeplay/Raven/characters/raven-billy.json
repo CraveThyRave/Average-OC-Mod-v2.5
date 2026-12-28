@@ -1,0 +1,140 @@
+{
+	"healthbar_colors": [
+		103,
+		72,
+		148
+	],
+	"position": [
+		-437,
+		-222
+	],
+	"icon_hud": "Auto",
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1
+		},
+		"name": "p3",
+		"offset": {
+			"x": 0,
+			"y": 0
+		}
+	},
+	"no_antialiasing": false,
+	"scale": 1,
+	"image": "Characters/Raven/raven-billy",
+	"camera_position": [
+		240,
+		30
+	],
+	"sing_duration": 3,
+	"healthicon": "p3",
+	"flip_x": false,
+	"animations": [
+		{
+			"offsets": [
+				-21,
+				-28
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"name": "raven-billy-noclip ill",
+			"indices": [
+				0
+			]
+		},
+		{
+			"offsets": [
+				-21,
+				-28
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "ill",
+			"name": "raven-billy-noclip ill",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-21,
+				-28
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "maketrans",
+			"name": "raven-billy-noclip maketrans",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-21,
+				-28
+			],
+			"loop": true,
+			"fps": 12,
+			"anim": "makeloop",
+			"name": "raven-billy-noclip makeloop",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-21,
+				-28
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "you",
+			"name": "raven-billy-noclip you",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-21,
+				-28
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "saytrans",
+			"name": "raven-billy-noclip saytrans",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-21,
+				-28
+			],
+			"loop": true,
+			"fps": 12,
+			"anim": "sayloop",
+			"name": "raven-billy-noclip transloop",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-21,
+				-28
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "how",
+			"name": "raven-billy-noclip how",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-21,
+				-28
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "proud",
+			"name": "raven-billy-noclip proud",
+			"indices": []
+		}
+	],
+	"extra_images": []
+}

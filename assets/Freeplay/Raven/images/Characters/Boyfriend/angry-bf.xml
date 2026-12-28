@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="angry-bf.png" aomPadding="4">
+<SubTexture name="angry-bf fah-bf0000" x="4" y="2729" width="442" height="655" frameX="-228" frameY="-213" frameWidth="900" frameHeight="900" />
+<SubTexture name="angry-bf raven-bf0000" x="4" y="689" width="429" height="673" frameX="-230" frameY="-199" frameWidth="900" frameHeight="900" />
+<SubTexture name="angry-bf gabby-bf0000" x="4" y="2050" width="453" height="671" frameX="-229" frameY="-196" frameWidth="900" frameHeight="900" />
+<SubTexture name="angry-bf normal-bf0000" x="4" y="1370" width="430" height="672" frameX="-227" frameY="-194" frameWidth="900" frameHeight="900" />
+<SubTexture name="angry-bf squiggle0000" x="313" y="3392" width="162" height="89" frameX="-2" frameY="-13" frameWidth="166" frameHeight="126" />
+<SubTexture name="angry-bf squiggle0001" x="156" y="3392" width="149" height="95" frameX="-17" frameY="-18" frameWidth="166" frameHeight="126" />
+<SubTexture name="angry-bf squiggle0002" x="4" y="3392" width="144" height="126" frameX="0" frameY="0" frameWidth="166" frameHeight="126" />
+<SubTexture name="angry-bf phoenix-bf0000" x="4" y="4" width="463" height="677" frameX="-230" frameY="-191" frameWidth="900" frameHeight="900" />
+</TextureAtlas>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-rebound-chimp.png" aomPadding="4"><SubTexture name="raven-rebound-chimp stance0000" x="1656" y="4360" width="381" height="736" frameX="-407" frameY="-156" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp transkick0000" x="1494" y="1492" width="549" height="729" frameX="-305" frameY="-164" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp transkick0001" x="4" y="2906" width="707" height="670" frameX="-315" frameY="-223" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0000" x="4" y="2220" width="707" height="678" frameX="-160" frameY="-214" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0001" x="751" y="1513" width="735" height="694" frameX="-150" frameY="-199" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0002" x="751" y="1513" width="735" height="694" frameX="-150" frameY="-199" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0003" x="4" y="1513" width="739" height="699" frameX="-148" frameY="-193" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0004" x="4" y="2906" width="707" height="670" frameX="-315" frameY="-223" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0005" x="4" y="2906" width="707" height="670" frameX="-315" frameY="-223" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0006" x="719" y="2924" width="691" height="678" frameX="-177" frameY="-215" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0007" x="4" y="762" width="716" height="694" frameX="-171" frameY="-198" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0008" x="4" y="762" width="716" height="694" frameX="-171" frameY="-198" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0009" x="751" y="2215" width="720" height="701" frameX="-170" frameY="-192" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0010" x="4" y="3584" width="673" height="692" frameX="-364" frameY="-201" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp kick0011" x="4" y="3584" width="673" height="692" frameX="-364" frameY="-201" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp transpoint0000" x="1494" y="751" width="550" height="733" frameX="-278" frameY="-159" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp transpoint0001" x="4" y="4284" width="529" height="714" frameX="-203" frameY="-178" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp transpoint0002" x="685" y="3610" width="520" height="730" frameX="-220" frameY="-163" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp pointforward0000" x="1418" y="2957" width="526" height="730" frameX="-220" frameY="-162" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp pointforward0001" x="1494" y="4" width="548" height="739" frameX="-221" frameY="-154" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp pointforward0002" x="4" y="4" width="716" height="750" frameX="-204" frameY="-142" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp pointforward0003" x="728" y="759" width="701" height="746" frameX="-200" frameY="-147" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp pointforward0004" x="728" y="759" width="701" height="746" frameX="-200" frameY="-147" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp pointforward0005" x="728" y="4" width="701" height="747" frameX="-201" frameY="-146" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp transshake0000" x="1479" y="2229" width="554" height="720" frameX="-268" frameY="-173" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp shake0000" x="554" y="5020" width="543" height="643" frameX="-289" frameY="-249" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp shake0001" x="4" y="5016" width="542" height="652" frameX="-290" frameY="-240" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp shake0002" x="1105" y="5020" width="543" height="640" frameX="-290" frameY="-252" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp shake0003" x="541" y="4348" width="545" height="660" frameX="-219" frameY="-232" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp shake0004" x="1094" y="4360" width="544" height="652" frameX="-219" frameY="-240" frameWidth="1050" frameHeight="1000" />
+<SubTexture name="raven-rebound-chimp shake0005" x="1213" y="3695" width="556" height="657" frameX="-217" frameY="-235" frameWidth="1050" frameHeight="1000" />
+</TextureAtlas>

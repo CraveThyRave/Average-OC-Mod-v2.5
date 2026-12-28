@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="rebound-dist.png" aomPadding="4">
+  <SubTexture name="rebound-dist another norm i guess0000" x="753" y="1328" width="715" height="651" frameX="-18" frameY="-18" frameWidth="757" frameHeight="702" />
+  <SubTexture name="rebound-dist another norm i guess0001" x="4" y="1356" width="705" height="647" frameX="-33" frameY="-18" frameWidth="757" frameHeight="702" />
+  <SubTexture name="rebound-dist fahnimal-60000" x="2038" y="3203" width="554" height="482" frameX="-28" frameY="-2" frameWidth="615" frameHeight="509" />
+  <SubTexture name="rebound-dist fahnimal-60001" x="2726" y="1034" width="563" height="480" frameX="-18" frameY="0" frameWidth="615" frameHeight="509" />
+  <SubTexture name="rebound-dist fahnimal-50000" x="2788" y="4148" width="431" height="645" frameX="-22" frameY="-19" frameWidth="476" frameHeight="702" />
+  <SubTexture name="rebound-dist fahnimal-50001" x="2339" y="4058" width="441" height="645" frameX="-17" frameY="-23" frameWidth="476" frameHeight="702" />
+  <SubTexture name="rebound-dist fahnimal-40000" x="1476" y="1686" width="693" height="679" frameX="-23" frameY="-29" frameWidth="736" frameHeight="718" />
+  <SubTexture name="rebound-dist fahnimal-40001" x="4" y="2011" width="690" height="677" frameX="-24" frameY="-25" frameWidth="736" frameHeight="718" />
+  <SubTexture name="rebound-dist fahnimal-30000" x="2729" y="4" width="594" height="505" frameX="-31" frameY="-9" frameWidth="641" frameHeight="526" />
+  <SubTexture name="rebound-dist fahnimal-30001" x="2729" y="517" width="585" height="509" frameX="-34" frameY="-3" frameWidth="641" frameHeight="526" />
+  <SubTexture name="rebound-dist fahnimal-20000" x="2339" y="3730" width="474" height="320" frameX="-79" frameY="-51" frameWidth="584" frameHeight="406" />
+  <SubTexture name="rebound-dist fahnimal-20001" x="1143" y="4107" width="475" height="317" frameX="-80" frameY="-53" frameWidth="584" frameHeight="406" />
+  <SubTexture name="rebound-dist fahnimal-10000" x="1853" y="3693" width="478" height="549" frameX="-26" frameY="-20" frameWidth="522" frameHeight="618" />
+  <SubTexture name="rebound-dist fahnimal-10001" x="4" y="4169" width="481" height="544" frameX="-23" frameY="-24" frameWidth="522" frameHeight="618" />
+  <SubTexture name="rebound-dist idle0000" x="4" y="3469" width="632" height="692" frameX="-20" frameY="-14" frameWidth="655" frameHeight="768" />
+  <SubTexture name="rebound-dist apple-50000" x="700" y="3326" width="637" height="692" frameX="-18" frameY="-13" frameWidth="655" frameHeight="768" />
+  <SubTexture name="rebound-dist apple-40000" x="1374" y="3014" width="656" height="564" frameX="-43" frameY="-13" frameWidth="713" frameHeight="638" />
+  <SubTexture name="rebound-dist apple-40001" x="700" y="2756" width="666" height="562" frameX="-33" frameY="-13" frameWidth="713" frameHeight="638" />
+  <SubTexture name="rebound-dist apple-30000" x="1345" y="3586" width="500" height="513" frameX="-36" frameY="-13" frameWidth="562" frameHeight="568" />
+  <SubTexture name="rebound-dist apple-30001" x="644" y="4026" width="491" height="516" frameX="-40" frameY="-7" frameWidth="562" frameHeight="568" />
+  <SubTexture name="rebound-dist apple-20000" x="2872" y="1522" width="370" height="386" frameX="-5" frameY="-20" frameWidth="404" frameHeight="422" />
+  <SubTexture name="rebound-dist apple-20001" x="1626" y="4250" width="357" height="395" frameX="-18" frameY="-15" frameWidth="404" frameHeight="422" />
+  <SubTexture name="rebound-dist apple-10000" x="2177" y="1686" width="687" height="434" frameX="0" frameY="-8" frameWidth="729" frameHeight="467" />
+  <SubTexture name="rebound-dist apple-10001" x="2177" y="2128" width="678" height="427" frameX="-7" frameY="-15" frameWidth="729" frameHeight="467" />
+  <SubTexture name="rebound-dist norm-20000" x="2763" y="3150" width="559" height="572" frameX="-34" frameY="-10" frameWidth="627" frameHeight="607" />
+  <SubTexture name="rebound-dist norm-20001" x="2763" y="2563" width="560" height="579" frameX="-32" frameY="-8" frameWidth="627" frameHeight="607" />
+  <SubTexture name="rebound-dist norm-10000" x="2091" y="2563" width="664" height="632" frameX="-24" frameY="-8" frameWidth="710" frameHeight="690" />
+  <SubTexture name="rebound-dist norm-10001" x="1417" y="2373" width="666" height="633" frameX="-27" frameY="-14" frameWidth="710" frameHeight="690" />
+  <SubTexture name="rebound-dist bongo-40000" x="964" y="872" width="745" height="448" frameX="-64" frameY="-20" frameWidth="818" frameHeight="470" />
+  <SubTexture name="rebound-dist bongo-40001" x="4" y="887" width="741" height="461" frameX="-69" frameY="-9" frameWidth="818" frameHeight="470" />
+  <SubTexture name="rebound-dist bongo-40002" x="2863" y="2128" width="461" height="418" frameX="-109" frameY="-47" frameWidth="633" frameHeight="501" />
+  <SubTexture name="rebound-dist bongo-40003" x="2821" y="3730" width="463" height="410" frameX="-110" frameY="-50" frameWidth="633" frameHeight="501" />
+  <SubTexture name="rebound-dist bongo-30000" x="4" y="4" width="952" height="875" frameX="-33" frameY="-75" frameWidth="1088" frameHeight="1022" />
+  <SubTexture name="rebound-dist bongo-30001" x="964" y="4" width="939" height="860" frameX="-33" frameY="-89" frameWidth="1088" frameHeight="1022" />
+  <SubTexture name="rebound-dist bongo-20000" x="1911" y="840" width="807" height="838" frameX="-30" frameY="-22" frameWidth="847" frameHeight="873" />
+  <SubTexture name="rebound-dist bongo-20001" x="1911" y="4" width="810" height="828" frameX="-27" frameY="-22" frameWidth="847" frameHeight="873" />
+  <SubTexture name="rebound-dist bongo-10000" x="717" y="1987" width="692" height="761" frameX="-117" frameY="-50" frameWidth="847" frameHeight="873" />
+  <SubTexture name="rebound-dist bongo-10001" x="4" y="2696" width="688" height="765" frameX="-116" frameY="-46" frameWidth="847" frameHeight="873" />
+</TextureAtlas>

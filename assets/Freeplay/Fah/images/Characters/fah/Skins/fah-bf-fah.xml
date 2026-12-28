@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fah-bf-fah.png" aomPadding="4">
+<SubTexture name="fah-bf-fah up-alt0000" x="547" y="392" width="252" height="333" frameX="-59" frameY="-83" frameWidth="329" frameHeight="442" />
+<SubTexture name="fah-bf-fah up-alt0001" x="4" y="4" width="275" height="416" frameX="-31" frameY="0" frameWidth="329" frameHeight="442" />
+<SubTexture name="fah-bf-fah up-alt0002" x="1299" y="4" width="302" height="374" frameX="-10" frameY="-38" frameWidth="329" frameHeight="442" />
+<SubTexture name="fah-bf-fah down-alt0000" x="1764" y="1399" width="258" height="268" frameX="-95" frameY="-92" frameWidth="386" frameHeight="388" />
+<SubTexture name="fah-bf-fah down-alt0001" x="1448" y="1399" width="308" height="292" frameX="-58" frameY="-70" frameWidth="386" frameHeight="388" />
+<SubTexture name="fah-bf-fah down-alt0002" x="712" y="1398" width="335" height="301" frameX="-39" frameY="-59" frameWidth="386" frameHeight="388" />
+<SubTexture name="fah-bf-fah left-alt0000" x="1507" y="758" width="278" height="313" frameX="-61" frameY="-28" frameWidth="393" frameHeight="362" />
+<SubTexture name="fah-bf-fah left-alt0001" x="1669" y="1081" width="362" height="310" frameX="-18" frameY="-28" frameWidth="393" frameHeight="362" />
+<SubTexture name="fah-bf-fah left-alt0002" x="4" y="772" width="359" height="318" frameX="-12" frameY="-14" frameWidth="393" frameHeight="362" />
+<SubTexture name="fah-bf-fah right-alt0000" x="1033" y="4" width="258" height="375" frameX="-48" frameY="-57" frameWidth="338" frameHeight="469" />
+<SubTexture name="fah-bf-fah right-alt0001" x="1609" y="4" width="294" height="370" frameX="-10" frameY="-54" frameWidth="338" frameHeight="469" />
+<SubTexture name="fah-bf-fah right-alt0002" x="287" y="4" width="291" height="380" frameX="-2" frameY="-43" frameWidth="338" frameHeight="469" />
+<SubTexture name="fah-bf-fah up-alt0003" x="1033" y="387" width="215" height="350" frameX="-50" frameY="-31" frameWidth="294" frameHeight="452" />
+<SubTexture name="fah-bf-fah up-alt0004" x="1609" y="382" width="215" height="368" frameX="-50" frameY="-25" frameWidth="294" frameHeight="452" />
+<SubTexture name="fah-bf-fah down-miss0000" x="1015" y="1075" width="220" height="315" frameX="-36" frameY="-42" frameWidth="286" frameHeight="380" />
+<SubTexture name="fah-bf-fah down-miss0001" x="1243" y="1076" width="213" height="311" frameX="-42" frameY="-45" frameWidth="286" frameHeight="380" />
+<SubTexture name="fah-bf-fah left-miss0000" x="547" y="733" width="228" height="327" frameX="-71" frameY="-21" frameWidth="359" frameHeight="358" />
+<SubTexture name="fah-bf-fah left-miss0001" x="783" y="733" width="238" height="326" frameX="-47" frameY="-17" frameWidth="359" frameHeight="358" />
+<SubTexture name="fah-bf-fah right-miss0000" x="1464" y="1079" width="197" height="311" frameX="-81" frameY="-37" frameWidth="297" frameHeight="391" />
+<SubTexture name="fah-bf-fah right-miss0001" x="1243" y="1395" width="197" height="311" frameX="-81" frameY="-37" frameWidth="297" frameHeight="391" />
+<SubTexture name="fah-bf-fah up0000" x="586" y="4" width="215" height="380" frameX="-24" frameY="-38" frameWidth="268" frameHeight="441" />
+<SubTexture name="fah-bf-fah up0001" x="809" y="4" width="216" height="376" frameX="-27" frameY="-39" frameWidth="268" frameHeight="441" />
+<SubTexture name="fah-bf-fah up0002" x="1299" y="386" width="230" height="359" frameX="-25" frameY="-52" frameWidth="268" frameHeight="441" />
+<SubTexture name="fah-bf-fah down0000" x="4" y="1098" width="227" height="308" frameX="-18" frameY="-28" frameWidth="292" frameHeight="372" />
+<SubTexture name="fah-bf-fah down0001" x="4" y="1414" width="207" height="288" frameX="-28" frameY="-50" frameWidth="292" frameHeight="372" />
+<SubTexture name="fah-bf-fah down0002" x="1277" y="753" width="222" height="315" frameX="-21" frameY="-24" frameWidth="292" frameHeight="372" />
+<SubTexture name="fah-bf-fah right0000" x="1832" y="732" width="200" height="341" frameX="-41" frameY="-6" frameWidth="314" frameHeight="397" />
+<SubTexture name="fah-bf-fah right0001" x="1832" y="382" width="210" height="342" frameX="-74" frameY="-6" frameWidth="314" frameHeight="397" />
+<SubTexture name="fah-bf-fah right0002" x="463" y="1385" width="241" height="304" frameX="-52" frameY="-41" frameWidth="314" frameHeight="397" />
+<SubTexture name="fah-bf-fah left0000" x="4" y="428" width="222" height="336" frameX="-45" frameY="-20" frameWidth="288" frameHeight="361" />
+<SubTexture name="fah-bf-fah left0001" x="1029" y="745" width="240" height="322" frameX="-18" frameY="-29" frameWidth="288" frameHeight="361" />
+<SubTexture name="fah-bf-fah left0002" x="783" y="1067" width="224" height="319" frameX="-26" frameY="-30" frameWidth="288" frameHeight="361" />
+<SubTexture name="fah-bf-fah idle0000" x="287" y="392" width="252" height="341" frameX="-12" frameY="-11" frameWidth="283" frameHeight="365" />
+<SubTexture name="fah-bf-fah idle0001" x="371" y="1068" width="241" height="309" frameX="-22" frameY="-40" frameWidth="283" frameHeight="365" />
+<SubTexture name="fah-bf-fah idle0002" x="239" y="1385" width="216" height="307" frameX="-17" frameY="-44" frameWidth="283" frameHeight="365" />
+<SubTexture name="fah-bf-fah idle0003" x="807" y="392" width="209" height="326" frameX="-35" frameY="-26" frameWidth="283" frameHeight="365" />
+</TextureAtlas>

@@ -1,0 +1,94 @@
+{
+	"healthbar_colors": [
+		103,
+		72,
+		148
+	],
+	"position": [
+		-210,
+		-120
+	],
+	"icon_hud": "Auto",
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1
+		},
+		"name": "p3",
+		"offset": {
+			"x": 0,
+			"y": 0
+		}
+	},
+	"no_antialiasing": false,
+	"scale": 0.69444445,
+	"image": "Characters/Raven/spiut",
+	"camera_position": [
+		240,
+		30
+	],
+	"sing_duration": 3,
+	"healthicon": "p3",
+	"flip_x": false,
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "raven-p3-spiut idle",
+			"indices": [],
+			"offsets": [
+				163,
+				200
+			],
+			"fps": 12,
+			"loop": false
+		},
+		{
+			"anim": "singLEFT",
+			"name": "raven-p3-spiut idle",
+			"indices": [],
+			"offsets": [
+				163,
+				200
+			],
+			"fps": 12,
+			"loop": false
+		},
+		{
+			"anim": "singDOWN",
+			"name": "raven-p3-spiut idle",
+			"indices": [],
+			"offsets": [
+				163,
+				200
+			],
+			"fps": 12,
+			"loop": false
+		},
+		{
+			"anim": "singUP",
+			"name": "raven-p3-spiut idle",
+			"indices": [],
+			"offsets": [
+				163,
+				200
+			],
+			"fps": 12,
+			"loop": false
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "raven-p3-spiut idle",
+			"indices": [],
+			"offsets": [
+				163,
+				200
+			],
+			"fps": 12,
+			"loop": false
+		}
+	],
+	"extra_images": []
+}

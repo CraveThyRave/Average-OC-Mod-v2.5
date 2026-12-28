@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="speaker-end.png">
+<SubTexture name="speaker-end idle0000" x="0" y="0" width="339" height="440" frameX="-46" frameY="-250" frameWidth="500" frameHeight="800" />
+<SubTexture name="speaker-end idle0001" x="339" y="0" width="350" height="413" frameX="-46" frameY="-277" frameWidth="500" frameHeight="800" />
+<SubTexture name="speaker-end idle0002" x="689" y="0" width="334" height="368" frameX="-46" frameY="-322" frameWidth="500" frameHeight="800" />
+<SubTexture name="speaker-end idle0003" x="0" y="440" width="330" height="363" frameX="-46" frameY="-327" frameWidth="500" frameHeight="800" />
+<SubTexture name="speaker-end idle0004" x="330" y="440" width="342" height="353" frameX="-46" frameY="-337" frameWidth="500" frameHeight="800" />
+<SubTexture name="speaker-end idle0005" x="672" y="440" width="344" height="212" frameX="-46" frameY="-478" frameWidth="500" frameHeight="800" />
+<SubTexture name="speaker-end idle0006" x="0" y="803" width="336" height="168" frameX="-46" frameY="-542" frameWidth="500" frameHeight="800" />
+<SubTexture name="speaker-end idle0007" x="672" y="652" width="321" height="93" frameX="-45" frameY="-611" frameWidth="500" frameHeight="800" />
+<SubTexture name="speaker-end idle0008" x="689" y="368" width="302" height="61" frameX="-47" frameY="-636" frameWidth="500" frameHeight="800" />
+</TextureAtlas>

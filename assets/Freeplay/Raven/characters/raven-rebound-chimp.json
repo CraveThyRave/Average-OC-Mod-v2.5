@@ -1,0 +1,259 @@
+{
+	"healthbar_colors": [
+		103,
+		72,
+		148
+	],
+	"position": [
+		-210,
+		-120
+	],
+	"icon_hud": "Auto",
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1
+		},
+		"name": "ar",
+		"offset": {
+			"x": 0,
+			"y": 0
+		}
+	},
+	"no_antialiasing": false,
+	"scale": 1,
+	"image": "Characters/Raven/raven-rebound-chimp",
+	"camera_position": [
+		90,
+		30
+	],
+	"sing_duration": 3,
+	"healthicon": "ar",
+	"flip_x": false,
+	"animations": [
+		{
+			"offsets": [
+				148,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"name": "raven-rebound-chimp stance",
+			"indices": []
+		},
+		{
+			"offsets": [
+				148,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "stance",
+			"name": "raven-rebound-chimp stance",
+			"indices": []
+		},
+		{
+			"offsets": [
+				148,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "transkick",
+			"frame_offsets": [
+				[
+					4,
+					40
+				],
+				[
+					113,
+					52
+				]
+			],
+			"name": "raven-rebound-chimp transkick",
+			"indices": []
+		},
+		{
+			"offsets": [
+				148,
+				-20
+			],
+			"loop": true,
+			"fps": 12,
+			"anim": "kick",
+			"frame_offsets": [
+				[
+					7,
+					4
+				],
+				[
+					7,
+					4
+				],
+				[
+					7,
+					4
+				],
+				[
+					6,
+					4
+				],
+				[
+					113,
+					52
+				],
+				[
+					113,
+					52
+				],
+				[
+					8,
+					5
+				],
+				[
+					9,
+					3
+				],
+				[
+					9,
+					3
+				],
+				[
+					9,
+					3
+				],
+				[
+					128,
+					30
+				],
+				[
+					128,
+					30
+				]
+			],
+			"name": "raven-rebound-chimp kick",
+			"indices": []
+		},
+		{
+			"offsets": [
+				88,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "transpoint",
+			"frame_offsets": [
+				[
+					49,
+					21
+				],
+				[
+					-19,
+					22
+				],
+				[
+					-19,
+					22
+				]
+			],
+			"name": "raven-rebound-chimp transpoint",
+			"indices": []
+		},
+		{
+			"offsets": [
+				85,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "pointforward",
+			"frame_offsets": [
+				[
+					-20,
+					22
+				],
+				[
+					-20,
+					22
+				],
+				[
+					-19,
+					23
+				],
+				[
+					-17,
+					23
+				],
+				[
+					-17,
+					23
+				],
+				[
+					-17,
+					23
+				]
+			],
+			"name": "raven-rebound-chimp pointforward",
+			"indices": []
+		},
+		{
+			"offsets": [
+				90,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "transshake",
+			"frame_offsets": [
+				[
+					-26,
+					24
+				]
+			],
+			"name": "raven-rebound-chimp transshake",
+			"indices": []
+		},
+		{
+			"offsets": [
+				25,
+				-20
+			],
+			"loop": true,
+			"fps": 12,
+			"anim": "shake",
+			"frame_offsets": [
+				[
+					126,
+					0
+				],
+				[
+					126,
+					0
+				],
+				[
+					126,
+					0
+				],
+				[
+					-16,
+					0
+				],
+				[
+					-16,
+					0
+				],
+				[
+					-16,
+					0
+				]
+			],
+			"name": "raven-rebound-chimp shake",
+			"indices": []
+		}
+	],
+	"extra_images": []
+}

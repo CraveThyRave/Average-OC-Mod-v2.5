@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-zibidi.png"><SubTexture name="raven-zibidi idle0000" x="0" y="0" width="325" height="714" frameX="-223" frameY="-178" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi idle0001" x="325" y="0" width="330" height="722" frameX="-215" frameY="-170" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi idle0002" x="655" y="0" width="334" height="726" frameX="-211" frameY="-166" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi idle0003" x="989" y="0" width="335" height="728" frameX="-209" frameY="-164" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi singDOWN0000" x="0" y="728" width="343" height="690" frameX="-206" frameY="-203" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi singDOWN0001" x="343" y="728" width="340" height="705" frameX="-207" frameY="-188" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi singLEFT0000" x="683" y="728" width="353" height="721" frameX="-184" frameY="-171" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi singLEFT0001" x="1036" y="728" width="347" height="723" frameX="-194" frameY="-169" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi singRIGHT0000" x="0" y="1451" width="312" height="729" frameX="-237" frameY="-163" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi singRIGHT0001" x="312" y="1451" width="321" height="727" frameX="-227" frameY="-165" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi singUP0000" x="633" y="1451" width="308" height="750" frameX="-229" frameY="-142" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-zibidi singUP0001" x="941" y="1451" width="314" height="745" frameX="-224" frameY="-147" frameWidth="750" frameHeight="1000" />
+</TextureAtlas>

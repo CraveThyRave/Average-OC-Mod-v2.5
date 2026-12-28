@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="pee-end.png">
+<SubTexture name="pee-end roll0000" x="0" y="0" width="490" height="1010" frameX="-364" frameY="-226" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end roll0001" x="1960" y="0" width="486" height="1006" frameX="-366" frameY="-226" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end roll0002" x="490" y="0" width="490" height="1010" frameX="-364" frameY="-226" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end roll0003" x="0" y="1010" width="486" height="1006" frameX="-366" frameY="-226" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end roll0004" x="980" y="0" width="490" height="1010" frameX="-364" frameY="-226" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end roll0005" x="486" y="1010" width="486" height="1006" frameX="-366" frameY="-226" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end roll0006" x="1470" y="0" width="490" height="1010" frameX="-364" frameY="-226" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end snap0000" x="972" y="1010" width="490" height="984" frameX="-374" frameY="-252" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end snap0001" x="2446" y="0" width="540" height="971" frameX="-364" frameY="-264" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end snap0002" x="2446" y="0" width="540" height="971" frameX="-364" frameY="-264" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end snap0003" x="0" y="2016" width="570" height="948" frameX="-366" frameY="-291" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end snap0004" x="0" y="2016" width="570" height="948" frameX="-366" frameY="-291" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end snap0005" x="1462" y="1010" width="502" height="982" frameX="-367" frameY="-254" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end snap0006" x="2446" y="0" width="540" height="971" frameX="-364" frameY="-264" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end snap0007" x="2446" y="0" width="540" height="971" frameX="-364" frameY="-264" frameWidth="1204" frameHeight="1404" />
+<SubTexture name="pee-end snap0008" x="972" y="1010" width="490" height="984" frameX="-374" frameY="-252" frameWidth="1204" frameHeight="1404" />
+</TextureAtlas>

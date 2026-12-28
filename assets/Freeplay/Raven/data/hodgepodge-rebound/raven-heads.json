@@ -1,0 +1,1947 @@
+{
+	"raven-glitch danceLeft0000": [
+		229,
+		484,
+		148
+	],
+	"raven-glitch danceLeft0001": [
+		237,
+		491,
+		140
+	],
+	"raven-glitch danceLeft0002": [
+		246,
+		498,
+		132
+	],
+	"raven-glitch danceLeft0003": [
+		252,
+		503,
+		129
+	],
+	"raven-glitch danceLeft0004": [
+		253,
+		504,
+		128
+	],
+	"raven-glitch danceRight0000": [
+		281,
+		535,
+		147
+	],
+	"raven-glitch danceRight0001": [
+		266,
+		518,
+		138
+	],
+	"raven-glitch danceRight0002": [
+		260,
+		511,
+		132
+	],
+	"raven-glitch danceRight0003": [
+		255,
+		506,
+		129
+	],
+	"raven-glitch danceRight0004": [
+		253,
+		504,
+		128
+	],
+	"raven-glitch down0000": [
+		327,
+		577,
+		460
+	],
+	"raven-glitch down0001": [
+		321,
+		577,
+		425
+	],
+	"raven-glitch down0002": [
+		322,
+		578,
+		436
+	],
+	"raven-glitch up0000": [
+		326,
+		590,
+		167
+	],
+	"raven-glitch up0001": [
+		325,
+		587,
+		180
+	],
+	"raven-glitch up0002": [
+		326,
+		588,
+		173
+	],
+	"raven-glitch left0000": [
+		138,
+		402,
+		252
+	],
+	"raven-glitch left0001": [
+		159,
+		422,
+		255
+	],
+	"raven-glitch left0002": [
+		153,
+		416,
+		253
+	],
+	"raven-glitch right0000": [
+		538,
+		815,
+		305
+	],
+	"raven-glitch right0001": [
+		520,
+		796,
+		302
+	],
+	"raven-glitch right0002": [
+		526,
+		801,
+		302
+	],
+	"raven-brotherdance awesome0000": [
+		294,
+		559,
+		133
+	],
+	"raven-brotherdance awesome0001": [
+		283,
+		546,
+		133
+	],
+	"raven-brotherdance awesome0002": [
+		279,
+		545,
+		135
+	],
+	"raven-brotherdance awesome0003": [
+		280,
+		547,
+		134
+	],
+	"raven-brotherdance awesome0004": [
+		287,
+		555,
+		131
+	],
+	"raven-brotherdance awesome0005": [
+		299,
+		567,
+		132
+	],
+	"raven-brotherdance awesome0006": [
+		319,
+		585,
+		131
+	],
+	"raven-brotherdance awesome0007": [
+		347,
+		617,
+		129
+	],
+	"raven-brotherdance awesome0008": [
+		354,
+		620,
+		133
+	],
+	"raven-brotherdance awesome0009": [
+		356,
+		620,
+		135
+	],
+	"raven-brotherdance awesome0010": [
+		354,
+		617,
+		135
+	],
+	"raven-brotherdance awesome0011": [
+		347,
+		611,
+		133
+	],
+	"raven-brotherdance awesome0012": [
+		337,
+		601,
+		132
+	],
+	"raven-brotherdance awesome0013": [
+		319,
+		585,
+		131
+	],
+	"raven-ourpglitch singDOWN0000": [
+		233,
+		558,
+		703
+	],
+	"raven-ourpglitch singDOWN0001": [
+		239,
+		542,
+		700
+	],
+	"raven-ourpglitch singDOWN0002": [
+		240,
+		539,
+		698
+	],
+	"raven-ourpglitch singLEFT0000": [
+		162,
+		386,
+		303
+	],
+	"raven-ourpglitch singLEFT0001": [
+		145,
+		366,
+		295
+	],
+	"raven-ourpglitch singLEFT0002": [
+		144,
+		372,
+		289
+	],
+	"raven-ourpglitch singRIGHT0000": [
+		343,
+		610,
+		225
+	],
+	"raven-ourpglitch singRIGHT0001": [
+		358,
+		621,
+		225
+	],
+	"raven-ourpglitch singRIGHT0002": [
+		359,
+		622,
+		221
+	],
+	"raven-ourpglitch singUP0000": [
+		214,
+		454,
+		200
+	],
+	"raven-ourpglitch singUP0001": [
+		220,
+		455,
+		158
+	],
+	"raven-ourpglitch singUP0002": [
+		221,
+		455,
+		148
+	],
+	"raven-bluedance Aclosedleft0000": [
+		234,
+		509,
+		167
+	],
+	"raven-bluedance Aclosedleft0001": [
+		232,
+		508,
+		181
+	],
+	"raven-bluedance Aclosedleft0002": [
+		238,
+		514,
+		189
+	],
+	"raven-bluedance Aclosedleft0003": [
+		232,
+		508,
+		181
+	],
+	"raven-bluedance Aclosedleft0004": [
+		234,
+		509,
+		167
+	],
+	"raven-bluedance Aclosedtransition0000": [
+		270,
+		515,
+		220
+	],
+	"raven-bluedance Aclosedright0000": [
+		279,
+		554,
+		167
+	],
+	"raven-bluedance Aclosedright0001": [
+		281,
+		557,
+		181
+	],
+	"raven-bluedance Aclosedright0002": [
+		274,
+		550,
+		189
+	],
+	"raven-bluedance Aclosedright0003": [
+		281,
+		557,
+		181
+	],
+	"raven-bluedance Aclosedright0004": [
+		279,
+		554,
+		167
+	],
+	"raven-bluedance Aopenleft0000": [
+		240,
+		514,
+		176
+	],
+	"raven-bluedance Aopenleft0001": [
+		237,
+		513,
+		184
+	],
+	"raven-bluedance Aopenleft0002": [
+		234,
+		511,
+		198
+	],
+	"raven-bluedance Aopenleft0003": [
+		237,
+		513,
+		184
+	],
+	"raven-bluedance Aopenleft0004": [
+		240,
+		514,
+		176
+	],
+	"raven-bluedance Aopentransition0000": [
+		270,
+		515,
+		220
+	],
+	"raven-bluedance Aopenright0000": [
+		274,
+		548,
+		176
+	],
+	"raven-bluedance Aopenright0001": [
+		276,
+		552,
+		184
+	],
+	"raven-bluedance Aopenright0002": [
+		277,
+		554,
+		198
+	],
+	"raven-bluedance Aopenright0003": [
+		276,
+		552,
+		184
+	],
+	"raven-bluedance Aopenright0004": [
+		274,
+		548,
+		176
+	],
+	"raven-bluedance Bleft0000": [
+		177,
+		452,
+		147
+	],
+	"raven-bluedance Bleft0001": [
+		198,
+		474,
+		157
+	],
+	"raven-bluedance Bleft0002": [
+		216,
+		489,
+		165
+	],
+	"raven-bluedance Btransition0000": [
+		261,
+		527,
+		207
+	],
+	"raven-bluedance Bright0000": [
+		337,
+		612,
+		147
+	],
+	"raven-bluedance Bright0001": [
+		315,
+		591,
+		157
+	],
+	"raven-bluedance Bright0002": [
+		300,
+		573,
+		165
+	],
+	"seriousstill0001": [
+		191,
+		448,
+		77
+	],
+	"raven-rebound-qt dance0000": [
+		121,
+		505,
+		99
+	],
+	"raven-rebound-qt dance0001": [
+		114,
+		494,
+		116
+	],
+	"raven-rebound-qt dance0002": [
+		116,
+		497,
+		112
+	],
+	"raven-rebound-qt dance0003": [
+		122,
+		506,
+		99
+	],
+	"raven-rebound-qt dance0004": [
+		164,
+		550,
+		68
+	],
+	"raven-rebound-qt dance0005": [
+		217,
+		599,
+		97
+	],
+	"raven-rebound-qt dance0006": [
+		229,
+		620,
+		121
+	],
+	"raven-rebound-qt dance0007": [
+		224,
+		615,
+		115
+	],
+	"raven-rebound-qt dance0008": [
+		217,
+		599,
+		97
+	],
+	"raven-rebound-qt dance0009": [
+		164,
+		550,
+		68
+	],
+	"raven idle0000": [
+		205,
+		456,
+		123
+	],
+	"raven idle0001": [
+		208,
+		458,
+		118
+	],
+	"raven idle0002": [
+		211,
+		460,
+		114
+	],
+	"raven idle0003": [
+		212,
+		461,
+		112
+	],
+	"raven idle0004": [
+		213,
+		462,
+		111
+	],
+	"raven left0000": [
+		175,
+		430,
+		137
+	],
+	"raven left0001": [
+		185,
+		439,
+		139
+	],
+	"raven left0002": [
+		190,
+		444,
+		140
+	],
+	"raven left0003": [
+		202,
+		451,
+		128
+	],
+	"raven right0000": [
+		353,
+		604,
+		134
+	],
+	"raven right0001": [
+		346,
+		597,
+		128
+	],
+	"raven right0002": [
+		342,
+		593,
+		125
+	],
+	"raven right0003": [
+		268,
+		518,
+		119
+	],
+	"raven down0000": [
+		296,
+		558,
+		192
+	],
+	"raven down0001": [
+		293,
+		555,
+		182
+	],
+	"raven down0002": [
+		291,
+		553,
+		179
+	],
+	"raven down0003": [
+		257,
+		507,
+		142
+	],
+	"raven up0000": [
+		257,
+		509,
+		64
+	],
+	"raven up0001": [
+		256,
+		507,
+		72
+	],
+	"raven up0002": [
+		255,
+		506,
+		77
+	],
+	"raven up0003": [
+		239,
+		488,
+		90
+	],
+	"raven-active danceLeft0000": [
+		231,
+		481,
+		147
+	],
+	"raven-active danceLeft0001": [
+		239,
+		489,
+		140
+	],
+	"raven-active danceLeft0002": [
+		248,
+		496,
+		131
+	],
+	"raven-active danceLeft0003": [
+		254,
+		501,
+		128
+	],
+	"raven-active danceLeft0004": [
+		255,
+		502,
+		127
+	],
+	"raven-active danceRight0000": [
+		283,
+		533,
+		146
+	],
+	"raven-active danceRight0001": [
+		268,
+		516,
+		137
+	],
+	"raven-active danceRight0002": [
+		262,
+		508,
+		131
+	],
+	"raven-active danceRight0003": [
+		258,
+		504,
+		128
+	],
+	"raven-active danceRight0004": [
+		255,
+		502,
+		127
+	],
+	"raven-active right0000": [
+		460,
+		728,
+		176
+	],
+	"raven-active right0001": [
+		445,
+		710,
+		165
+	],
+	"raven-active right0002": [
+		441,
+		705,
+		165
+	],
+	"raven-active right0003": [
+		368,
+		624,
+		142
+	],
+	"raven-active down0000": [
+		250,
+		494,
+		297
+	],
+	"raven-active down0001": [
+		252,
+		498,
+		289
+	],
+	"raven-active down0002": [
+		252,
+		498,
+		283
+	],
+	"raven-active down0003": [
+		240,
+		482,
+		231
+	],
+	"raven-active left0000": [
+		115,
+		372,
+		129
+	],
+	"raven-active left0001": [
+		145,
+		401,
+		136
+	],
+	"raven-active left0002": [
+		153,
+		409,
+		140
+	],
+	"raven-active left0003": [
+		211,
+		460,
+		145
+	],
+	"raven-active up0000": [
+		260,
+		513,
+		64
+	],
+	"raven-active up0001": [
+		258,
+		513,
+		78
+	],
+	"raven-active up0002": [
+		257,
+		511,
+		83
+	],
+	"raven-active up0003": [
+		251,
+		502,
+		91
+	],
+	"raven-active-annoyed danceLeft0000": [
+		231,
+		481,
+		148
+	],
+	"raven-active-annoyed danceLeft0001": [
+		240,
+		489,
+		140
+	],
+	"raven-active-annoyed danceLeft0002": [
+		249,
+		496,
+		131
+	],
+	"raven-active-annoyed danceLeft0003": [
+		255,
+		501,
+		128
+	],
+	"raven-active-annoyed danceLeft0004": [
+		256,
+		502,
+		127
+	],
+	"raven-active-annoyed danceRight0000": [
+		284,
+		533,
+		147
+	],
+	"raven-active-annoyed danceRight0001": [
+		269,
+		516,
+		137
+	],
+	"raven-active-annoyed danceRight0002": [
+		262,
+		509,
+		131
+	],
+	"raven-active-annoyed danceRight0003": [
+		258,
+		504,
+		129
+	],
+	"raven-active-annoyed danceRight0004": [
+		256,
+		502,
+		127
+	],
+	"raven-active-annoyed down0000": [
+		250,
+		494,
+		297
+	],
+	"raven-active-annoyed down0001": [
+		252,
+		498,
+		289
+	],
+	"raven-active-annoyed down0002": [
+		253,
+		499,
+		283
+	],
+	"raven-active-annoyed down0003": [
+		240,
+		482,
+		231
+	],
+	"raven-active-annoyed up0000": [
+		260,
+		513,
+		64
+	],
+	"raven-active-annoyed up0001": [
+		258,
+		513,
+		78
+	],
+	"raven-active-annoyed up0002": [
+		257,
+		511,
+		84
+	],
+	"raven-active-annoyed up0003": [
+		251,
+		502,
+		91
+	],
+	"raven-active-annoyed left0000": [
+		115,
+		372,
+		129
+	],
+	"raven-active-annoyed left0001": [
+		145,
+		401,
+		136
+	],
+	"raven-active-annoyed left0002": [
+		153,
+		409,
+		140
+	],
+	"raven-active-annoyed left0003": [
+		211,
+		460,
+		141
+	],
+	"raven-active-annoyed right0000": [
+		460,
+		728,
+		176
+	],
+	"raven-active-annoyed right0001": [
+		445,
+		710,
+		165
+	],
+	"raven-active-annoyed right0002": [
+		441,
+		705,
+		165
+	],
+	"raven-active-annoyed right0003": [
+		368,
+		624,
+		142
+	],
+	"raven-super-active danceLeft0000": [
+		231,
+		481,
+		148
+	],
+	"raven-super-active danceLeft0001": [
+		240,
+		489,
+		140
+	],
+	"raven-super-active danceLeft0002": [
+		249,
+		496,
+		131
+	],
+	"raven-super-active danceLeft0003": [
+		255,
+		501,
+		128
+	],
+	"raven-super-active danceLeft0004": [
+		256,
+		502,
+		127
+	],
+	"raven-super-active danceRight0000": [
+		284,
+		533,
+		147
+	],
+	"raven-super-active danceRight0001": [
+		269,
+		516,
+		137
+	],
+	"raven-super-active danceRight0002": [
+		262,
+		509,
+		131
+	],
+	"raven-super-active danceRight0003": [
+		258,
+		504,
+		129
+	],
+	"raven-super-active danceRight0004": [
+		256,
+		502,
+		127
+	],
+	"raven-super-active down0000": [
+		249,
+		500,
+		322
+	],
+	"raven-super-active down0001": [
+		247,
+		491,
+		304
+	],
+	"raven-super-active down0002": [
+		247,
+		491,
+		295
+	],
+	"raven-super-active down0003": [
+		240,
+		482,
+		231
+	],
+	"raven-super-active up0000": [
+		271,
+		515,
+		58
+	],
+	"raven-super-active up0001": [
+		265,
+		513,
+		64
+	],
+	"raven-super-active up0002": [
+		265,
+		512,
+		69
+	],
+	"raven-super-active up0003": [
+		251,
+		502,
+		91
+	],
+	"raven-super-active left0000": [
+		73,
+		329,
+		130
+	],
+	"raven-super-active left0001": [
+		102,
+		355,
+		128
+	],
+	"raven-super-active left0002": [
+		107,
+		360,
+		130
+	],
+	"raven-super-active left0003": [
+		211,
+		460,
+		141
+	],
+	"raven-super-active right0000": [
+		471,
+		742,
+		191
+	],
+	"raven-super-active right0001": [
+		453,
+		728,
+		183
+	],
+	"raven-super-active right0002": [
+		448,
+		723,
+		182
+	],
+	"raven-super-active right0003": [
+		368,
+		624,
+		142
+	],
+	"raven-referenceposes1 singRIGHT0000": [
+		417,
+		669,
+		214
+	],
+	"raven-referenceposes1 singRIGHT0001": [
+		412,
+		667,
+		212
+	],
+	"raven-referenceposes1 singRIGHT0002": [
+		410,
+		666,
+		210
+	],
+	"raven-referenceposes1 singDOWN0000": [
+		275,
+		530,
+		367
+	],
+	"raven-referenceposes1 singDOWN0001": [
+		275,
+		531,
+		351
+	],
+	"raven-referenceposes1 singDOWN0002": [
+		276,
+		535,
+		348
+	],
+	"raven-referenceposes1 singLEFT0000": [
+		137,
+		386,
+		163
+	],
+	"raven-referenceposes1 singLEFT0001": [
+		149,
+		399,
+		158
+	],
+	"raven-referenceposes1 singLEFT0002": [
+		152,
+		402,
+		155
+	],
+	"raven-referenceposes1 singUP0000": [
+		248,
+		498,
+		65
+	],
+	"raven-referenceposes1 singUP0001": [
+		254,
+		504,
+		72
+	],
+	"raven-referenceposes1 singUP0002": [
+		255,
+		504,
+		74
+	],
+	"raven-referenceposes1 variant2 singRIGHT0000": [
+		383,
+		635,
+		232
+	],
+	"raven-referenceposes1 variant2 singRIGHT0001": [
+		366,
+		626,
+		225
+	],
+	"raven-referenceposes1 variant2 singRIGHT0002": [
+		363,
+		624,
+		225
+	],
+	"raven-referenceposes1 variant2 singDOWN0000": [
+		285,
+		540,
+		306
+	],
+	"raven-referenceposes1 variant2 singDOWN0001": [
+		288,
+		542,
+		282
+	],
+	"raven-referenceposes1 variant2 singDOWN0002": [
+		288,
+		543,
+		274
+	],
+	"raven-referenceposes1 variant2 singUP0000": [
+		225,
+		519,
+		67
+	],
+	"raven-referenceposes1 variant2 singUP0001": [
+		233,
+		527,
+		78
+	],
+	"raven-referenceposes1 variant2 singUP0002": [
+		235,
+		529,
+		80
+	],
+	"raven-referenceposes1 variant2 singLEFT0000": [
+		107,
+		358,
+		228
+	],
+	"raven-referenceposes1 variant2 singLEFT0001": [
+		117,
+		368,
+		211
+	],
+	"raven-referenceposes1 variant2 singLEFT0002": [
+		118,
+		369,
+		209
+	],
+	"raven-stiff i0000": [
+		254,
+		501,
+		124
+	],
+	"raven-stiff i0001": [
+		250,
+		498,
+		120
+	],
+	"raven-stiff i0002": [
+		248,
+		497,
+		116
+	],
+	"raven-stiff i0003": [
+		248,
+		497,
+		115
+	],
+	"raven-stiff l0000": [
+		237,
+		487,
+		116
+	],
+	"raven-stiff l0001": [
+		239,
+		489,
+		115
+	],
+	"raven-stiff r0000": [
+		262,
+		509,
+		119
+	],
+	"raven-stiff r0001": [
+		258,
+		506,
+		118
+	],
+	"raven-stiff d0000": [
+		264,
+		514,
+		137
+	],
+	"raven-stiff d0001": [
+		262,
+		512,
+		134
+	],
+	"raven-stiff u0000": [
+		250,
+		496,
+		99
+	],
+	"raven-stiff u0001": [
+		249,
+		496,
+		102
+	],
+	"raven-rebound-chimp stance0000": [
+		514,
+		776,
+		160
+	],
+	"raven-rebound-chimp transkick0000": [
+		505,
+		769,
+		169
+	],
+	"raven-rebound-chimp transkick0001": [
+		612,
+		851,
+		232
+	],
+	"raven-rebound-chimp kick0000": [
+		532,
+		769,
+		223
+	],
+	"raven-rebound-chimp kick0001": [
+		522,
+		763,
+		207
+	],
+	"raven-rebound-chimp kick0002": [
+		522,
+		763,
+		207
+	],
+	"raven-rebound-chimp kick0003": [
+		519,
+		759,
+		202
+	],
+	"raven-rebound-chimp kick0004": [
+		612,
+		851,
+		232
+	],
+	"raven-rebound-chimp kick0005": [
+		612,
+		851,
+		232
+	],
+	"raven-rebound-chimp kick0006": [
+		533,
+		770,
+		224
+	],
+	"raven-rebound-chimp kick0007": [
+		524,
+		765,
+		206
+	],
+	"raven-rebound-chimp kick0008": [
+		524,
+		765,
+		206
+	],
+	"raven-rebound-chimp kick0009": [
+		522,
+		762,
+		201
+	],
+	"raven-rebound-chimp kick0010": [
+		627,
+		866,
+		210
+	],
+	"raven-rebound-chimp kick0011": [
+		627,
+		866,
+		210
+	],
+	"raven-rebound-chimp transpoint0000": [
+		476,
+		739,
+		164
+	],
+	"raven-rebound-chimp transpoint0001": [
+		366,
+		627,
+		185
+	],
+	"raven-rebound-chimp transpoint0002": [
+		369,
+		629,
+		169
+	],
+	"raven-rebound-chimp pointforward0000": [
+		371,
+		632,
+		168
+	],
+	"raven-rebound-chimp pointforward0001": [
+		382,
+		643,
+		160
+	],
+	"raven-rebound-chimp pointforward0002": [
+		406,
+		664,
+		149
+	],
+	"raven-rebound-chimp pointforward0003": [
+		392,
+		652,
+		153
+	],
+	"raven-rebound-chimp pointforward0004": [
+		392,
+		652,
+		153
+	],
+	"raven-rebound-chimp pointforward0005": [
+		394,
+		654,
+		153
+	],
+	"raven-rebound-chimp transshake0000": [
+		370,
+		631,
+		179
+	],
+	"raven-rebound-chimp shake0000": [
+		464,
+		721,
+		254
+	],
+	"raven-rebound-chimp shake0001": [
+		474,
+		717,
+		247
+	],
+	"raven-rebound-chimp shake0002": [
+		465,
+		722,
+		257
+	],
+	"raven-rebound-chimp shake0003": [
+		345,
+		582,
+		239
+	],
+	"raven-rebound-chimp shake0004": [
+		330,
+		573,
+		246
+	],
+	"raven-rebound-chimp shake0005": [
+		344,
+		581,
+		242
+	],
+	"boss start0000": [
+		289,
+		657,
+		89
+	],
+	"boss start0001": [
+		291,
+		678,
+		38
+	],
+	"boss idle0000": [
+		298,
+		652,
+		11
+	],
+	"boss idle0001": [
+		298,
+		652,
+		11
+	],
+	"woah idle0000": [
+		11,
+		373,
+		13
+	],
+	"woah idle0001": [
+		14,
+		369,
+		14
+	],
+	"sad sing0000": [
+		10,
+		349,
+		12
+	],
+	"sad sing0001": [
+		10,
+		349,
+		12
+	],
+	"sad sing0002": [
+		10,
+		349,
+		12
+	],
+	"sad idle0000": [
+		10,
+		349,
+		12
+	],
+	"raven missright0000": [
+		350,
+		593,
+		127
+	],
+	"raven missright0001": [
+		349,
+		599,
+		131
+	],
+	"raven missup0000": [
+		262,
+		509,
+		72
+	],
+	"raven missup0001": [
+		257,
+		510,
+		68
+	],
+	"raven missleft0000": [
+		185,
+		433,
+		140
+	],
+	"raven missleft0001": [
+		182,
+		438,
+		137
+	],
+	"raven missdown0000": [
+		301,
+		555,
+		181
+	],
+	"raven missdown0001": [
+		295,
+		557,
+		185
+	],
+	"raven-active missright0000": [
+		452,
+		711,
+		166
+	],
+	"raven-active missright0001": [
+		449,
+		718,
+		170
+	],
+	"raven-active missleft0000": [
+		136,
+		385,
+		138
+	],
+	"raven-active missleft0001": [
+		140,
+		396,
+		131
+	],
+	"raven-active missup0000": [
+		262,
+		509,
+		80
+	],
+	"raven-active missup0001": [
+		259,
+		515,
+		74
+	],
+	"raven-active missdown0000": [
+		252,
+		492,
+		289
+	],
+	"raven-active missdown0001": [
+		252,
+		499,
+		283
+	],
+	"raven-p3 danceLEFT0000": [
+		134,
+		379,
+		165
+	],
+	"raven-p3 danceLEFT0001": [
+		140,
+		389,
+		154
+	],
+	"raven-p3 danceLEFT0002": [
+		147,
+		398,
+		145
+	],
+	"raven-p3 danceLEFT0003": [
+		149,
+		400,
+		143
+	],
+	"raven-p3 danceRIGHT0000": [
+		172,
+		422,
+		144
+	],
+	"raven-p3 danceRIGHT0001": [
+		162,
+		407,
+		143
+	],
+	"raven-p3 danceRIGHT0002": [
+		150,
+		401,
+		142
+	],
+	"raven-p3 danceRIGHT0003": [
+		149,
+		400,
+		142
+	],
+	"raven-p3 down0000": [
+		147,
+		378,
+		297
+	],
+	"raven-p3 down0001": [
+		140,
+		386,
+		281
+	],
+	"raven-p3 down0002": [
+		138,
+		377,
+		277
+	],
+	"raven-p3 down0003": [
+		110,
+		348,
+		213
+	],
+	"raven-p3 left0000": [
+		41,
+		284,
+		157
+	],
+	"raven-p3 left0001": [
+		45,
+		290,
+		163
+	],
+	"raven-p3 left0002": [
+		51,
+		295,
+		165
+	],
+	"raven-p3 left0003": [
+		125,
+		372,
+		173
+	],
+	"raven-p3 up0000": [
+		228,
+		464,
+		35
+	],
+	"raven-p3 up0001": [
+		236,
+		472,
+		51
+	],
+	"raven-p3 up0002": [
+		237,
+		472,
+		57
+	],
+	"raven-p3 up0003": [
+		189,
+		422,
+		104
+	],
+	"raven-p3 right0000": [
+		485,
+		720,
+		218
+	],
+	"raven-p3 right0001": [
+		474,
+		706,
+		214
+	],
+	"raven-p3 right0002": [
+		467,
+		699,
+		211
+	],
+	"raven-p3 right0003": [
+		295,
+		532,
+		156
+	],
+	"raven-p3 downMISS0000": [
+		147,
+		378,
+		297
+	],
+	"raven-p3 downMISS0001": [
+		140,
+		386,
+		281
+	],
+	"raven-p3 leftMISS0000": [
+		41,
+		284,
+		157
+	],
+	"raven-p3 leftMISS0001": [
+		45,
+		290,
+		163
+	],
+	"raven-p3 upMISS0000": [
+		228,
+		464,
+		35
+	],
+	"raven-p3 upMISS0001": [
+		236,
+		472,
+		51
+	],
+	"raven-p3 rightMISS0000": [
+		485,
+		720,
+		218
+	],
+	"raven-p3 rightMISS0001": [
+		474,
+		706,
+		214
+	],
+	"raven-p3-excited danceLEFTexcited0000": [
+		134,
+		379,
+		165
+	],
+	"raven-p3-excited danceLEFTexcited0001": [
+		140,
+		389,
+		154
+	],
+	"raven-p3-excited danceLEFTexcited0002": [
+		147,
+		398,
+		145
+	],
+	"raven-p3-excited danceLEFTexcited0003": [
+		149,
+		400,
+		143
+	],
+	"raven-p3-excited danceRIGHTexcited0000": [
+		172,
+		422,
+		144
+	],
+	"raven-p3-excited danceRIGHTexcited0001": [
+		162,
+		407,
+		143
+	],
+	"raven-p3-excited danceRIGHTexcited0002": [
+		150,
+		401,
+		142
+	],
+	"raven-p3-excited danceRIGHTexcited0003": [
+		149,
+		400,
+		142
+	],
+	"raven-p3-excited singDOWNexcited0000": [
+		147,
+		378,
+		297
+	],
+	"raven-p3-excited singDOWNexcited0001": [
+		140,
+		386,
+		281
+	],
+	"raven-p3-excited singDOWNexcited0002": [
+		138,
+		377,
+		277
+	],
+	"raven-p3-excited singDOWNexcited0003": [
+		110,
+		348,
+		213
+	],
+	"raven-p3-excited singLEFTexcited0000": [
+		41,
+		284,
+		157
+	],
+	"raven-p3-excited singLEFTexcited0001": [
+		45,
+		290,
+		163
+	],
+	"raven-p3-excited singLEFTexcited0002": [
+		51,
+		295,
+		165
+	],
+	"raven-p3-excited singLEFTexcited0003": [
+		125,
+		372,
+		173
+	],
+	"raven-p3-excited singUPexcited0000": [
+		228,
+		464,
+		35
+	],
+	"raven-p3-excited singUPexcited0001": [
+		236,
+		472,
+		51
+	],
+	"raven-p3-excited singUPexcited0002": [
+		237,
+		472,
+		57
+	],
+	"raven-p3-excited singUPexcited0003": [
+		189,
+		422,
+		104
+	],
+	"raven-p3-excited singRIGHTexcited0000": [
+		485,
+		720,
+		218
+	],
+	"raven-p3-excited singRIGHTexcited0001": [
+		474,
+		706,
+		214
+	],
+	"raven-p3-excited singRIGHTexcited0002": [
+		467,
+		699,
+		211
+	],
+	"raven-p3-excited singRIGHTexcited0003": [
+		295,
+		532,
+		156
+	],
+	"raven-p3-monkey idle0000": [
+		387,
+		759,
+		204
+	],
+	"raven-p3-boog idle0000": [
+		275,
+		642,
+		177
+	],
+	"raven-p3-spiut idle0000": [
+		387,
+		753,
+		207
+	],
+	"raven-p3-laff idle0000": [
+		309,
+		680,
+		174
+	],
+	"raven-zibidi idle0000": [
+		226,
+		482,
+		181
+	],
+	"raven-zibidi idle0001": [
+		219,
+		473,
+		173
+	],
+	"raven-zibidi idle0002": [
+		215,
+		469,
+		169
+	],
+	"raven-zibidi idle0003": [
+		213,
+		468,
+		167
+	],
+	"raven-zibidi singDOWN0000": [
+		209,
+		466,
+		206
+	],
+	"raven-zibidi singDOWN0001": [
+		210,
+		467,
+		191
+	],
+	"raven-zibidi singLEFT0000": [
+		188,
+		441,
+		174
+	],
+	"raven-zibidi singLEFT0001": [
+		197,
+		449,
+		172
+	],
+	"raven-zibidi singRIGHT0000": [
+		240,
+		497,
+		167
+	],
+	"raven-zibidi singRIGHT0001": [
+		231,
+		487,
+		168
+	],
+	"raven-zibidi singUP0000": [
+		233,
+		490,
+		145
+	],
+	"raven-zibidi singUP0001": [
+		227,
+		482,
+		150
+	],
+	"raven-billy-noclip ill0000": [
+		362,
+		607,
+		233
+	],
+	"raven-billy-noclip ill0001": [
+		296,
+		543,
+		252
+	],
+	"raven-billy-noclip ill0002": [
+		302,
+		548,
+		247
+	],
+	"raven-billy-noclip maketrans0000": [
+		317,
+		562,
+		251
+	],
+	"raven-billy-noclip maketrans0001": [
+		457,
+		705,
+		263
+	],
+	"raven-billy-noclip maketrans0002": [
+		670,
+		924,
+		391
+	],
+	"raven-billy-noclip makeloop0000": [
+		705,
+		959,
+		433
+	],
+	"raven-billy-noclip makeloop0001": [
+		705,
+		959,
+		433
+	],
+	"raven-billy-noclip makeloop0002": [
+		707,
+		961,
+		435
+	],
+	"raven-billy-noclip makeloop0003": [
+		707,
+		961,
+		435
+	],
+	"raven-billy-noclip makeloop0004": [
+		708,
+		962,
+		433
+	],
+	"raven-billy-noclip you0000": [
+		670,
+		924,
+		391
+	],
+	"raven-billy-noclip you0001": [
+		470,
+		718,
+		286
+	],
+	"raven-billy-noclip you0002": [
+		254,
+		498,
+		255
+	],
+	"raven-billy-noclip you0003": [
+		238,
+		482,
+		253
+	],
+	"raven-billy-noclip you0004": [
+		235,
+		478,
+		252
+	],
+	"raven-billy-noclip saytrans0000": [
+		235,
+		479,
+		254
+	],
+	"raven-billy-noclip saytrans0001": [
+		231,
+		478,
+		261
+	],
+	"raven-billy-noclip saytrans0002": [
+		221,
+		468,
+		280
+	],
+	"raven-billy-noclip saytrans0003": [
+		226,
+		472,
+		274
+	],
+	"raven-billy-noclip transloop0000": [
+		227,
+		472,
+		272
+	],
+	"raven-billy-noclip transloop0001": [
+		227,
+		472,
+		272
+	],
+	"raven-billy-noclip transloop0002": [
+		226,
+		472,
+		271
+	],
+	"raven-billy-noclip transloop0003": [
+		226,
+		472,
+		271
+	],
+	"raven-billy-noclip transloop0004": [
+		228,
+		475,
+		270
+	],
+	"raven-billy-noclip transloop0005": [
+		228,
+		475,
+		270
+	],
+	"raven-billy-noclip how0000": [
+		254,
+		498,
+		255
+	],
+	"raven-billy-noclip how0001": [
+		470,
+		718,
+		286
+	],
+	"raven-billy-noclip how0002": [
+		594,
+		848,
+		329
+	],
+	"raven-billy-noclip how0003": [
+		603,
+		857,
+		341
+	],
+	"raven-billy-noclip how0004": [
+		606,
+		860,
+		347
+	],
+	"raven-billy-noclip proud0000": [
+		594,
+		848,
+		329
+	],
+	"raven-billy-noclip proud0001": [
+		539,
+		787,
+		273
+	],
+	"raven-billy-noclip proud0002": [
+		438,
+		684,
+		166
+	],
+	"raven-billy-noclip proud0003": [
+		413,
+		667,
+		109
+	],
+	"raven-billy-noclip proud0004": [
+		406,
+		660,
+		98
+	],
+	"raven-billy-noclip proud0005": [
+		403,
+		657,
+		95
+	]
+}

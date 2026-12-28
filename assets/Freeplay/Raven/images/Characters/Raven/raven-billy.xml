@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-billy.png" aomPadding="4">
+  <SubTexture name="raven-billy-noclip ill0000" x="2036" y="1484" width="399" height="750" frameX="-343" frameY="-233" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip ill0001" x="1587" y="1476" width="441" height="728" frameX="-289" frameY="-252" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip ill0002" x="1050" y="2033" width="435" height="734" frameX="-296" frameY="-247" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip maketrans0000" x="439" y="3284" width="420" height="729" frameX="-311" frameY="-251" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip maketrans0001" x="1883" y="2242" width="363" height="721" frameX="-387" frameY="-263" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip maketrans0002" x="576" y="563" width="526" height="593" frameX="-404" frameY="-391" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip makeloop0000" x="1148" y="4" width="562" height="553" frameX="-403" frameY="-433" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip makeloop0001" x="1148" y="4" width="562" height="553" frameX="-403" frameY="-433" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip makeloop0002" x="576" y="4" width="564" height="551" frameX="-403" frameY="-435" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip makeloop0003" x="576" y="4" width="564" height="551" frameX="-403" frameY="-435" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip makeloop0004" x="4" y="4" width="564" height="553" frameX="-403" frameY="-433" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip you0000" x="576" y="563" width="526" height="593" frameX="-404" frameY="-391" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip you0001" x="2254" y="2375" width="345" height="712" frameX="-427" frameY="-286" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip you0002" x="4" y="2011" width="496" height="735" frameX="-246" frameY="-255" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip you0003" x="531" y="1891" width="511" height="737" frameX="-232" frameY="-253" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip you0004" x="1640" y="730" width="514" height="738" frameX="-228" frameY="-252" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip saytrans0000" x="1066" y="1289" width="513" height="736" frameX="-229" frameY="-254" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip saytrans0001" x="2248" y="4" width="516" height="729" frameX="-225" frameY="-261" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip saytrans0002" x="4" y="565" width="525" height="710" frameX="-215" frameY="-280" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip saytrans0003" x="1110" y="565" width="522" height="716" frameX="-219" frameY="-274" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip transloop0000" x="1718" y="4" width="522" height="718" frameX="-220" frameY="-272" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip transloop0001" x="1718" y="4" width="522" height="718" frameX="-220" frameY="-272" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip transloop0002" x="537" y="1164" width="521" height="719" frameX="-220" frameY="-271" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip transloop0003" x="537" y="1164" width="521" height="719" frameX="-220" frameY="-271" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip transloop0004" x="4" y="1283" width="519" height="720" frameX="-222" frameY="-270" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip transloop0005" x="4" y="1283" width="519" height="720" frameX="-222" frameY="-270" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip how0000" x="2162" y="741" width="496" height="735" frameX="-246" frameY="-255" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip how0001" x="1655" y="3100" width="350" height="705" frameX="-422" frameY="-286" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip how0002" x="4" y="3408" width="417" height="657" frameX="-437" frameY="-329" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip how0003" x="4" y="2754" width="427" height="646" frameX="-437" frameY="-341" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip how0004" x="508" y="2636" width="429" height="640" frameX="-438" frameY="-347" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip proud0000" x="4" y="3408" width="417" height="657" frameX="-437" frameY="-329" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip proud0001" x="867" y="3284" width="400" height="714" frameX="-439" frameY="-273" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip proud0002" x="2013" y="3095" width="342" height="812" frameX="-431" frameY="-166" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip proud0003" x="1275" y="3100" width="372" height="869" frameX="-378" frameY="-109" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip proud0004" x="1493" y="2212" width="382" height="880" frameX="-369" frameY="-98" frameWidth="1204" frameHeight="1204" />
+  <SubTexture name="raven-billy-noclip proud0005" x="2443" y="1484" width="385" height="883" frameX="-365" frameY="-95" frameWidth="1204" frameHeight="1204" />
+</TextureAtlas>

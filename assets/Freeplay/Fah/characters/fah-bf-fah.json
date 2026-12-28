@@ -1,0 +1,343 @@
+{
+	"healthbar_colors": [
+		124,
+		49,
+		181
+	],
+	"position": [
+		10,
+		-10
+	],
+	"icon_hud": "Auto",
+	"icon_settings": {
+		"animations": [
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "idle0000",
+						"offset": {
+							"x": 1.43,
+							"y": 1.98
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "idle0001",
+						"offset": {
+							"x": 1.43,
+							"y": 1.32
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "idle0002",
+						"offset": {
+							"x": 2.76,
+							"y": 0.66
+						},
+						"scale": 1
+					}
+				],
+				"name": "idle",
+				"offset": {
+					"x": 15,
+					"y": 0
+				},
+				"scale": 0.962
+			},
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "win0000",
+						"offset": {
+							"x": 2.57,
+							"y": -0.75
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "win0001",
+						"offset": {
+							"x": 3.9,
+							"y": 1.33
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "win0002",
+						"offset": {
+							"x": 5.89,
+							"y": 0.58
+						},
+						"scale": 1
+					}
+				],
+				"name": "win",
+				"offset": {
+					"x": 13,
+					"y": 0
+				},
+				"scale": 0.9665
+			},
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "lose0000",
+						"offset": {
+							"x": 5.12,
+							"y": -8.11
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "lose0001",
+						"offset": {
+							"x": 1.27,
+							"y": -7.1
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "lose0002",
+						"offset": {
+							"x": 1.91,
+							"y": -8.37
+						},
+						"scale": 1
+					}
+				],
+				"name": "lose",
+				"offset": {
+					"x": 12,
+					"y": 0
+				},
+				"scale": 0.9269
+			}
+		],
+		"preview": {
+			"player": true,
+			"downscroll": false,
+			"layout": "what-the-fah",
+			"scale": 1.375
+		},
+		"name": "fah-fahbf-icon",
+		"offset": {
+			"x": -1,
+			"y": -9.5
+		}
+	},
+	"no_antialiasing": false,
+	"scale": 1,
+	"image": "characters/fah/Skins/fah-bf-fah",
+	"camera_position": [
+		458.5,
+		-173.5
+	],
+	"sing_duration": 4,
+	"healthicon": "fah-fahbf-icon",
+	"flip_x": true,
+	"animations": [
+		{
+			"offsets": [
+				147,
+				62
+			],
+			"loop": true,
+			"fps": 8,
+			"anim": "idle",
+			"indices": [
+				3,
+				2,
+				1,
+				0
+			],
+			"name": "fah-bf-fah idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				151,
+				125
+			],
+			"anim": "singUP",
+			"fps": 10,
+			"name": "fah-bf-fah up",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				182,
+				60
+			],
+			"anim": "singLEFT",
+			"fps": 10,
+			"name": "fah-bf-fah left",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				165,
+				96
+			],
+			"anim": "singUPmiss",
+			"fps": 10,
+			"name": "fah-bf-fah up-alt",
+			"indices": [
+				3,
+				4
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				205,
+				58
+			],
+			"anim": "singLEFTmiss",
+			"fps": 10,
+			"name": "fah-bf-fah left-miss",
+			"indices": [
+				0,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				139,
+				68
+			],
+			"anim": "singDOWNmiss",
+			"fps": 10,
+			"name": "fah-bf-fah down-miss",
+			"indices": [
+				0,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				139,
+				66
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 10,
+			"name": "fah-bf-fah right-miss",
+			"indices": [
+				0,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				141,
+				61
+			],
+			"anim": "singRIGHT",
+			"fps": 7,
+			"name": "fah-bf-fah right",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				127,
+				47
+			],
+			"anim": "singDOWN",
+			"fps": 10,
+			"name": "fah-bf-fah down",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				242,
+				59
+			],
+			"anim": "singLEFT-alt",
+			"fps": 10,
+			"name": "fah-bf-fah left-alt",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				124,
+				152
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 10,
+			"name": "fah-bf-fah right-alt",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				202,
+				147
+			],
+			"anim": "singUP-alt",
+			"fps": 10,
+			"name": "fah-bf-fah up-alt",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				247,
+				70
+			],
+			"anim": "singDOWN-alt",
+			"fps": 10,
+			"name": "fah-bf-fah down-alt",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		}
+	],
+	"extra_images": []
+}

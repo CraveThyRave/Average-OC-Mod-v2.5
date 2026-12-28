@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bf.png" aomPadding="4">
+  <SubTexture name="aom-bf idle0000" x="4" y="2817" width="479" height="703" frameX="-207" frameY="-166" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf idle0001" x="992" y="2076" width="479" height="710" frameX="-209" frameY="-159" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf idle0002" x="4" y="2092" width="482" height="717" frameX="-211" frameY="-152" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf idle0003" x="1075" y="1347" width="484" height="721" frameX="-212" frameY="-148" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf idle0004" x="501" y="2057" width="483" height="721" frameX="-213" frameY="-147" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf leftmiss0000" x="4" y="4864" width="415" height="720" frameX="-144" frameY="-149" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf leftmiss0001" x="947" y="4922" width="413" height="715" frameX="-160" frameY="-153" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf downmiss0000" x="1225" y="4" width="401" height="629" frameX="-173" frameY="-240" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf downmiss0001" x="427" y="4963" width="402" height="649" frameX="-181" frameY="-220" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf upmiss0000" x="4" y="3528" width="470" height="763" frameX="-231" frameY="-103" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf upmiss0001" x="491" y="3499" width="472" height="755" frameX="-218" frameY="-112" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf rightmiss0000" x="482" y="4262" width="457" height="693" frameX="-288" frameY="-176" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf rightmiss0001" x="971" y="4209" width="459" height="705" frameX="-273" frameY="-164" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf left0000" x="4" y="4864" width="415" height="720" frameX="-144" frameY="-149" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf left0001" x="947" y="4922" width="413" height="715" frameX="-160" frameY="-153" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf left0002" x="947" y="4922" width="413" height="715" frameX="-160" frameY="-153" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf down0000" x="1225" y="4" width="401" height="629" frameX="-173" frameY="-240" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf down0001" x="427" y="4963" width="402" height="649" frameX="-181" frameY="-220" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf down0002" x="427" y="4963" width="402" height="649" frameX="-181" frameY="-220" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf up0000" x="4" y="3528" width="470" height="763" frameX="-231" frameY="-103" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf up0001" x="491" y="3499" width="472" height="755" frameX="-218" frameY="-112" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf up0002" x="491" y="3499" width="472" height="755" frameX="-218" frameY="-112" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf right0000" x="482" y="4262" width="457" height="693" frameX="-288" frameY="-176" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf right0001" x="971" y="4209" width="459" height="705" frameX="-273" frameY="-164" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf right0002" x="971" y="4209" width="459" height="705" frameX="-273" frameY="-164" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf leftt-alt0000" x="4" y="4" width="604" height="650" frameX="-72" frameY="-160" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf leftt-alt0001" x="616" y="4" width="601" height="645" frameX="-83" frameY="-165" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf leftt-alt0002" x="616" y="4" width="601" height="645" frameX="-83" frameY="-165" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf downn-alt0000" x="1194" y="657" width="455" height="546" frameX="-126" frameY="-312" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf downn-alt0001" x="4" y="4299" width="449" height="557" frameX="-133" frameY="-300" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf downn-alt0002" x="4" y="4299" width="449" height="557" frameX="-133" frameY="-300" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf rightt-alt0000" x="616" y="657" width="570" height="682" frameX="-284" frameY="-188" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf rightt-alt0001" x="4" y="662" width="559" height="689" frameX="-280" frameY="-181" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf rightt-alt0002" x="4" y="662" width="559" height="689" frameX="-280" frameY="-181" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf upp-alt0000" x="4" y="1359" width="489" height="725" frameX="-208" frameY="-80" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf upp-alt0001" x="571" y="1347" width="496" height="702" frameX="-207" frameY="-103" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf upp-alt0002" x="571" y="1347" width="496" height="702" frameX="-207" frameY="-103" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf hey0000" x="981" y="2794" width="479" height="692" frameX="-210" frameY="-177" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf hey0001" x="981" y="3494" width="478" height="707" frameX="-215" frameY="-161" frameWidth="904" frameHeight="904" />
+  <SubTexture name="aom-bf hey0002" x="494" y="2786" width="479" height="705" frameX="-214" frameY="-163" frameWidth="904" frameHeight="904" />
+</TextureAtlas>
