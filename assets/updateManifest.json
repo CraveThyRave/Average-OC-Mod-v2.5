@@ -1,5 +1,5 @@
 {
-  "version": "2.5.82",
+  "version": "2.5.83",
   "files": [
     {
       "path": ".gitattributes",
@@ -6229,9 +6229,9 @@
     },
     {
       "path": "assets/Freeplay/Common/shaders/ntsc.frag",
-      "size": 3842,
-      "sha256": "7e0c14e9af7dd0c74af151adc569c6041d9de20abcc3089d46c60efc21f78d37",
-      "textSha256": "7e0c14e9af7dd0c74af151adc569c6041d9de20abcc3089d46c60efc21f78d37"
+      "size": 2976,
+      "sha256": "3ab253a23284f646ac6f5a3cb88431a69b8e094c79da95aca24d6a77dbd094b3",
+      "textSha256": "3ab253a23284f646ac6f5a3cb88431a69b8e094c79da95aca24d6a77dbd094b3"
     },
     {
       "path": "assets/Freeplay/Common/shaders/remix/backdrop.frag",
@@ -6319,9 +6319,9 @@
     },
     {
       "path": "assets/Freeplay/Common/shaders/uh.frag",
-      "size": 3519,
-      "sha256": "9bee37b2d2acf92002d097383fd0e8560eb955993e4588b906f1789823e3ca91",
-      "textSha256": "9bee37b2d2acf92002d097383fd0e8560eb955993e4588b906f1789823e3ca91"
+      "size": 3486,
+      "sha256": "48484d5fa9ae251fc9036fc30785c59fb8f86f05a241b6e45a4ab35f6323450f",
+      "textSha256": "48484d5fa9ae251fc9036fc30785c59fb8f86f05a241b6e45a4ab35f6323450f"
     },
     {
       "path": "assets/Freeplay/Common/shaders/void.frag",
@@ -8114,6 +8114,11 @@
       "path": "assets/Freeplay/Phoenix/images/Presentation/logo.png",
       "size": 343556,
       "sha256": "f2bee948711d735ad0e367e51e7ff4cbbd11e2f032bc8adfef86e17302e644f7"
+    },
+    {
+      "path": "assets/Freeplay/Phoenix/images/Presentation/sunburnt-rebound-logo.png",
+      "size": 415921,
+      "sha256": "27bc8270677daa0d89d7f7dddcc17dab9f73b77d0d50e0e8298e6c40c51c0a42"
     },
     {
       "path": "assets/Freeplay/Phoenix/images/Stage/stage_light.png",
@@ -14717,15 +14722,15 @@
     },
     {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 12051,
-      "sha256": "a5b7cec2c2d534cf8bb4f0b20f67dff335d0ab7fa1654810d253c39512c6c74c",
-      "textSha256": "a5b7cec2c2d534cf8bb4f0b20f67dff335d0ab7fa1654810d253c39512c6c74c"
+      "size": 12251,
+      "sha256": "acfe2f95f72681e03e253f10bd37af8ea5e9839f8b35314ee380c66a3a46b686",
+      "textSha256": "acfe2f95f72681e03e253f10bd37af8ea5e9839f8b35314ee380c66a3a46b686"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 77,
-      "sha256": "5bcdf68d137b9db41c8cc2d201e5a55bed4b902c7534a74602cab5b0b4d78563",
-      "textSha256": "22960b65d9ba65b23278b24f87428cccbf63bf0d7e18d1cd184f90c10a3e92b9"
+      "size": 152,
+      "sha256": "9cffab617668ed0a9f99143af2a4a208304f33aee4aa62afd6bfde1c17f8fc2e",
+      "textSha256": "bd993a6556ec3e58bd1cf796af6e515ca5c75634268e673401efa358403f2b8c"
     },
     {
       "path": "assets/Menus/Options/images/checkboxanim.png",
@@ -16173,8 +16178,8 @@
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 65602048,
-      "sha256": "36857934bc894a6734383b4787697599c4837969cc10d1b61866d9056b50770c"
+      "size": 65608192,
+      "sha256": "d29700869c8ca02ecc65e24a1f1df35a95fd340af0a6398fdd7498622eebbdbe"
     },
     {
       "path": "icon.ico",
