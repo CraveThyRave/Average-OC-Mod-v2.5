@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-rebound-qt.png" aomPadding="4"><SubTexture name="raven-rebound-qt dance0000" x="4" y="753" width="463" height="738" frameX="-90" frameY="-150" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-rebound-qt dance0001" x="4" y="5226" width="431" height="722" frameX="-96" frameY="-166" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-rebound-qt dance0002" x="4" y="4492" width="431" height="726" frameX="-98" frameY="-162" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-rebound-qt dance0003" x="4" y="1499" width="457" height="738" frameX="-94" frameY="-150" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-rebound-qt dance0004" x="4" y="3702" width="417" height="782" frameX="-152" frameY="-106" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-rebound-qt dance0005" x="4" y="4" width="465" height="741" frameX="-182" frameY="-147" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-rebound-qt dance0006" x="4" y="2977" width="467" height="717" frameX="-192" frameY="-171" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-rebound-qt dance0007" x="4" y="2245" width="465" height="724" frameX="-190" frameY="-164" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-rebound-qt dance0008" x="4" y="4" width="465" height="741" frameX="-182" frameY="-147" frameWidth="750" frameHeight="1000" />
+<SubTexture name="raven-rebound-qt dance0009" x="4" y="3702" width="417" height="782" frameX="-152" frameY="-106" frameWidth="750" frameHeight="1000" />
+</TextureAtlas>

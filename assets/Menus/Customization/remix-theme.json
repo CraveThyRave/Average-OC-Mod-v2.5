@@ -1,0 +1,42 @@
+{
+  "freeplayBackground": [
+    "0A0716",
+    "2C2263"
+  ],
+  "freeplayScroll": [
+    "0A0716",
+    "0A0716"
+  ],
+  "dots": [
+    "40F586",
+    "31E2C5"
+  ],
+  "rims": [
+    "ABF9F0",
+    "0A0716"
+  ],
+  "portraits": [
+    "D638DD",
+    "24102E"
+  ],
+  "back": [
+    "ABF9F0",
+    "0A0716"
+  ],
+  "achievementPanel": [
+    "0A0716",
+    "2C2263"
+  ],
+  "achievementText": [
+    "ABF9F0",
+    "ABF9F0"
+  ],
+  "composer": [
+    "0A0716",
+    "ABF9F0"
+  ],
+  "text": [
+    "ABF9F0",
+    "ABF9F0"
+  ]
+}

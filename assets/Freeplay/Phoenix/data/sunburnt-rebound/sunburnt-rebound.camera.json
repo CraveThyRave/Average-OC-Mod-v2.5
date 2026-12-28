@@ -1,0 +1,356 @@
+{
+	"events": [
+		{
+			"after": 1000000,
+			"value1": "bf, -100",
+			"time": 6321.42857142857,
+			"value2": "2",
+			"name": "CameraControl"
+		},
+		{
+			"after": 1000000,
+			"value1": "0.94",
+			"time": 6321.42857142857,
+			"value2": "0.2",
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "4",
+			"time": 7714.28571428571,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf, 30",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 7714.28571428571,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "bf, 80",
+			"after": 1000000,
+			"value2": "2",
+			"time": 11464.2857142857,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "0.7",
+			"after": 1000000,
+			"value2": "0.1",
+			"time": 11464.2857142857,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "1",
+			"time": 13285.7142857143,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 13285.7142857143,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.35",
+			"time": 15750,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,-20",
+			"after": 1000000,
+			"value2": "1.7",
+			"time": 15750,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "bf",
+			"after": 1000000,
+			"value2": "1",
+			"time": 17142.8571428571,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 17142.8571428571,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.6",
+			"after": 1000000,
+			"value2": "9",
+			"time": 22285.7142857143,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,100",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 22285.7142857143,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "0.7",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 24857.1428571429,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,100",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 24857.1428571429,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "0.73",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 25392.8571428571,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.9",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 28607.1428571429,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,50",
+			"after": 1000000,
+			"value2": "4",
+			"time": 28607.1428571429,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "0.8",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 34285.7142857143,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,0",
+			"after": 1000000,
+			"value2": "4",
+			"time": 34285.7142857143,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "0.75",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 36857.1428571429,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.72",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 40392.8571428571,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,40",
+			"after": 1000000,
+			"value2": "4",
+			"time": 40392.8571428571,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "bf,-25",
+			"after": 1000000,
+			"value2": "4",
+			"time": 42535.7142857143,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.4",
+			"time": 42535.7142857143,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 44678.5714285714,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 45750,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,-85",
+			"after": 1000000,
+			"value2": "4",
+			"time": 48321.4285714286,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "1",
+			"after": 1000000,
+			"value2": "0.7",
+			"time": 48321.4285714286,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 51535.7142857143,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 57214.2857142857,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,-90, --30",
+			"after": 1000000,
+			"value2": "4",
+			"time": 57214.2857142857,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "1.05",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 59678.5714285714,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,-90, --75",
+			"after": 1000000,
+			"value2": "4",
+			"time": 59678.5714285714,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "bf,-90, --80",
+			"after": 1000000,
+			"value2": "4",
+			"time": 62892.8571428571,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "1.1",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 62892.8571428571,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "1",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 65785.7142857143,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,-40",
+			"after": 1000000,
+			"value2": "4",
+			"time": 68571.4285714286,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "0.85",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 68571.4285714286,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "0.95",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 73285.7142857143,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,-45, --20",
+			"after": 1000000,
+			"value2": "4",
+			"time": 73285.7142857143,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "1.05",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 80035.7142857143,
+			"name": "cameraZoomerios"
+		},
+		{
+			"value1": "bf,-55, --30",
+			"after": 1000000,
+			"value2": "4",
+			"time": 80035.7142857143,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "bf,-65, --45",
+			"after": 1000000,
+			"value2": "4",
+			"time": 85714.2857142857,
+			"name": "CameraControl"
+		},
+		{
+			"value1": "1.15",
+			"after": 1000000,
+			"value2": "0.2",
+			"time": 85714.2857142857,
+			"name": "cameraZoomerios"
+		},
+		{
+			"after": 1000000,
+			"name": "cameraZoomerios",
+			"time": 90642.8571428571,
+			"value1": "1",
+			"value2": "0.2"
+		},
+		{
+			"after": 1000000,
+			"name": "CameraControl",
+			"time": 90642.8571428571,
+			"value1": "bf,-35, --20",
+			"value2": "4"
+		},
+		{
+			"after": 1000000,
+			"name": "cameraZoomerios",
+			"time": 91500,
+			"value1": "0.85",
+			"value2": "2"
+		},
+		{
+			"after": 1000000,
+			"name": "CameraControl",
+			"time": 91500,
+			"value1": "bf,-15",
+			"value2": "1.2"
+		}
+	],
+	"layers": [],
+	"version": 1
+}

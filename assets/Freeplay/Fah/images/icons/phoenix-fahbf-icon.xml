@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="phoenix-fahbf-icon.png">
+<SubTexture name="win0000" x="105" y="103" width="121" height="93" frameX="-9" frameY="-12" frameWidth="137" frameHeight="120" />
+<SubTexture name="win0001" x="122" y="199" width="126" height="87" frameX="-3" frameY="-17" frameWidth="137" frameHeight="120" />
+<SubTexture name="win0002" x="352" y="0" width="128" height="87" frameX="-3" frameY="-17" frameWidth="137" frameHeight="120" />
+<SubTexture name="lose0000" x="115" y="0" width="117" height="100" frameX="-4" frameY="-13" frameWidth="123" frameHeight="120" />
+<SubTexture name="lose0001" x="0" y="0" width="115" height="103" frameX="-4" frameY="-10" frameWidth="123" frameHeight="120" />
+<SubTexture name="lose0002" x="0" y="103" width="105" height="96" frameX="-12" frameY="-16" frameWidth="123" frameHeight="120" />
+<SubTexture name="idle0000" x="232" y="0" width="120" height="93" frameX="-3" frameY="-14" frameWidth="131" frameHeight="120" />
+<SubTexture name="idle0001" x="0" y="199" width="122" height="90" frameX="-2" frameY="-15" frameWidth="131" frameHeight="120" />
+<SubTexture name="idle0002" x="232" y="93" width="120" height="91" frameX="-3" frameY="-17" frameWidth="131" frameHeight="120" />
+</TextureAtlas>

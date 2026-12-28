@@ -1,0 +1,143 @@
+{
+	"healthbar_colors": [
+		197,
+		157,
+		57
+	],
+	"position": [
+		220,
+		0
+	],
+	"icon_hud": "Fah Mix",
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1
+		},
+		"name": "fah-tiger",
+		"offset": {
+			"x": 0,
+			"y": 0
+		}
+	},
+	"no_antialiasing": false,
+	"scale": 1,
+	"image": "what-the-fah/bongos fah",
+	"camera_position": [
+		-220,
+		-180
+	],
+	"sing_duration": 4,
+	"healthicon": "fah-tiger",
+	"flip_x": false,
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "bongos fah idle",
+			"indices": [],
+			"fps": 8,
+			"loop": true,
+			"offsets": [
+				196,
+				109
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "bongos fah left",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"fps": 18,
+			"loop": false,
+			"offsets": [
+				196,
+				109
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "bongos fah left",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"fps": 18,
+			"loop": false,
+			"offsets": [
+				196,
+				109
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "bongos fah right",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"fps": 18,
+			"loop": false,
+			"offsets": [
+				196,
+				109
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "bongos fah right",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"fps": 18,
+			"loop": false,
+			"offsets": [
+				196,
+				109
+			]
+		},
+		{
+			"anim": "enter",
+			"name": "bongos fah fah trans",
+			"indices": [],
+			"fps": 12,
+			"loop": false,
+			"offsets": [
+				196,
+				109
+			]
+		},
+		{
+			"anim": "drumsEnter",
+			"name": "bongos fah bongo-trans",
+			"indices": [],
+			"fps": 20,
+			"loop": false,
+			"offsets": [
+				196,
+				109
+			]
+		},
+		{
+			"anim": "drumsIdle",
+			"name": "bongos fah bongos themselves",
+			"indices": [],
+			"fps": 8,
+			"loop": true,
+			"offsets": [
+				196,
+				109
+			]
+		}
+	],
+	"extra_images": []
+}

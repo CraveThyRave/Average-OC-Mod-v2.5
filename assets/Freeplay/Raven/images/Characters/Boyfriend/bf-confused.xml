@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bf-confused.png" aomPadding="4">
+<SubTexture name="bf-confused raven0000" x="444" y="4" width="422" height="702" frameX="-240" frameY="-170" frameWidth="900" frameHeight="900" />
+<SubTexture name="bf-confused normal0000" x="4" y="4" width="432" height="704" frameX="-232" frameY="-162" frameWidth="900" frameHeight="900" />
+<SubTexture name="bf-confused fah0000" x="1756" y="4" width="447" height="689" frameX="-237" frameY="-179" frameWidth="900" frameHeight="900" />
+<SubTexture name="bf-confused gabby0000" x="1305" y="4" width="443" height="690" frameX="-234" frameY="-177" frameWidth="900" frameHeight="900" />
+<SubTexture name="bf-confused phoenix0000" x="874" y="4" width="423" height="691" frameX="-238" frameY="-177" frameWidth="900" frameHeight="900" />
+</TextureAtlas>

@@ -1,14 +1,3180 @@
 {
   "format": 2,
-  "version": "2.5.73",
-  "baseVersion": "2.5.72",
+  "version": "2.5.74",
+  "baseVersion": "2.5.73",
   "files": [
     {
+      "path": "assets/Fah Mix/Basegame/Common/images/Characters/fah-gameover.png",
+      "size": 9237455,
+      "sha256": "949d3b6d3471053971ee618b027b2aaae14ab8cdf480027d953c4803bdbd5b98",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Characters/fah-playable.png",
+      "size": 5070033,
+      "sha256": "849fff5d415115dc9b4ca91d9db1c469f77e0ff7229ecf886ef13d1519701828",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Characters/fah-soaked-alts.png",
+      "size": 864053,
+      "sha256": "6129f01071daf1790eae6c40bc071adbbea7ea7fcb10b4463ac5ac2864b4e892",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Characters/fah-soaked-base.png",
+      "size": 4176822,
+      "sha256": "9f2d6f09197b9adfe257c0ff70ee558db2418fe27c90340afc5ec0a63cf66d21",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Characters/raven-fah-playable.png",
+      "size": 5241643,
+      "sha256": "cfba5e1684baea675e902e97d194b797c7b31f5f287a2e2cb2dc2984e22fa73e",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Hud/fah-hold-splashes.png",
+      "size": 402391,
+      "sha256": "1a7bdd5a55def71f4b78069ba3921f1d176fb961e7fe81491d2dd1f8e4638c9c",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Common/images/Hud/font/fah-boil.png",
+      "size": 528441,
+      "sha256": "1a7debe4982d2638df07e38bb49b502d817a2733ff1726eece37a8607b6c3d39",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 0/images/down.png",
+      "size": 2348307,
+      "sha256": "e44d2db1b0aba7c1e006be63959d96815004f38686974a576cad33243509956d",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 0/images/left.png",
+      "size": 2238709,
+      "sha256": "46d40b71dd17c6f5b4a57d890b7f1160a95288f185c5aac16937a63fbbe7bc81",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 0/images/right.png",
+      "size": 2293037,
+      "sha256": "71d1d3160f83ec0b596c6e35f36c0f49ddaff926e4097856695a651c808c432c",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 0/images/up.png",
+      "size": 2350693,
+      "sha256": "f42bf67f1c904a91b8da5f0162fb2bb31edfb5ef6f5d73f9e66317877f34c731",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 1/images/Characters/dad-fah.png",
+      "size": 3003954,
+      "sha256": "3bed8d2853468b6ac895c163f01d05e8fef0f6a666bb6674898a03a7899d0fa1",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 1/images/Stage/curtain-dad-fah.png",
+      "size": 3204419,
+      "sha256": "3b8250c2998874ee8d5117e53d696530ba6d13de4cc12a6cac5e9d3ef5f01332",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Characters/fah-spookykids.png",
+      "size": 1923180,
+      "sha256": "502fb50a828c2122144c6912f15726dc6470658a2c2f1134df963b34ff537a60",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Characters/fahger-gameover.png",
+      "size": 13278928,
+      "sha256": "b73e961ab457c1e611bb9e4117f7adaeead5d56b4bc3725e319a6e768c27ab3d",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Characters/Spooky-fah.png",
+      "size": 4720452,
+      "sha256": "e4eedbda4fb2eeacac32d9dfe1575e2dc4527d78b319e497c0767755f676ed4f",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Distractions/cat.png",
+      "size": 257048,
+      "sha256": "42f0ae247054621eb6e2ddac2fc3343f4b35861a54d726914ac37bca87991974",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Distractions/left.png",
+      "size": 2238709,
+      "sha256": "46d40b71dd17c6f5b4a57d890b7f1160a95288f185c5aac16937a63fbbe7bc81",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Distractions/right.png",
+      "size": 2293037,
+      "sha256": "71d1d3160f83ec0b596c6e35f36c0f49ddaff926e4097856695a651c808c432c",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Stage/Background Characters/phoenix-spooky-lightning.png",
+      "size": 1143942,
+      "sha256": "36496e1d6076b8020341430b85bc88aef51ee603dc8ba50f29b7191e760a3e5c",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Stage/Background Characters/phoenix-spooky.png",
+      "size": 1144405,
+      "sha256": "cba76a8d4efdea9dcb792eefb039eef09ca59e05ca201ef759e7eb6f61a9f245",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Stage/Background Characters/raven-spooky-lightning.png",
+      "size": 1012941,
+      "sha256": "e43249f60f38131fbeb648cadba3cbceef35ec3fd4d18ee8dba002792ef033b1",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Stage/Background Characters/raven-spooky.png",
+      "size": 1083769,
+      "sha256": "1c4b688e01e78a5d7d478e6088c053ac9285e1fee3500be3c97a3005e9d2094a",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Stage/fah-spookykids.png",
+      "size": 1828631,
+      "sha256": "0cf039497fe0c125faf5b8a26e951b546013f8946ac6969123a88037a97c0ba0",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Stage/south/bark.png",
+      "size": 3227506,
+      "sha256": "b676a9d3fd3d684f7ab8d0013d07b0cf93d88269491ece90cd9fe9d2a569ed11",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Stage/south/laffatu.png",
+      "size": 1341911,
+      "sha256": "4a25322da5066df381f713b210d094842e2b5c682863f9a4b01c399ecbc54b28",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Stage/south/skelly.png",
+      "size": 332396,
+      "sha256": "45974fd637d0b52e60e3829c0a100b901bec042cd9518b915e68412c031c6c0a",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Stage/south/skiddry.png",
+      "size": 1251271,
+      "sha256": "b241d733199bb74a31d4011449b2439390c0b729b36fcaae2628902c4977971b",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 2/images/Stage/Spooky-fah.png",
+      "size": 4452403,
+      "sha256": "d6fd941c68119e0ed70b7df42cf582186e849c8495ab647b03347f5a45334262",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 3/images/Characters/fah-playable-blammed.png",
+      "size": 5362355,
+      "sha256": "06b121d1f41e11f8e098c376d415820090fa4f24214d6405f2b30075a019d7cf",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 3/images/Characters/pico-fah-blammed.png",
+      "size": 1764110,
+      "sha256": "3f1fbfd5782343c74b138ada05c5b2e207d4db16408e45d0606bceb80c9ac6a7",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 3/images/Characters/pico-fah.png",
+      "size": 1670572,
+      "sha256": "7ddc28b88310083934df4d9c5d8ea5cafddbed1cf3f757a5f9de8c1457963505",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 3/images/Stage/Background Characters/newgrounds-walkers.png",
+      "size": 19175361,
+      "sha256": "27e61defed26138785a4d092e21f38728f19cbb30868ee8da5cffe5752e7c4e4",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 3/images/Stage/floor.png",
+      "size": 1816508,
+      "sha256": "7971343e617fc06b5caa5699cbbb9e9ca9db985835162332c384453a15114449",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 3/images/Stage/front poles.png",
+      "size": 2579337,
+      "sha256": "a7b9ad07872fe97670270a189bddf7f4803c1850a3befb915c85b3fdad774cae",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 3/images/Stage/poles.png",
+      "size": 693389,
+      "sha256": "55957994249c7c1e18962685cb592ba98d03f5934514ef7a7cb29fcee6e19615",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 3/images/Stage/train.png",
+      "size": 5885949,
+      "sha256": "82066ce6546ac0a328f72d12d9d4a940b5432b250d406a40707e67f21723e796",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 4/images/Characters/fah-mom.png",
+      "size": 2205535,
+      "sha256": "14d5602f036526b029d1c1774cffcad39e802f22ec0d7638e6b321984af2f5ce",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 4/images/Mechanics/indicator.png",
+      "size": 740839,
+      "sha256": "daa87a25c1ff7888aeb3aa06a947d9984c64a858a2e55c1668ad264bd1d92008",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 4/images/Stage/backcar.png",
+      "size": 1500471,
+      "sha256": "2fed2e63feead4b1ecd9f2da61b5f1a572a9bddaf201794aaee57279de5000c4",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 4/images/Stage/frontcar.png",
+      "size": 1348324,
+      "sha256": "8d060395ef1b49b37ef92bc3fe3ed165657437a7205c3a79fc966f1c97fffa24",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Characters/merrydad-fah-nopop.png",
+      "size": 2578822,
+      "sha256": "485be45cf86a294de4709e04d1a201abda4e08c2f230d5398c9c6cb7d9c4b259",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Characters/merrydad-fah.png",
+      "size": 2658496,
+      "sha256": "08c8746a356b575f41816ebfe82205f14debb8a0fcc6df7b8ae6855e38e2954d",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Characters/merryfah-playable.png",
+      "size": 3326112,
+      "sha256": "84eed0fcb082674a250a6321db0db1ddb74644e468781a6c04f0f192298fbe9c",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Characters/merrymama-fah.png",
+      "size": 2327006,
+      "sha256": "8a7ed4bf8434a43d81140df62c3eab70376f4de00621479dfecdbe17016e0345",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/icons/merrydad-fah.png",
+      "size": 734804,
+      "sha256": "e9e2930004b1546605b4ea6c5f598bf727254ea1f912b7edb5f97b308b873aff",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Stage/back-merry.png",
+      "size": 1236514,
+      "sha256": "1e0e5122834909fa6fde751964c199866cfeb8a55c59c44a1572eb8ef0e7c2f6",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Stage/Background Characters/aubrey.png",
+      "size": 531134,
+      "sha256": "62048817aa8c5018dba20d19dea1ef8638840aef7d726ea2f791d039807f721e",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Stage/Background Characters/dahlia.png",
+      "size": 447976,
+      "sha256": "f81059b81bf743e417e15e6d1fca201322b883a50ec891bbd4adb29246fd3b2a",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Stage/Background Characters/dusk.png",
+      "size": 368396,
+      "sha256": "42cf4902f906261dd51ce2b4a0d339f30bfe986093371bb070b6fa8f9e957d3d",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Stage/Background Characters/salena.png",
+      "size": 902471,
+      "sha256": "918dcb33484db4b1a6c9489339588c9be50cbf742fbaeb53e001d8550c93e9cc",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Stage/Background Characters/santa.png",
+      "size": 885100,
+      "sha256": "93d1b1cfd6d6d6f8bc7c27d397cf5e238799cad43bf71a537ffb39ae619b5bf5",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Stage/Background Characters/week5-walkers.png",
+      "size": 43272015,
+      "sha256": "437b71487963c12bcfbc71b83cba61c442c8090ce685f62f0c980ffebca455bd",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/Stage/Fog/candy-dealer.png",
+      "size": 5196342,
+      "sha256": "1b0a7110ed306de9d41011e614260edd4f122838f4a0222b909985ee7dac928e",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 6/images/Characters/msfah-playable.png",
+      "size": 251438,
+      "sha256": "680fcd380651546535fb48200fef8ac9cbd73e6ef4ae7ba9629f5a3a06be0c66",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 6/images/Characters/spirit-fah.png",
+      "size": 1141392,
+      "sha256": "6e7791b75def5241a66695099eb60ac0f066eb41e8983ce61a3b30f1f8ce5982",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 6/images/Characters/spirit.png",
+      "size": 1141392,
+      "sha256": "6e7791b75def5241a66695099eb60ac0f066eb41e8983ce61a3b30f1f8ce5982",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 6/images/Stage/Roses/tallie-sad.png",
+      "size": 88467,
+      "sha256": "461ee726f382323cb58dad90f11217a7e30f2015ae44fd02ba8a9a32f876b79a",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 6/images/Stage/Shared/tallie.png",
+      "size": 131689,
+      "sha256": "604ea9bdc40cbe2aae753da151f6c4ce5c42499b23cd7f2afae1f06a76c55c7c",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 6/images/Stage/Shared/trees.png",
+      "size": 116655,
+      "sha256": "56344e912784a1c29a6db44071d1363dba57eca22f9a71bdcc15f1988bda6466",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 6/images/Stage/Thorns/Backgrounds/STATIC.png",
+      "size": 960743,
+      "sha256": "dad20831ccd229c4331c954fe050540a465f9292cf1f3c72eb70ac05f92581f4",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 6/images/Stage/Thorns/spirit-trees.png",
+      "size": 172962,
+      "sha256": "04ba9469ddb0e6294654546473b7285b75020e5b46e5d19cf663f16030a2fe15",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Characters/bleh-intro.png",
+      "size": 2231720,
+      "sha256": "13f0a3a05953d3bdbb13b42d73a2690f127a8e18f7685dc4bd992f9adc4ee79f",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Characters/fahven-playable.png",
+      "size": 5241643,
+      "sha256": "cfba5e1684baea675e902e97d194b797c7b31f5f287a2e2cb2dc2984e22fa73e",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Characters/tankfah-gameover.png",
+      "size": 9093543,
+      "sha256": "c9d47ba6c525e021b51d6965837c13cce0b329ec8c46375639744f33b8ff47b9",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Characters/tankfah-playable.png",
+      "size": 2714647,
+      "sha256": "57136352da04a55a7bad4d6520f0f6eedcec4d91a355c929c33b642111648bea",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Characters/tankman-fah.png",
+      "size": 1905649,
+      "sha256": "53b6478c32557466952a21fd6e54a71f45ddd2f5da7c0da68a5022c7ff50a0db",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Characters/tankman-mad-fah.png",
+      "size": 2637922,
+      "sha256": "743709f66f2c364620cb05210199b68895e86ffbde76f6eac361fca041d9ffe4",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/icons/tankman-fah.png",
+      "size": 409185,
+      "sha256": "e24f1191c625da8ac09d52cacce05ad61a618b425d0adc72eaec605094353ef5",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Shared/Characters/pee.png",
+      "size": 548771,
+      "sha256": "8622f6d374f204f06d918f91836683e2e57ce520a8d2e43b2fe02a1308680012",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Shared/Characters/ray.png",
+      "size": 512038,
+      "sha256": "f6eb79270efd1d3c1100930f9d4079dbd3f7f6e37de6ddcbd761089abf441b1a",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Shared/Characters/steve.png",
+      "size": 2924851,
+      "sha256": "153aa5fc7424c4010963b40265f688a21cc34264f8917acaf2d833a1853680b3",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Shared/Scenery/floor.png",
+      "size": 614800,
+      "sha256": "9e7b3e5f4bb2c0fed24c5afb5ca255bb72375dd4fde350a9031f0d286905a171",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/bell.png",
+      "size": 2871319,
+      "sha256": "2c4eb58174573b829d439e27d791f8504895029fbd430bdc42a3848708a7b5ed",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/bonus.png",
+      "size": 713637,
+      "sha256": "dc2aa1df46925cd3ee6245e9bedc307bd9d391463d5965ed1a606486c57d0a85",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/cymbal.png",
+      "size": 1237930,
+      "sha256": "a77f4620c004b160deba996c842cec257dfdee22e14b9830505d8793a1322e27",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/Intro/besties.png",
+      "size": 1912234,
+      "sha256": "c4c7b1ebff747c3e2f841d27476b41883c4c424828184b7fdc77641619a02814",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/Intro/cocky.png",
+      "size": 2413293,
+      "sha256": "5b9d4fad40447ae19a3b75da72c9682d3cd9c4d318c7b91cf33ebaeb1b51cc8c",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/Intro/kiddin.png",
+      "size": 578107,
+      "sha256": "43a901e99ca72329879cd78dd2ad1f10c894eabd7197df82853bc602d29428ca",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/Intro/p-anim.png",
+      "size": 1180306,
+      "sha256": "2b91a37f86934536924177155b1ca58278bcc3ff65657dc5c251f72835c37556",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/Intro/r-anim.png",
+      "size": 952960,
+      "sha256": "ecbc80d3432428ea893a9c4674cf80772b2ee46671b27b917561aff46c377741",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/Intro/raven-walk.png",
+      "size": 1217570,
+      "sha256": "7ce50a69601e793fa7bef9f752b9301eec3689dbcd191f55750b639f6c75ff3a",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/Intro/snap.png",
+      "size": 405895,
+      "sha256": "3ccf1d07f084d328f186f0f901f6f1863fcaf470b9715a01fbb51301529b0b28",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/kill.png",
+      "size": 1072270,
+      "sha256": "068a4e5694535d52d557209bd4e0345dbce523722e3ccb3f7806dfc2f9cdf890",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/steve-stress.png",
+      "size": 543057,
+      "sha256": "84c7b6638decc641f8c51ba9747aa16cd16813b4112b315a249fd75ea5bb451c",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 7/images/Stage/Stress/tankman-runner.png",
+      "size": 726159,
+      "sha256": "9d890142519e6a64349eb1f420f6bdf601cea6201306733042c47ea3910d5092",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Weekend 1/images/Characters/darnell.png",
+      "size": 3294350,
+      "sha256": "181134cf56923bf30f46e43052cb6904b03c7d02972fd2cfd8f9381f7dad687a",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Weekend 1/images/Effects/fog.png",
+      "size": 2711095,
+      "sha256": "e4e6848d995995e297361227ec5379613519ebd5e011e40792068ef9ac4e8205",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Weekend 1/images/Stage/Background Characters/car1.png",
+      "size": 506723,
+      "sha256": "879acfb3b41e8be6a8df9b67fc5c507014d21808ec2164cad0da034a2bd941ff",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Weekend 1/images/Stage/Background Characters/car2.png",
+      "size": 902109,
+      "sha256": "f4d864d1f7df558f7bf22cec4760cf1957b99fe2860b61f078de7c86b353f1e2",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Weekend 1/images/Stage/Background Characters/car3.png",
+      "size": 1159315,
+      "sha256": "5f10d694f95d958a386f69463c4041d1320bc0ad838c37b0c41b459c78d19223",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Weekend 1/images/Stage/bg.png",
+      "size": 2324385,
+      "sha256": "f261cf6913fec887e6dc42b5ef8bb3a8b9206a2cb382e4ddc7b297877a43f2d5",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Weekend 1/images/Stage/fore.png",
+      "size": 2811338,
+      "sha256": "e86772220688c699fab6d99703b28e248424b4aa6494bb5f30647fc449858fec",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Beta Bundle/images/Characters/botfah.png",
+      "size": 1960053,
+      "sha256": "292b1b60184bd05c4140849b3b9c09bfc33b5eacd5387ce6e1a2e4f9cc9c41b6",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Beta Bundle/images/Distractions/distractions.png",
+      "size": 2816933,
+      "sha256": "a8486a2c30d03b78bde33ead11a20b97c6909208441c9d7568e6114d4e437954",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Beta Bundle/images/Distractions/ridge second.png",
+      "size": 1399336,
+      "sha256": "15630437c4f6fb34dc50f05380bea520f01c9afc27bedecd9d1a99752b4f85ed",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Beta Bundle/images/icons/botfah.png",
+      "size": 280445,
+      "sha256": "57e7b7f37b78c67a8243142c141df5d7d06c60084fc09bf495ff0315edabf9c2",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Beta Bundle/images/Stage/front-grass.png",
+      "size": 540943,
+      "sha256": "fe3d415d59d31f70c71feae912b79518465c12ddb5fe0ca245a9b2d865678c95",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Beta Bundle/images/Stage/long-floor.png",
+      "size": 1424079,
+      "sha256": "61b861435314f2e697672ff415d83b56ef1236e35b0744a698afdae8b4aa1b52",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Beta Bundle/images/Stage/mamas.png",
+      "size": 1781712,
+      "sha256": "8abef5dc8bcf8262b0e9561815d99523ff62ef9679137cd1fdc8207fbea33336",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Beta Bundle/images/Stage/norm floor.png",
+      "size": 621818,
+      "sha256": "1c8dd760246cfcf8e21ca5c84781e5a96f3aac487f04fffdd3b8db452441b237",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Beta Bundle/images/Stage/pipe.png",
+      "size": 826905,
+      "sha256": "6f5decbbd93d5e38d59447930c50962cdd5dc8207ee2ca4e64e364aefbc550ca",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Pasta Bundle/images/stage/getti-bg.png",
+      "size": 9822099,
+      "sha256": "282f394f3da2b0792d16aafbbd1912cc9fe7b18f8e26553b290abe7f6f22770e",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Common/characters/bf-skin-fah.json",
+      "size": 2993,
+      "sha256": "262a2e0898a1facfd5213ebc3bef3eb6abd15e67a1c79445b4461309ba564c6d",
+      "textSha256": "993b1a6794e82c5c0e29c3ece681885721c3f2a157a9506703799f5dccf2d696",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/characters/bf-skin-gab.json",
+      "size": 2993,
+      "sha256": "650f075abb34fc7aee67cb9e15bf1f0b979ebb61b1ca6baa05042089652a2b35",
+      "textSha256": "6dc4d71926f4ec33ef85dd4257a13e473a8fb04ba42a4a019644d7fc07192ce1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/characters/bf-skin-phe.json",
+      "size": 2996,
+      "sha256": "15745287a216b08ae20c3f6d5d9b2b05897066b85e0e32d9b445581661b3e939",
+      "textSha256": "7bd1f40efdc4cd0afc784340cd58fb590acf8a279d7f36dcde149ca79843fb38",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/characters/bf-skin-rav.json",
+      "size": 2993,
+      "sha256": "8543b191623c8feca0567f3163be8f818a7c678ea310058d04718345fe08b196",
+      "textSha256": "29796df52d4f6654882519acd36ffef4004ec10de17abad338b11238a05f202f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/Characters/aom-gameover.png",
+      "size": 1138901,
+      "sha256": "8f5bf7b656ee47896efc4d660428fc5736f172186575ac9a86856a14d5e90c4a",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/Effects/gradient.png",
+      "size": 118020,
+      "sha256": "69bf2f3c19e6c478216de19110fd90b325488333d42d08a5f6c505d7a1378a38",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/Hud/aom-notesplash.png",
+      "size": 237342,
+      "sha256": "5df2da6e7498ec9bed6a4d2b330bc22c95bb789cfbbecb28873298909db9e886",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/bf-skin-fah.png",
+      "size": 30490,
+      "sha256": "040ebc7e9fac101b894b01a3a6af25368e6a3f7a4516724222f396f21f0228cb",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/bf-skin-fah.xml",
+      "size": 498,
+      "sha256": "ee617fcfd6f5884694aa6f67530b9208e291bbe93412151ec9fbdca966ddb526",
+      "textSha256": "57c40ff8e70588b7af92e891c37b6cfca8fc0584f0e4bde171197c278867f0a6",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/bf-skin-gab.png",
+      "size": 29980,
+      "sha256": "66baa1b60d277f38273ed8101c3d62f24c20e83921e1278999d7117df0cabba4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/bf-skin-gab.xml",
+      "size": 498,
+      "sha256": "c2e85a3184b4015f729c0f99d7e198941a774feead8e32c9ddd4e41ee788a95f",
+      "textSha256": "f9366ff9855b230e2726770c9b4ceb427f7d2f0a75917ff0db30ab3b28f09095",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/bf-skin-phe.png",
+      "size": 37165,
+      "sha256": "8b50f583e67ba1f363d777e70b83f728442fb8a4455e76a9232537aefe7d453f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/bf-skin-phe.xml",
+      "size": 498,
+      "sha256": "dce5374cb280ad8d3f28e86fd998d7b351e4c8e89c52968623662e9b3c623d73",
+      "textSha256": "02a5e212440d8277ea865bea29686bfcaddc4cb5c9af4d369469fe6861d4715b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/bf-skin-rav.png",
+      "size": 33904,
+      "sha256": "fcaeb045375dcda06b74deec5cad01a607a1d39a46f1e9f0fe3ead64353fdeaa",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/bf-skin-rav.xml",
+      "size": 498,
+      "sha256": "4ed8da9735f1cbf3b17d153c551463e6b80c798671e5d024c7ace16e05db2e72",
+      "textSha256": "a6bca09ed61477cc0b2bd0a5f6b80344e7e0fdeb5972e49f539055767e380ec8",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/wowrav.xml",
+      "size": 480,
+      "sha256": "a23bf0f8c0a32bd44551a8bc8acc8d64a987f2f8961f28e25e8c834b5afd4ee9",
+      "textSha256": "db9e5c743bd8107910f8ad40c2dac54bf09c92e24d09df8534c1c6a2aadb401d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/fah/bf.png",
+      "size": 3103354,
+      "sha256": "bfdc3b3e13edc3b7ddcf7c1c3cfaf0e8ca24234ff8a5a09ddbd0385f1b17220a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/fah/bf.xml",
+      "size": 5983,
+      "sha256": "81b1a3302934415379ddae9ef2a9528e89e135f77409b8367ccd88ba2ae3b1d7",
+      "textSha256": "c560450a7c8054537fb5ae83fa1d39f5d4f6da8b16be2d26add38fde94da1822",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/fah/void.png",
+      "size": 1764935,
+      "sha256": "5b1af82010b22b2cbdcfa3867c3a8368e35268c9c8eb5b08d1e1cd594f41f425",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/fah/void.xml",
+      "size": 3391,
+      "sha256": "04f1365fa738f85864f482ca2a6465d37509ec87ebbe002c0416f34f85244501",
+      "textSha256": "0713b007f19a905cc1d05fbd0884353b8cbd7a71f20f32fd2d896b0ec1ba3a14",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/gab/bf.png",
+      "size": 3264943,
+      "sha256": "5f9c61e204595e67e379e601fa7e65a5baa3df1a7bbe4641cf3c464175feb0dd",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/gab/bf.xml",
+      "size": 5997,
+      "sha256": "3793b75b5717454244b9e734b5601890d35e8e701e96e5bef33f974f6358b401",
+      "textSha256": "f9e13ad39161a3f8c801736951b516bd3f963190ec6a44321657e4354e9fb296",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/gab/void.png",
+      "size": 1713773,
+      "sha256": "ebbd0dc5f1eece8c0fccafd16ba25c1edfe5ebcb407d5599651446162bae5368",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/gab/void.xml",
+      "size": 3254,
+      "sha256": "26a9e8ade2938f260671b7f9a28e6ef09b248e40483cc4be6cb8f982f6b0715a",
+      "textSha256": "56080f17493f969c41a18a9e81a4d9870020caef79e00d1ad1e9a49c4f930822",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/phe/bf.png",
+      "size": 3323456,
+      "sha256": "16aa263392f5d6bc050f1bcb7204bc1098ce52cff1950ef9dedd2a609f7df073",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/phe/bf.xml",
+      "size": 5981,
+      "sha256": "7bd09ddcc30cccc858cd0e9385820b0bdaf2c6444f25ad62b24689e9933e0bd7",
+      "textSha256": "371d92f3fba0ce019a3350732f715e25fb1ec14779e88815f013dea415ec7145",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/phe/void.png",
+      "size": 1666113,
+      "sha256": "d1918afd8bf2d98878013b8b7cd5fbb0ef75a6a0bc3427b8f10b2a2374167ef5",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/phe/void.xml",
+      "size": 3400,
+      "sha256": "a3ae689b4fdb5e54a9d0379df75925a7da41b9d4c8a0e7788f59d7e060572ea5",
+      "textSha256": "33f077d0a69783afe254f42555e142f17673fb3291a8cf691c2664019229124c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/rav/bf.png",
+      "size": 3018408,
+      "sha256": "88fd4f5599588cfaa9b5cff74913a39a617fb0f9c5019993417a479a172d5a86",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/rav/bf.xml",
+      "size": 5996,
+      "sha256": "cf79936d463b8d62a1dd1ca1f6d66eff598fb28e6c74ae4abf6dd309a9d81ec4",
+      "textSha256": "bf25f9acbf1a56938f2048346c761ff3fc42f7d9c6b62fef8a351dd558389d1e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/rav/void.png",
+      "size": 1654400,
+      "sha256": "15a53fb5015eec24a8a44284a83de87f159ba1d751f843bd9522d3ab908bd236",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/skins/rav/void.xml",
+      "size": 3403,
+      "sha256": "ee6ee0b5f9071dc3bc048296ff331f07d38586f32947ebbee8bd99d7776a0ec0",
+      "textSha256": "d274060101eff389674506aa403007310d44bd3bceb381977020ffd23438e590",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/Stage/speaker-base.png",
+      "size": 82619,
+      "sha256": "ee12e4193be7b9b71aa09db64412706e82de927bc87c7f38b61b093d4521b305",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/Stage/speaker-base.xml",
+      "size": 690,
+      "sha256": "a7140cc80294c93f9670224c5600c6a0ff5a953f5cd45bb35b3cef67cae41dbe",
+      "textSha256": "a7140cc80294c93f9670224c5600c6a0ff5a953f5cd45bb35b3cef67cae41dbe",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/remixes.json",
+      "size": 113,
+      "sha256": "97aa447c9953e15b0f1a9c7dfb81ddc7765bced1786f38f997d5fe4848e90b8d",
+      "textSha256": "e5c157e95bb5de2cdd76be3085b796c490ea51fa196233bcb1cdb9ec3047ca8c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/backdrop.frag",
+      "size": 1041,
+      "sha256": "a67a6d63cec0710df4a9004e4126d204eb76fb5e20101b60d98bb4299470925d",
+      "textSha256": "a67a6d63cec0710df4a9004e4126d204eb76fb5e20101b60d98bb4299470925d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/blocks.frag",
+      "size": 596,
+      "sha256": "51d1e7b836e375522aeb5a1bad70eed10883824a524869353fa868d0eab50c0f",
+      "textSha256": "51d1e7b836e375522aeb5a1bad70eed10883824a524869353fa868d0eab50c0f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/bloom.frag",
+      "size": 2453,
+      "sha256": "7ad81d2aa214f87ebd8d3de53438a3e9fe1c49baac5879c2bbd7b00d2e1ddb10",
+      "textSha256": "8218a4431c456e9e8ce8a2f1cc8334219646fdd97901b7c65b1ca30df1e38c8b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/contrast.frag",
+      "size": 664,
+      "sha256": "d0ec69b04550aa87793e1cd7b3cfbe84c4344a51b25817ed564a67c7cac8f5c4",
+      "textSha256": "d0ec69b04550aa87793e1cd7b3cfbe84c4344a51b25817ed564a67c7cac8f5c4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/dots.frag",
+      "size": 1016,
+      "sha256": "d0875ae9587eb5020c59113bd6cb23337b68a7311562c1fa4c0e0ccf8247c1f6",
+      "textSha256": "d0875ae9587eb5020c59113bd6cb23337b68a7311562c1fa4c0e0ccf8247c1f6",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/instrument.frag",
+      "size": 2087,
+      "sha256": "a0849b06b124ef74e1a9ea20241d088dfaee2864ab26de11ec384cfbafad7a77",
+      "textSha256": "026e40a039c6a2cd77eb979913505a55c6606220fd80d641a06bb7ac2c6e94e4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/outline.frag",
+      "size": 2354,
+      "sha256": "b70bac73d414d498e062f129a7e6ff69bbbec3df5565255dd4ec68dca7b5d960",
+      "textSha256": "7004e73025b8a3fc4733ff9af69802903bf36aa366fbf2abdca08b598f134ebe",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/rim-light.frag",
+      "size": 390,
+      "sha256": "d9d136f83502b561bdd234848031588cfc1ea7c6b123cd341dd3c26078b9b442",
+      "textSha256": "14439f2f70c5851bf68b710e9ca240b7f2657660e4a5a7a9d6104eacc8d90684",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/rim.frag",
+      "size": 925,
+      "sha256": "b1b5d38a7b098d76b2d877e7151edc0f236c18c7dc2781e215a4a2c1cfa1d58c",
+      "textSha256": "b1b5d38a7b098d76b2d877e7151edc0f236c18c7dc2781e215a4a2c1cfa1d58c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/shiftr-ink.frag",
+      "size": 4851,
+      "sha256": "f75c07e80ec51464f4ff39c3a06001266b7e5bfb0eecc4bac03d8a241aa8989f",
+      "textSha256": "a299cb6bd5bc850bd542cff1d03e11ce0f668263782cf58c2a2104b6c8dec05b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/shiftr-stage.frag",
+      "size": 2294,
+      "sha256": "fa32b3b61ab282c3303caff600588a5e9659e8c2e2c094a620dabe2fa09d4e6d",
+      "textSha256": "69aa38a718fc5dc87226e87469992540c2c7d3d9ab52070940a92a04f26d5eb2",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/tone.frag",
+      "size": 2356,
+      "sha256": "1117208df957a40ef7cfdfe4cf95481db137cf3859228b808f8215b088320a82",
+      "textSha256": "ed828e55ce5a52733dfcfe64deff0fa75437d11f1b92e2bbc506b1b1bf1f55f4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/waveform.frag",
+      "size": 1448,
+      "sha256": "f3b46446cd606a6374f97a7f1862f1476b496374fe0dddded2551b57a59ba5da",
+      "textSha256": "f3b46446cd606a6374f97a7f1862f1476b496374fe0dddded2551b57a59ba5da",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Common/shaders/remix/waves.frag",
+      "size": 2225,
+      "sha256": "6683173c59c024fc514a9596e96b524849c9c7ca7c4f238c3dd24fb5d091be1a",
+      "textSha256": "76c5168d4d65bf28a18b59222e47a6b905e4d762e0d39205fac6a92cb3e71476",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/characters/fah-bf-fah.json",
+      "size": 4459,
+      "sha256": "b0e07fcae12c3af709c09329f08ff96147676728fdd6318a39387a9996d4ff80",
+      "textSha256": "b0e07fcae12c3af709c09329f08ff96147676728fdd6318a39387a9996d4ff80",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/characters/fah-bf-gab.json",
+      "size": 4502,
+      "sha256": "8603e3db9e0d174ccbdebdc21ad8e500769eff5621b01fd0a7bc13a692cb0a2b",
+      "textSha256": "8603e3db9e0d174ccbdebdc21ad8e500769eff5621b01fd0a7bc13a692cb0a2b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/characters/fah-bf-phe.json",
+      "size": 4533,
+      "sha256": "08df3b04b1fadbd265b12bad46d81eda3f08efb5f36516432311cc6ec5755463",
+      "textSha256": "08df3b04b1fadbd265b12bad46d81eda3f08efb5f36516432311cc6ec5755463",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/characters/fah-bf-rav.json",
+      "size": 4498,
+      "sha256": "52cc7b135e3a1b3d6b50757b05f77ba771a2e5a0fd902c55b6ddd703d0638675",
+      "textSha256": "52cc7b135e3a1b3d6b50757b05f77ba771a2e5a0fd902c55b6ddd703d0638675",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/characters/fah-bongos.json",
+      "size": 1847,
+      "sha256": "47b07470f69020e8a0fe822ea143ae3b2ae17930dc4d7b3002fb317376ccb828",
+      "textSha256": "47b07470f69020e8a0fe822ea143ae3b2ae17930dc4d7b3002fb317376ccb828",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/characters/fah-rebound.json",
+      "size": 3759,
+      "sha256": "beaa2bc3202c4ea64220a9bde0947f883d8034833d0c1ad72e2d7020bd98889a",
+      "textSha256": "beaa2bc3202c4ea64220a9bde0947f883d8034833d0c1ad72e2d7020bd98889a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/characters/fahger-rebound.json",
+      "size": 2081,
+      "sha256": "451241c8eb9f76a7ab9e25f76fc4ed903eb42a5ec0fd0ca032fd9421c970e95e",
+      "textSha256": "451241c8eb9f76a7ab9e25f76fc4ed903eb42a5ec0fd0ca032fd9421c970e95e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/data/what-the-fah-rebound/modchart.xml",
+      "size": 9728,
+      "sha256": "df5c86578ebc81d120f4e3d099e78551feb1402669154a0f95ad9e0bb761d89d",
+      "textSha256": "df5c86578ebc81d120f4e3d099e78551feb1402669154a0f95ad9e0bb761d89d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/data/what-the-fah-rebound/pause-notes.json",
+      "size": 672,
+      "sha256": "08c36d97d0d8875c6121339637ecbba8613cef3aa9c4f641cad359c85c2195c6",
+      "textSha256": "08c36d97d0d8875c6121339637ecbba8613cef3aa9c4f641cad359c85c2195c6",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/data/what-the-fah-rebound/what-the-fah-rebound.json",
+      "size": 132304,
+      "sha256": "dc2b18449ded46981f4bbfcfadd52d5e538dcf2652db4052e3db1dbc0def8ade",
+      "textSha256": "dc2b18449ded46981f4bbfcfadd52d5e538dcf2652db4052e3db1dbc0def8ade",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Characters/fah-tiger.png",
+      "size": 2801643,
+      "sha256": "90afed549d87ec281953bac95a20199df841ea35bfacd51ba1ebd02515d32e31",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Characters/fah.png",
+      "size": 3065252,
+      "sha256": "ca00d6f35d737b5d257ab5f12103c1158a9cd9a277714de8ee707c52dcdf4078",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Characters/fah/Skins/fah-bf-fah.png",
+      "size": 2856235,
+      "sha256": "65ed685022ebd4e3c02db632d25da62565fa9bbe676d7109097e50043588c39d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Characters/fah/Skins/fah-bf-fah.xml",
+      "size": 5414,
+      "sha256": "bb92585626ed2f503b5b55ddb40591c78c5aae6adc912888cd21d67633e2c09d",
+      "textSha256": "5c36f72d154d7e78f78a50be0c136f3cac8e1dd8626363ff830b006941093400",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Characters/fah/Skins/gabby-bf-fah.png",
+      "size": 2739310,
+      "sha256": "62df0d7c6ce1d72b0427c603993a8fad9878e66b34e637289ce4c0e1f55d5e0b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Characters/fah/Skins/gabby-bf-fah.xml",
+      "size": 5481,
+      "sha256": "aa965240457c84a765c43dfef568741c3cadba18a59792be922a7cf7b8cfa79b",
+      "textSha256": "a97d0eedff7e2756df9cd3ca4ebeab31a2c8532ef5eed66b372b0ebb61fca159",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Characters/fah/Skins/phoenix-bf-fah.png",
+      "size": 2286426,
+      "sha256": "44066c4e89adc46742761d946402cdd699de1694bf1c74eea6ae38a58c0f6b72",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Characters/fah/Skins/phoenix-bf-fah.xml",
+      "size": 5547,
+      "sha256": "c828855d0c9d6a4f5c60c44aae8bbef0011c626cfb83e67bd85076b240cb9f86",
+      "textSha256": "d3d4deb5fb0f76b0fe8a3ad953560da05531146135a89b2dcdb1d541f3a9a322",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Characters/fah/Skins/raven-bf-fah.png",
+      "size": 2749746,
+      "sha256": "d81b465f149216d7d693a021a4f1fee3201f4b298152b40e79ff7339b352c7ca",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Characters/fah/Skins/raven-bf-fah.xml",
+      "size": 5483,
+      "sha256": "b977f1c22c043148e9dd99c52b157c40d271f6fae185e62266dd85a1a760374c",
+      "textSha256": "72c23e734e39d3b806f10d2614fdaf97be6af6de63ff797fcdaa97fd7e489fb5",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Distractions/Misc/trans.png",
+      "size": 828800,
+      "sha256": "3bba0ea97e088b4297b3b61efa9968fec5d5d9b3031ebe19f8ce91f272ca357a",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Distractions/Overlays/hello.png",
+      "size": 4067576,
+      "sha256": "6ccaee957e4ca8f69d085f0a60c9df047550f6d167bd21be3e275035c9371da7",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/icons/fah-fahbf-icon.png",
+      "size": 135471,
+      "sha256": "1e1abef345d5205e26eb3ee1208a8b1d67028b3f836775ad38f654767696031e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/icons/fah-fahbf-icon.xml",
+      "size": 1281,
+      "sha256": "654aac6cd3c7a92e2ea89a95b0edebacc8bbbf5a22be44fa3c139e16e20e63e7",
+      "textSha256": "6268893764026ca167947bb978519e0d46e9a7681b98d1c98adc0face6fe8529",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/icons/gab-fahbf-icon.png",
+      "size": 143021,
+      "sha256": "1e34bec7e37e6269596a60f493b7f370e062052d347068a215dee259a6b3a96f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/icons/gab-fahbf-icon.xml",
+      "size": 1270,
+      "sha256": "150e9cc9363ea3eac7aa49e998da1dbcc816ba041947e02f75255bff3c6ddd8f",
+      "textSha256": "be2d9c74699401a5d52bcc8d7a89df26839f503cf8af825d6993a1ab97c074ca",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/icons/phoenix-fahbf-icon.png",
+      "size": 108044,
+      "sha256": "c6232fcc25fc478cbdaaf1ccabcd6042a84423654d2219abc172ef5f5a2e4f45",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/icons/phoenix-fahbf-icon.xml",
+      "size": 1279,
+      "sha256": "1a3bb743af655cbff0c0ac7cd1288bbf1e28246621b1e53006b0b5eee8d81903",
+      "textSha256": "467944052ba097d7d64409403175ac00de820b5c681617d2085b5673536f0bad",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/icons/raven-fahbf-icon.png",
+      "size": 136829,
+      "sha256": "7f6c7584b4b52979b7b83b39c58d8f864e5e15e21521e5214d9118d4f550d0d1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/icons/raven-fahbf-icon.xml",
+      "size": 1275,
+      "sha256": "873fb4397898e3abc56a29eb4454e43e8b2e772c025aaa695aaa091f05ab5a5a",
+      "textSha256": "a72ea7ddfe3ff4abb46675172c0f51c4d9a004af80eaa3f7f3ef83ee61dd247a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Presentation/what-the-fah-rebound-logo.png",
+      "size": 550196,
+      "sha256": "f9e2ac4dd27b6ee951688d334c80ef9b39069ac0306d90c1d458aca928fbfd8d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/apple-tree.png",
+      "size": 2370867,
+      "sha256": "36c41e04de67250adb646501afd1433b8470de603e0347d4782817e8d7fc3112",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/apple-tree.xml",
+      "size": 1439,
+      "sha256": "0999c00bf0ca995491ea8996fad66e5ff8312162f7421ad8117954df1bda5d70",
+      "textSha256": "08c26fe2f0743ac6eef0dcf64b5a22d6e11cea6be1c4624374d5e44e929ed502",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/apple.png",
+      "size": 298622,
+      "sha256": "47dbad1d4e8af7b31a057a28843d147706e008c2662cbc9aff73f46aab0deb9e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/apple.xml",
+      "size": 1338,
+      "sha256": "a0ca62d7da460d89fdd77fd266c9e526136266b14009708e183e17ed810ab0b4",
+      "textSha256": "6efb2ce7de9698d289f5fd95c37a283fb366e88944c8f19aebfb99769abb1259",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/bongos fah.png",
+      "size": 1425862,
+      "sha256": "d405ecfcec2a55d41de19321c8efac17dd1fba315d1561d66a65e0a11fc849e9",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/bongos fah.xml",
+      "size": 2948,
+      "sha256": "1b59e13bbcb697dfe407b34bc8004171a54a7deb56dbaec9c564b5e4b0dab840",
+      "textSha256": "1a7587b86349f04bd65a5c76ed638a980287fd81f9cd19f4d34b969e44dc8054",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/boom box.png",
+      "size": 339955,
+      "sha256": "109eeaa7e7df37c94ee18ee8b188316452d5216b724124f77ae4439e0c4c8e35",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/boom box.xml",
+      "size": 512,
+      "sha256": "fa2cb917f1f02bf958885003d1e97e34aec0a5df6134dafe6784f4dd0d81f6fc",
+      "textSha256": "989091a914625ed43372d83db1f4b726179162a66f04daf4aa706537e8a3f980",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/Distractions/rebound-dist.png",
+      "size": 8359720,
+      "sha256": "dfc14e280803391ea7b703ccca20cab9cf93d634847b0ad086b4d83cf320a0c1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/Distractions/rebound-dist.xml",
+      "size": 5972,
+      "sha256": "dd485cb103e23e0d0600d16de433f3fb217dbab5783bdc8c8a1097c61e8cd182",
+      "textSha256": "9806b48b6fe14be8ed464a391eec2535428ced5b910dbf0aa87f053c9bc9e8ff",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/fahnimals.png",
+      "size": 6954178,
+      "sha256": "edb23cdf0781857dfb29faf2514633a4c1587a987914dea38559a237711b7cc9",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/fahnimals.xml",
+      "size": 6874,
+      "sha256": "938ddef427d75c674839455432e4a96fb0fce7f7b2c42363ff6073487fb7caaa",
+      "textSha256": "c9bb538f1d70187f0e4d4f039b90031e04cd03946b61ae6c2cece97b0557a8d1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/Ground/floor.png",
+      "size": 863929,
+      "sha256": "a9f8ab38452e1ce57077e0ee759b1039beafa44bb9b9e5acf544fdec95a22933",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/Ground/flower-floor.png",
+      "size": 3568006,
+      "sha256": "f9a6d929fd6b1535aa86e9fc3336304cfda2b282d33a89ec5a0d0aa199e49967",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/Ground/flower-tall.png",
+      "size": 693444,
+      "sha256": "1b2cc53492d63940379031565c72530c8fc2638f26e0cc56e71d4fa68bfddc3e",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/road-outline.png",
+      "size": 188531,
+      "sha256": "23a065d41ac0cbf36a7f70c489c3d6c6c12f9c6a9b3b4ad205fa53ec21e23bab",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/road-outline.xml",
+      "size": 383,
+      "sha256": "17c113e0a67d29d74a6110b20852dfcf53caec15df72931296a59dbd33652ff2",
+      "textSha256": "c278ddf8f54a0656100951658b1fed86542b22d3d5200dd2d1ac7ce821f0839d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/screen-bongos.png",
+      "size": 637967,
+      "sha256": "e392258a6f83e5208fd7ad82a54e5f13e0970e6c735a4afd5515b8678b0eb99a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/screen-bongos.xml",
+      "size": 691,
+      "sha256": "bd56618fad0016b582152feb97e25b6fbda1654d0a455a4b2a59870684a5298f",
+      "textSha256": "e81d4c65bab693f9e141fe6c2ee7629853bd63692c122b53393d6f4fa67ebb64",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/spin-ink-1.png",
+      "size": 49683,
+      "sha256": "4eb6fb509a2e606f397880e3efc37b509e8921973e887c0e4e70d0f46e73330f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/spin-ink-2.png",
+      "size": 74760,
+      "sha256": "06832eac62d970bfa2ede24f360e755626871b6e9a46e0d0f27a8ac0ff8dca72",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/spin-ink-3.png",
+      "size": 75645,
+      "sha256": "0a0068ed0a0e6ce9d98e8e57f6f46f373bd06e6778b0fe41dcef8de984438eb9",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/trans.png",
+      "size": 409032,
+      "sha256": "04a72e6ce6b81f9b680f667a5c342e026da33b6de2d4584f39f8182726b0dca8",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/images/Stage/trans.xml",
+      "size": 793,
+      "sha256": "6e372d70be6be5ec86ef502bf63f2f692faf25502a557558679ec06d4eeecc8d",
+      "textSha256": "f0db4f0f0ce41ca71f0658a8a665cf35ea5b4d334b26cb04e3305ec56d8fdcc0",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/songs/what-the-fah-rebound/BF.ogg",
+      "size": 4916139,
+      "sha256": "0c6c2525cff06a9ceb46f46d9122f41c33f15572fddd5daf73d0c4421f655ec9",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/songs/what-the-fah-rebound/Dad.ogg",
+      "size": 4978972,
+      "sha256": "25667bad1d2afe3f122d2fc8287e7636ec6f122ea3d25d556972e6ea0a235db5",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/songs/what-the-fah-rebound/Inst.ogg",
+      "size": 5761036,
+      "sha256": "bf2d43f0620621a965ad9f6f785f05563d84a42a7f1dc791597f52f57d724eec",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/sounds/bong1.ogg",
+      "size": 11281,
+      "sha256": "70667f40622a3cac8dc25015f227d29a4a68fb85426b4d36c9f8c85ab7393ea8",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/sounds/bong2.ogg",
+      "size": 11189,
+      "sha256": "81bc41445d4c82a4b515df217df70e7ee078c9cf7cadbd6a41923d43ff0a3d17",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Fah/videos/wtfah-rebound-cutscene.mp4",
+      "size": 2342527,
+      "sha256": "24837373aa7e7839de027eeb415368e87c2d1af26f8998229d347e52584d3e39",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/characters/garfield-sit.json",
+      "size": 450,
+      "sha256": "b5dd19789ca2a630ed9c2e57b9480054b3ee2502c53c5a873a5c34302a4f4130",
+      "textSha256": "0b88c54348d244ba2798d1a4f41e97799bd26fb3d47d04cf3b956757320b705a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/characters/garfield-sleep.json",
+      "size": 455,
+      "sha256": "1bae8705ddccc1928b3161caf36fce89995aa890c8c98513eb7ac76bb218cd19",
+      "textSha256": "d4c58c577558da1d87b3915774cab641e0e358d230b8afcc7f07a54b9f26164e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/data/shiftr-rebound/guitars.json",
+      "size": 9368,
+      "sha256": "0bf7b4e8b205a1a34d7c9aa2e34e099b7920592861c13a4c999f312be8df4833",
+      "textSha256": "0bf7b4e8b205a1a34d7c9aa2e34e099b7920592861c13a4c999f312be8df4833",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/data/shiftr-rebound/shaders.xml",
+      "size": 129660,
+      "sha256": "d14474b4e4f5284fba4af593e0089eee2ba728ca93ff255d7aaf09ae06fc6b26",
+      "textSha256": "d14474b4e4f5284fba4af593e0089eee2ba728ca93ff255d7aaf09ae06fc6b26",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/data/shiftr-rebound/shiftr-rebound.camera.json",
+      "size": 26993,
+      "sha256": "0ca736d7f32164c7196ea9720f02e082d1098e89e59a430f67b047f9f600acd6",
+      "textSha256": "0ca736d7f32164c7196ea9720f02e082d1098e89e59a430f67b047f9f600acd6",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/data/shiftr-rebound/shiftr-rebound.json",
+      "size": 83450,
+      "sha256": "c766565588a8f37d7922c9af19727c5b71ebf6593d432db18b7ad0c727b0e700",
+      "textSha256": "c766565588a8f37d7922c9af19727c5b71ebf6593d432db18b7ad0c727b0e700",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Characters/gabby.png",
+      "size": 3048298,
+      "sha256": "3b7c4f06a9a1f71d960a411c4f301f17a9de828853c33d1101f624474f813ca8",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Characters/Gabby/gabbyanimelbow.png",
+      "size": 790858,
+      "sha256": "d41c18837667629d054405e6cf635a9adcb936fd80b31854932de6da7bd58404",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Characters/Gabby/gabbyanimelbow.xml",
+      "size": 907,
+      "sha256": "e19a821c07a61e4f83463f4d49702bf04a67ed91b45f30ce3084cd74ae31edda",
+      "textSha256": "97b9f17df5cb21bb35833d3c9979c470d3fb56c8a9d0a4ec2754f1e1b3c9b316",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Characters/Garfield/garfield-sit.png",
+      "size": 218334,
+      "sha256": "82653984a166b18877c385b6ee2c59657185d20b92225d12de6bfa90c10db20b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Characters/Garfield/garfield-sit.xml",
+      "size": 666,
+      "sha256": "1ba72ce59c610c0aad79660f3d26516edbec2be64621334ff02512b9c52acb4f",
+      "textSha256": "1ba72ce59c610c0aad79660f3d26516edbec2be64621334ff02512b9c52acb4f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Characters/Garfield/garfield-sleep.png",
+      "size": 201786,
+      "sha256": "73c4bc1a016c39ee7410a47c37c1557bb321e87bb8c52215db653749fd396dc5",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Characters/Garfield/garfield-sleep.xml",
+      "size": 676,
+      "sha256": "3203ae3622fe244569e5fb17c54d70b42d73fa6ad0b973d66342c33923982031",
+      "textSha256": "3203ae3622fe244569e5fb17c54d70b42d73fa6ad0b973d66342c33923982031",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Presentation/shiftr-rebound-logo.png",
+      "size": 405765,
+      "sha256": "11f4720b6d61fd99a8225a7988fc01581e091a2ab0b33fdd21801a7d1ff65808",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Stage/Background/catboard2.png",
+      "size": 756167,
+      "sha256": "eebb26ce48ec85741b3bfe7327e227db5f57bfe27da3be93a580f6fe8f162a98",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Stage/guitar-blue.png",
+      "size": 85804,
+      "sha256": "61b1c29f6a90921c485a9392675ccfb470b09a25a7ae7c1e57ea4cad4ecdd5a4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/images/Stage/guitar-red.png",
+      "size": 98080,
+      "sha256": "f94f26ac8733eb5c535c2426bb4afc52ad35d60b556da14da5f1e80a99be8a56",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/songs/shiftr-rebound/BF.ogg",
+      "size": 4525143,
+      "sha256": "7cbfdb3d22340e779538f5df36ba7e01a3eef0558353b00c7b1f88ee9bd502dc",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/songs/shiftr-rebound/Dad.ogg",
+      "size": 3242164,
+      "sha256": "d867b7a15b245cbb003ac1561525b6c9364dcc1ec5b13aedc6231fbff05b69e2",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/songs/shiftr-rebound/Inst.ogg",
+      "size": 9860077,
+      "sha256": "bc96fb6cde0badefb94545346bb12086466b9479f4835479f258fdd30c927814",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Gabriella/stages/shiftr-rebound.json",
+      "size": 233,
+      "sha256": "70b8b96a7397dea4c2a7a6b6d1db3ec78fdfd3ecb9092e4fc70a4d04651be9de",
+      "textSha256": "88a3eaa2a42007b5a7046ab56ca1cb85f5162451ac68f30c41a3b247654c053f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Nola/images/Characters/nola.png",
+      "size": 3383308,
+      "sha256": "bf0c295cb4e44b5d441195c1b62a9c6ab9e4f15cb9f3735c0365f560aaadcc54",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Phoenix/data/sunburnt-rebound/sunburnt-rebound.camera.json",
+      "size": 6419,
+      "sha256": "bc94b204cc75487200a6655c7307318a437e72f9194a388644220f9cfd0f1f31",
+      "textSha256": "bc94b204cc75487200a6655c7307318a437e72f9194a388644220f9cfd0f1f31",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Phoenix/data/sunburnt-rebound/sunburnt-rebound.json",
+      "size": 33366,
+      "sha256": "3766b9ebebc1cf9cc9ac44ca8d2027620babbbcbdc182bb5a4dac1622d3b4cfd",
+      "textSha256": "3766b9ebebc1cf9cc9ac44ca8d2027620babbbcbdc182bb5a4dac1622d3b4cfd",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Phoenix/images/Effects/Fire/fire1.png",
+      "size": 798994,
+      "sha256": "9c7d40f41788cb12f18349e53eff38183a92f2066d6a6a9439118d59671875c5",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Phoenix/images/Effects/Fire/fire2.png",
+      "size": 733931,
+      "sha256": "c46052a18e330030340acbc04eccf8020c18733c0a83ec959dbc4e1d9482a668",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Phoenix/songs/sunburnt-rebound/Inst.ogg",
+      "size": 3215586,
+      "sha256": "a566e6fe7e24d201bb757e15b6ab8b4468e849489f4b512986502051b68c46db",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Phoenix/songs/sunburnt-rebound/Voices.ogg",
+      "size": 3071803,
+      "sha256": "1fbf4e64a68863287f499db32f9c20fb024956ab5d10c1679401517219bc1aa3",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/angry-bf-fah.json",
+      "size": 2601,
+      "sha256": "44a4193aa54d654d24ffea4ac2505b6082894a9f85c64fa814fb0c32ad183642",
+      "textSha256": "44a4193aa54d654d24ffea4ac2505b6082894a9f85c64fa814fb0c32ad183642",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/angry-bf-gab.json",
+      "size": 2629,
+      "sha256": "e9cc29db34f5c83e89d547d7a5c09870f2f2f3628c229d0fe17b0cc214953854",
+      "textSha256": "e9cc29db34f5c83e89d547d7a5c09870f2f2f3628c229d0fe17b0cc214953854",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/angry-bf-phe.json",
+      "size": 2660,
+      "sha256": "01080fbb0f4d32f8d2fa61ea1e5ba6616ba088e3267e7d7f1efcc8e877bf6e5d",
+      "textSha256": "01080fbb0f4d32f8d2fa61ea1e5ba6616ba088e3267e7d7f1efcc8e877bf6e5d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/angry-bf-rav.json",
+      "size": 2629,
+      "sha256": "ed522da7d6ddfbd540363ab14b8ba956e7d40f2493ff32e69daf3d2cef074f68",
+      "textSha256": "ed522da7d6ddfbd540363ab14b8ba956e7d40f2493ff32e69daf3d2cef074f68",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/angry-bf.json",
+      "size": 2627,
+      "sha256": "17996a86091d4099170d0cda93b3826b3442ba1a93de0549c4150ebcac7df26d",
+      "textSha256": "17996a86091d4099170d0cda93b3826b3442ba1a93de0549c4150ebcac7df26d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/bf-confused-fah.json",
+      "size": 2619,
+      "sha256": "4b8533b6956adc25fd2c8de4a1344f6d5a499a258c6c91263ad4b116551b44ff",
+      "textSha256": "4b8533b6956adc25fd2c8de4a1344f6d5a499a258c6c91263ad4b116551b44ff",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/bf-confused-gab.json",
+      "size": 2647,
+      "sha256": "3d78968ec4b695d163d3fdd5da13fb54e7614573bc2201b298171cf5c8a191df",
+      "textSha256": "3d78968ec4b695d163d3fdd5da13fb54e7614573bc2201b298171cf5c8a191df",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/bf-confused-phe.json",
+      "size": 2678,
+      "sha256": "08570d6e9bd9c243378eeac7e09b24b0cd026ea162f81807f401e32f6e31ffe4",
+      "textSha256": "08570d6e9bd9c243378eeac7e09b24b0cd026ea162f81807f401e32f6e31ffe4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/bf-confused-rav.json",
+      "size": 2647,
+      "sha256": "60800db1efbbe3de357c7216451c43e53045f67fb80bb30b72eb2a76d8095ae6",
+      "textSha256": "60800db1efbbe3de357c7216451c43e53045f67fb80bb30b72eb2a76d8095ae6",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/bf-confused.json",
+      "size": 2645,
+      "sha256": "e51b1846ba383974e43f15ffbda303153c0a024f18b87c86ab0335a48b1bf0aa",
+      "textSha256": "e51b1846ba383974e43f15ffbda303153c0a024f18b87c86ab0335a48b1bf0aa",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/bf-end-fah.json",
+      "size": 828,
+      "sha256": "c114c21efc36383119f7ea02621c63333b490165882eafcdd47cccdf4e6f9ea2",
+      "textSha256": "c114c21efc36383119f7ea02621c63333b490165882eafcdd47cccdf4e6f9ea2",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/bf-end-gab.json",
+      "size": 828,
+      "sha256": "23bfc21d0f7033c9c08695b87675b26bd36f7b16800831756171b0d314538cf6",
+      "textSha256": "23bfc21d0f7033c9c08695b87675b26bd36f7b16800831756171b0d314538cf6",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/bf-end-phe.json",
+      "size": 831,
+      "sha256": "b9a32f2b1c227e5d5671eea632d00298c5c72904b7a10c0e0e41d13964ae3a09",
+      "textSha256": "b9a32f2b1c227e5d5671eea632d00298c5c72904b7a10c0e0e41d13964ae3a09",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/bf-end-rav.json",
+      "size": 828,
+      "sha256": "72d2521f9f0964470001b21eb6ebee3f3698206a211836d5f4912ab37131efbe",
+      "textSha256": "72d2521f9f0964470001b21eb6ebee3f3698206a211836d5f4912ab37131efbe",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/bf-end.json",
+      "size": 816,
+      "sha256": "2eb40728252a75ebdcefbe2cc83a7dd1e8129a299d5ba40370050a0b444e252b",
+      "textSha256": "2eb40728252a75ebdcefbe2cc83a7dd1e8129a299d5ba40370050a0b444e252b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/phoenix-what.json",
+      "size": 725,
+      "sha256": "c4227dbd147da6cfd6361550ca793b4279469a5ad1dde9506aa73d8ee462c52c",
+      "textSha256": "c4227dbd147da6cfd6361550ca793b4279469a5ad1dde9506aa73d8ee462c52c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-billy.json",
+      "size": 1945,
+      "sha256": "b4f22f94ffbf0e29287d15c653c355ca404247ed607d136a86761609bf0b5396",
+      "textSha256": "b4f22f94ffbf0e29287d15c653c355ca404247ed607d136a86761609bf0b5396",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-bluedance.json",
+      "size": 2292,
+      "sha256": "58c4216c2d8b296a0d38985a235364c5753e9e9536fd12cde1011e158b67944c",
+      "textSha256": "7096285640055b6d9f486a0e75a7376e1bc84b888b1e82ea8f1e6e345905b328",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-boss.json",
+      "size": 943,
+      "sha256": "71f8aee624354132a1ed0f4959a68b1c5d363a17322140deb12b1c2b9f0320d0",
+      "textSha256": "71f8aee624354132a1ed0f4959a68b1c5d363a17322140deb12b1c2b9f0320d0",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-brotherdance.json",
+      "size": 732,
+      "sha256": "dbdad5e442a5d16c313191b17cabdf92a6f2bb26ab4041c2f7e652fabade2249",
+      "textSha256": "05e18540857e105af3f3a72f4f4e62f88a3d69f672e2b373d0a4943d825cdb84",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-end.json",
+      "size": 824,
+      "sha256": "840a09c20f8ae51c6eb4dd1ce9137a8fc360920970dfd96a325a9e5dbe890e1a",
+      "textSha256": "840a09c20f8ae51c6eb4dd1ce9137a8fc360920970dfd96a325a9e5dbe890e1a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-ourpglitch.json",
+      "size": 1323,
+      "sha256": "b7572e05c3f8f6494a55e0537aa1a30a2257fc677b210619956722b6ad9a60ab",
+      "textSha256": "b7572e05c3f8f6494a55e0537aa1a30a2257fc677b210619956722b6ad9a60ab",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-p3-boog.json",
+      "size": 1438,
+      "sha256": "07a77a28f7f0b5cbadb66d33c8a47c5817abc4d7324d3ac6120ee48c27c9f382",
+      "textSha256": "07a77a28f7f0b5cbadb66d33c8a47c5817abc4d7324d3ac6120ee48c27c9f382",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-p3-excited.json",
+      "size": 2972,
+      "sha256": "f74485291425f55a01d838f769018f372bbd8e5e33051f8f0883d9fad213c516",
+      "textSha256": "f74485291425f55a01d838f769018f372bbd8e5e33051f8f0883d9fad213c516",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-p3-laff.json",
+      "size": 1283,
+      "sha256": "9cce3325561cede66e091272ebd9a835dd24b4486184d1414c873babbce0baf4",
+      "textSha256": "9cce3325561cede66e091272ebd9a835dd24b4486184d1414c873babbce0baf4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-p3-monkey.json",
+      "size": 1305,
+      "sha256": "b82e9b50911e9329fd5317934fdd0cd7840c967b25104e0cb31bad50d1cab1a0",
+      "textSha256": "b82e9b50911e9329fd5317934fdd0cd7840c967b25104e0cb31bad50d1cab1a0",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-p3-spiut.json",
+      "size": 1289,
+      "sha256": "5d388ada2c3b3b3c11877ca8ef8bdac219938fe9b921f6539d26116aca5f4581",
+      "textSha256": "5d388ada2c3b3b3c11877ca8ef8bdac219938fe9b921f6539d26116aca5f4581",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-p3.json",
+      "size": 3586,
+      "sha256": "8908792a7fb72b2003ecbadba14cd388fd510e38fcdcbed9ba1e5675cffc1bb1",
+      "textSha256": "8908792a7fb72b2003ecbadba14cd388fd510e38fcdcbed9ba1e5675cffc1bb1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-rebound-chimp.json",
+      "size": 2880,
+      "sha256": "62d9544e3ef7b9fa1f067b26a0e01fe1534241b5133204400d4ba36df936929e",
+      "textSha256": "62d9544e3ef7b9fa1f067b26a0e01fe1534241b5133204400d4ba36df936929e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-rebound-qt.json",
+      "size": 1325,
+      "sha256": "e5b9c24a1218a98871f41966933a8e59a24a3074287dd4d915ae00f7ae3b1e72",
+      "textSha256": "e5b9c24a1218a98871f41966933a8e59a24a3074287dd4d915ae00f7ae3b1e72",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-referenceposes1.json",
+      "size": 2069,
+      "sha256": "786cc84caefe632cddec3cc35d272faeed2b29b2b662c651b6df8738acddf975",
+      "textSha256": "786cc84caefe632cddec3cc35d272faeed2b29b2b662c651b6df8738acddf975",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-sad.json",
+      "size": 1209,
+      "sha256": "1563ff08ca32e33e0305070755e6768f37712887fa8e2fe6849649d6b86abada",
+      "textSha256": "1563ff08ca32e33e0305070755e6768f37712887fa8e2fe6849649d6b86abada",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-serious.json",
+      "size": 719,
+      "sha256": "a35e8586c0068724294e3c0ae891174c6f2fc1e71d007bc324f084884953efc0",
+      "textSha256": "53bca3c47a5c954cdc8fe593a2019446889c8ac090cabb704bc2cdb5861c2b6a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-stiff.json",
+      "size": 3490,
+      "sha256": "191807bb79e1424a39fc28b80a818259ecd9558a9ad47dd626f1c362a625df45",
+      "textSha256": "66e5cdf75d77d8a5441a58364d03271f40173067f441019c575b4bceda59097f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-too-slow.json",
+      "size": 1988,
+      "sha256": "f411d6e6146f946f6470828be55fce77bcf5a40c2a131c61183dc02d623c6bd2",
+      "textSha256": "f411d6e6146f946f6470828be55fce77bcf5a40c2a131c61183dc02d623c6bd2",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-woah.json",
+      "size": 1631,
+      "sha256": "af69449f2d9293797648fb47036271813bfc962d570f2a9e9bc78bba37ea51de",
+      "textSha256": "af69449f2d9293797648fb47036271813bfc962d570f2a9e9bc78bba37ea51de",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/characters/raven-zibidi.json",
+      "size": 1288,
+      "sha256": "a9e519a9a47af138027ee454cb1a3d665855041e0c7776c2183c8bef8fe66714",
+      "textSha256": "a9e519a9a47af138027ee454cb1a3d665855041e0c7776c2183c8bef8fe66714",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/data/hodgepodge-rebound/hodgepodge-rebound.camera.json",
+      "size": 109146,
+      "sha256": "78ef600f1b119bf681b8a4e622d92fc9cd8f8d5ad6895765bc4a0cd2b20fb6e9",
+      "textSha256": "78ef600f1b119bf681b8a4e622d92fc9cd8f8d5ad6895765bc4a0cd2b20fb6e9",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/data/hodgepodge-rebound/hodgepodge-rebound.json",
+      "size": 200607,
+      "sha256": "71e5bcbc2c8fc2aeedc5a467be8c611a066f04fa77d8671a6e8668a23680149d",
+      "textSha256": "71e5bcbc2c8fc2aeedc5a467be8c611a066f04fa77d8671a6e8668a23680149d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/data/hodgepodge-rebound/qt-eyes.json",
+      "size": 734,
+      "sha256": "f5188c36dfbd984f267144f169f8dd52d8a3acb494704e177fe746feafe14317",
+      "textSha256": "f5188c36dfbd984f267144f169f8dd52d8a3acb494704e177fe746feafe14317",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/data/hodgepodge-rebound/raven-heads.json",
+      "size": 22339,
+      "sha256": "60ca1ae39903a3f58280208db84a727ea7315878ef4a2510f38c51feb76747e7",
+      "textSha256": "60ca1ae39903a3f58280208db84a727ea7315878ef4a2510f38c51feb76747e7",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/data/hodgepodge-rebound/raven-offsets.json",
+      "size": 2493,
+      "sha256": "6f119ac2a1fea14768e50c27b8212158c01a16a5b3848926297651ad0ddeab49",
+      "textSha256": "6f119ac2a1fea14768e50c27b8212158c01a16a5b3848926297651ad0ddeab49",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/data/hodgepodge-rebound/shaders.xml",
+      "size": 352672,
+      "sha256": "4537300db816e6048d81f47367a50d9aa770255b76be043d3db04f5b1590d645",
+      "textSha256": "4537300db816e6048d81f47367a50d9aa770255b76be043d3db04f5b1590d645",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Boyfriend/angry-bf.png",
+      "size": 636568,
+      "sha256": "03f48b147c93ead8003261a304b8f4a3622e5f92640ba72e8f0becbfdb649d06",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Boyfriend/angry-bf.xml",
+      "size": 1283,
+      "sha256": "69e59db6b2ecef47d4d2af1caf889280ffa4212432b0af065b003b60eef0e260",
+      "textSha256": "b8a1a70913ca3b614a44c6c336ad0d985bf45cc80d309d12bc128c272990c547",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Boyfriend/bf-confused.png",
+      "size": 666134,
+      "sha256": "997f6d563c9336e9fed38e5a209e14949e9a391bc94c754970091ae0ddf654fc",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Boyfriend/bf-confused.xml",
+      "size": 850,
+      "sha256": "9820ab69bf7bbd6dd97565823f305c4089057992a09ce1be8d998a7e8641d68c",
+      "textSha256": "043c3e5ee3c9247146f002f847868dcc750a5f0a3527fecc0c8cc0a69e480ee3",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Boyfriend/bf-end.png",
+      "size": 1214942,
+      "sha256": "41123aab3636bb7f38fbb2d818f433f1706fd6288c76fb1fd980f454a749735a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Boyfriend/bf-end.xml",
+      "size": 7660,
+      "sha256": "1b0ebb455d7f01e05c4223a5028fc4be04748ff8ca3617be6692284d213a015e",
+      "textSha256": "93f6ab92f0e54c35c57667f57054280f7d063074383690b7360d5d49adf4b4b8",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Fah/fah-bopper-rebound.png",
+      "size": 2842679,
+      "sha256": "00cdcc107d36fcd337fb954e8d2976fc130702ab288fc84ffde0bddfa30e0bb3",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Fah/fah-bopper-rebound.xml",
+      "size": 7888,
+      "sha256": "8504fa86c286290b265fe32cc1bb775266597902d0375fd6311ea80e1717211e",
+      "textSha256": "8504fa86c286290b265fe32cc1bb775266597902d0375fd6311ea80e1717211e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Fah/fah-bopper-stand.png",
+      "size": 1017121,
+      "sha256": "431c643b1f223a11ed8e8ba9cf6efe4a01b270a773dd468ebdbd587dd7315715",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Fah/fah-bopper-stand.xml",
+      "size": 5155,
+      "sha256": "c3a09fe7c35b06ec9daa6a90c442e9a543e47fad7b2660154e55de8ecd365394",
+      "textSha256": "dc68274f736ba0c8a0d74a93e6f20c523c04db4397a415adb40c24d46f1c0fed",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Phoenix/pee-end.png",
+      "size": 1247988,
+      "sha256": "8379f95bb495edab83bdc05445f3ed399733bb00fd112c91e70e2addff01447d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Phoenix/pee-end.xml",
+      "size": 2409,
+      "sha256": "796b45cee627b5aae3d863ef89f92b500affe9d1d6f32b5ffc5d4111a4843b71",
+      "textSha256": "796b45cee627b5aae3d863ef89f92b500affe9d1d6f32b5ffc5d4111a4843b71",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Phoenix/phoenix-what.png",
+      "size": 337518,
+      "sha256": "3588d43489881fe56a70abe9d3178c9296d79f49ca58c016b086e091e99ed412",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Phoenix/phoenix-what.xml",
+      "size": 366,
+      "sha256": "5ef09db1a0dc6f543402fff662511c25331d2e30711d74c616464755a8be3d1c",
+      "textSha256": "17c71c725e45a3ea5fba93a996d66560f93041e77462f6da64ef1be158342f5c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Phoenix/phoenixrebound-bopper.png",
+      "size": 773334,
+      "sha256": "c5d2291bfee14ce89e2dbdc56aee2b0abc546d66220d3e8aa43162009cb28467",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Phoenix/phoenixrebound-bopper.xml",
+      "size": 720,
+      "sha256": "491ab53439d7c69a7f07846d6776a7e3bc1dc11f71585ceef6b20156d2c6ad34",
+      "textSha256": "491ab53439d7c69a7f07846d6776a7e3bc1dc11f71585ceef6b20156d2c6ad34",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/blue-mic.png",
+      "size": 13035,
+      "sha256": "e0bc178432047bd4c8f3495865907760255a0e34a937b7668b71185d8e54060a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/boog.png",
+      "size": 165991,
+      "sha256": "9e9b1313135790d6321d9cd390d2363f0b80a0b829420c3b7033db6bf4b03371",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/boog.xml",
+      "size": 240,
+      "sha256": "ca6ff1864434517c6b3ca6ff3d1ba235832752fe90f711fa9a98c6dcf19bff96",
+      "textSha256": "ca6ff1864434517c6b3ca6ff3d1ba235832752fe90f711fa9a98c6dcf19bff96",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/boss.png",
+      "size": 579057,
+      "sha256": "81cf58a869a9df147f5d29099ea1775c9a1a43121e68fc6175eef60264b57de7",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/boss.xml",
+      "size": 660,
+      "sha256": "b0e8cbd4f4a4dd6c4475b09b7368dcf2843daf67d1f833678e0f895af885e700",
+      "textSha256": "aad0f5dc8e557ced85d497cadabacea2cc1fad6363c0216c2c426d99d1ffa460",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/cane.png",
+      "size": 11417,
+      "sha256": "c38b927f20c0ec204dc36ad4833210ac17dc23dabeb68c9c3c58f63c82b39feb",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/exe-ravethin.png",
+      "size": 1001264,
+      "sha256": "1be841ab4478393fef50a7257f3882d90e2b239805913bb0fd9293b45017f181",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/exe-ravethin.xml",
+      "size": 2144,
+      "sha256": "706cbd98a50d1d75b722b81a7dec8cef3cc130b7ffc9277181c434fa1c7ed150",
+      "textSha256": "579a92f7734b8920e58d8db71bc9a951e0b532e04bf320203a6fd1e01731d0df",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/fuckinmonkey0000.png",
+      "size": 159752,
+      "sha256": "62648852015571bae98bd485729c9ac3a7a7659847537e6fe44cb1c1db1b5af6",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/fuckinmonkey0000.xml",
+      "size": 254,
+      "sha256": "5f21b7f8cfa847521d900947918f991b6334a6d4e1978289d6785787588d3a3e",
+      "textSha256": "5f21b7f8cfa847521d900947918f991b6334a6d4e1978289d6785787588d3a3e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/laff.png",
+      "size": 177141,
+      "sha256": "2e91552b6b01870bacce75062264771791b5a90a004f77b8c0a3e24342586084",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/laff.xml",
+      "size": 240,
+      "sha256": "1786da980be31fe77c28bfb8cd48bcc94d7edbef1a2fd8bb242deddc93ef7a72",
+      "textSha256": "1786da980be31fe77c28bfb8cd48bcc94d7edbef1a2fd8bb242deddc93ef7a72",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/mouth.png",
+      "size": 31145,
+      "sha256": "0d164c003fc3d88a3c6e7330dee73190bba5744248d1d6fd989a39106fda07fe",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/mouth.xml",
+      "size": 1705,
+      "sha256": "a6929be83326543e140212505067185a456f531f195d5af8fe61ea777796925c",
+      "textSha256": "e04cfb87e5f763d0567ce80100babb3d20528bd32cceee54fc94be54576127e4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-billy.png",
+      "size": 3869282,
+      "sha256": "fed388d372fdcc9dd5374dff74acc5cf7712c88965dfba08941de953b9b06401",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-billy.xml",
+      "size": 6079,
+      "sha256": "10d707095ddecd3e0187a7a35dd19d7647fde1d55d38a7e551f6cd95e368d2c2",
+      "textSha256": "2188f1b0065c16440f4763ed27d7495b553d434420b418a899eb0e060bfdcc8c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-bluedance.png",
+      "size": 2718728,
+      "sha256": "c7f905b97acbfc7d9d7f2c2ae0f14fae28852beb7e18cd4ee2d9707a59a74fa0",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-bluedance.xml",
+      "size": 4754,
+      "sha256": "16a438ac14d2d9df6eecf8a01c6aab70c16d62f14b4274b3d8745757ed6d905c",
+      "textSha256": "2c5c94ea729cb4556a1a40f492dd62fedb1187fe09d2a50b1f2da0f5a033294c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-brotherdance.png",
+      "size": 1311664,
+      "sha256": "81e0d3bcdabb7f5ae781ac2869c8fa6b89f75c8750f7a374690ffee95f05bb20",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-brotherdance.xml",
+      "size": 2349,
+      "sha256": "591f959bff5ea4f7bdad440b11a4a102cf4cd51b860585eb9f4e34347184323b",
+      "textSha256": "57b4e08934884fd4173befa51a4083779161b92a322b2411272cb064245b94a6",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-end.png",
+      "size": 301154,
+      "sha256": "feb03768e4e44a27bd96b2dcc2550c2643fe6cf867efd34eabe11461c06a275a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-end.xml",
+      "size": 1162,
+      "sha256": "e3f3bb6c038b77a023121bfeb7bd9a6e5e40ad01e5e4226ea1fb2757189fca14",
+      "textSha256": "f3da99fc2aabd09576173fec0ddf862450b829a5b37595a50375d0edfb377325",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-ourpglitch.png",
+      "size": 1564981,
+      "sha256": "e4da6ed876a20e38678c7788fe1296ee213c2a081fadfadc1986833215b53583",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-ourpglitch.xml",
+      "size": 2000,
+      "sha256": "ddd92cac02b01aa1f3e968cfa94907844941d590137c7ec825b1d422478a5659",
+      "textSha256": "3d6db883ae581932501efea84c2122904d18f9077cadb1245a0e22ad73fce85e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-p3-excited.png",
+      "size": 3253107,
+      "sha256": "509880c2f9d26563196c6af6a0036c8075d4090597a2a0524a8d75e6ec854139",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-p3-excited.xml",
+      "size": 4037,
+      "sha256": "f95975b3a28c3d330de5ae0b46677f07b095d94175025e46c76df671b241acd8",
+      "textSha256": "f95975b3a28c3d330de5ae0b46677f07b095d94175025e46c76df671b241acd8",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-p3.png",
+      "size": 4343703,
+      "sha256": "8f435338cc175fd426b51dc33d14aa74e54236fc22bf3c10426db6c1d0c55c33",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-p3.xml",
+      "size": 4852,
+      "sha256": "33fcfaef256507a8ce988dfa7657b84e966c50be1a6bf132f3e1014b421b16bd",
+      "textSha256": "f4971fdabdcc1d84bbfa9cea4301d11959902ed80295ff82ce954d792b39c778",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-rebound-chimp.png",
+      "size": 3357425,
+      "sha256": "2550b2751a6fe29cc098c12adadb6aa7eb760fdf0974d927d57022c712c2e5a3",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-rebound-chimp.xml",
+      "size": 5110,
+      "sha256": "2b0cb4cc22870899720a5f8ca77c7642a7b6d82892ad5517c86803ad1d4570a2",
+      "textSha256": "8ec2a59640b1bf7effe17752da17e2c54de0ed52c60b5df1cffa75f29941d01a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-rebound-qt.png",
+      "size": 927010,
+      "sha256": "f8b8604d7f5530d5ed4177d26edb943a65b16fe91c77118c7bd54c111bdf1f31",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-rebound-qt.xml",
+      "size": 1646,
+      "sha256": "3f75b0059309626037407459413b0650830b4554bb5eda1ba4291013759be2f5",
+      "textSha256": "4f57d8aaa826656a21df2a9715667059ab3e3853a58b1ecd1815bb22f59f0ad5",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-referenceposes1.png",
+      "size": 2944270,
+      "sha256": "ee062b49bc96cd87eb740b34a57e3945315356aabf63f977b9de693c46342d00",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-referenceposes1.xml",
+      "size": 4131,
+      "sha256": "143e369e659fbf86a4b6bb0dfd26f1f01bda29bb21c0c1ae4cac960ae3534a61",
+      "textSha256": "bbbd3f1109627473e2eb0cf20dc7a56231c1cec555ac46edff01f05ef74c8b9b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-serious.png",
+      "size": 98227,
+      "sha256": "8cd220959ebb90266fbb9687ec22256d5ee4bb0c8eef809d03cfd1d9e73a8306",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-serious.xml",
+      "size": 246,
+      "sha256": "d373519ca0ba9d5ea00b371523b1327afb30218f5cc26cd968c1889dce752d1e",
+      "textSha256": "8d4ae2df4d6ad24fd4934678eaefc4308ba406c0ed949aa631425fa0a2723eeb",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-stiff.png",
+      "size": 1297585,
+      "sha256": "32bf2885caa28161d1464bb33667caaa7beed24b0796256ffaf979aa78c1e10f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-stiff.xml",
+      "size": 1837,
+      "sha256": "b84fcd99ca54bf8c07797d76763d31723052e3ede6020803852ed0b4e0fa340e",
+      "textSha256": "9658e587b34311ef948d1178f3b1bc4a7367fce6c0c02840b67f58412d1c2b5d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-woah.png",
+      "size": 310440,
+      "sha256": "7cfd00550386835ed588f860be52e23d326371b51ff2dd15d24ffcc198fd700a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-woah.xml",
+      "size": 367,
+      "sha256": "7ffed503f2a2cedc4dc6f2932cee6e3c7a10289a42ec8c603854011c31fb6456",
+      "textSha256": "b4746a7ca111dfb1d628f36c6e4131161a0b4747e5f97bf1ec42ed71f9b3215b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-zibidi.png",
+      "size": 1398992,
+      "sha256": "e65a209b2b742c3d5cf493e88fa3207f46c0d94d6a3efcccbe6fcafd517ec9b1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/raven-zibidi.xml",
+      "size": 1907,
+      "sha256": "9fd345e0791be771107fea0494eba41d8f9096bdba741711fb2a0bd028c23132",
+      "textSha256": "9fd345e0791be771107fea0494eba41d8f9096bdba741711fb2a0bd028c23132",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/sad.png",
+      "size": 183885,
+      "sha256": "84489da509bcbbeb1fa6cd402fc3580ec84c4b650931f7b2214b5c148813af12",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/sad.xml",
+      "size": 626,
+      "sha256": "9adb53ec8d9106eb976f5b72ae4e637e571552977b30b2f8a9f8bced001d08f1",
+      "textSha256": "2e603e435ef9ea25e1b5e1f1032ec3be9c9cb4953c0a321f4feea3e9f694722a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/spiut.png",
+      "size": 179415,
+      "sha256": "e5daa8f9b286c2b8d3b3c4070168abf348eb3c93cd635d6eed521ae4ba0c6d30",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Characters/Raven/spiut.xml",
+      "size": 242,
+      "sha256": "420acdb07f2d72bad6ae8b9d7952821bf96faaf5444d20a9b7ec51834457fc93",
+      "textSha256": "420acdb07f2d72bad6ae8b9d7952821bf96faaf5444d20a9b7ec51834457fc93",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Distractions/Video Overlays/cbat.png",
+      "size": 322021,
+      "sha256": "2c1f77b54286b91f7cf19c2b711af396a630557f8c88ac8a53a7d64703e9a1a0",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/icons/icon-excited-p3.png",
+      "size": 56208,
+      "sha256": "a935b5e9b537a7e0f6e882a4c933c9be070baf37d5f5e012218c7c4229ab438f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/icons/icon-p3.png",
+      "size": 53493,
+      "sha256": "8df59fe3023f53648904a851a2bfe0656bf2eb9ae22e6c12563144d084fb3bea",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/icons/wowrav.png",
+      "size": 16751,
+      "sha256": "5dcc60788272f91005b53d3ea6290793d9a0c84935fd863bcc42db09601479f8",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Presentation/hodgepodge-rebound-logo.png",
+      "size": 433953,
+      "sha256": "88ebf4aa87d2e6ff359f856477ee2f915ad8b6ad4e31bcb1609a0a535d2722b2",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/bara-no-ume.png",
+      "size": 56732,
+      "sha256": "52f0c953098be8f26b42883c157c8d1bd9246facbd89abf41119ab07b55aaa57",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/beathoven.png",
+      "size": 33142,
+      "sha256": "fd2b1bc9688d4280d9ce3734a28e632662daaf8c3578ecef4356de58ab40c375",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/bi-nb.png",
+      "size": 24010,
+      "sha256": "266c4e3faef4c58fe973c30042afd909e04155434ea146fe54b4bd098cede5f1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/blocked.png",
+      "size": 17714,
+      "sha256": "57617404ec37f17c18d7038ba77eefd5ee25c184799973409356a956be360a00",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/bushwhack.png",
+      "size": 28926,
+      "sha256": "11ebbff8b470de22d60c1ebb4b0a546f68e1150ec75ee2622491f97315dc350e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/careless.png",
+      "size": 42315,
+      "sha256": "6f05893c85e2d1def6004b3b02ea61df148ed12e204f27e213c666e0933c32cd",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/cataclysm.png",
+      "size": 36566,
+      "sha256": "c7d87b8f76ac6a0d1eb20b1e04472e2166df924f414d8c1db0f45305b5cc4dde",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/dismantle.png",
+      "size": 15298,
+      "sha256": "ce87dc119713487f82e387601333b5bfd8a206a91d26651bdfca2c7a72860f7e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/dunk.png",
+      "size": 24568,
+      "sha256": "1a5f65d44888f60a6e82730104830634148b6dfb726eba97de9dbd3c733189fa",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/gamebreaker.png",
+      "size": 27766,
+      "sha256": "2926ade6d33acb9112e3c1768a91f311a96b0a3f7916d803a36b6c505bca4b98",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/headache.png",
+      "size": 27033,
+      "sha256": "31e6249a3a747daa86f20e9582e9a6c6a696faed0495e78fbaea33bd5ad8df6d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/legacy.png",
+      "size": 21895,
+      "sha256": "5bd8b142c699c102f07637fd1cd4f391890cfc1c08e6aa108ab3b5195085104f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/light-it-up.png",
+      "size": 16933,
+      "sha256": "ef8ac6a4e9d862ef6989bbfdd8562747b210c2db7dadafe9b8f4639690f87266",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/lofight.png",
+      "size": 27870,
+      "sha256": "6731b44c4608a0926e80ac22143b46fc5012afe192c34ebf013398e0d0511453",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/madness.png",
+      "size": 30740,
+      "sha256": "0e593448feeb413e3e1746837ff75a8ac17b1710015523f93847301210fd985d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/miss-me.png",
+      "size": 25432,
+      "sha256": "acf16aa1df03d2c957752677ea16766a6a2aa72ef0f3b362c43f782f6863b1f5",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/my-battle.png",
+      "size": 36318,
+      "sha256": "3e632cc595fbd3803b0647af549ac3db241aa734c9fc2c2b47a2cd2508152f33",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/nonsense.png",
+      "size": 22561,
+      "sha256": "5af94c89891e8da2378944838719ae103c1a0997793fe0c291acf64d18bbb27c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/rewrite.png",
+      "size": 42020,
+      "sha256": "3abbd8c27a3895457880a7ee990dfe003a145ca933ee81aca7e58ae39bbc88ee",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/sansational.png",
+      "size": 28120,
+      "sha256": "ea2ff8e9d042af5a5c17e4cf9ab3a93c2797037fe3a0285c93f319368835fb82",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/screenplay.png",
+      "size": 26731,
+      "sha256": "03330c15db5c7cce7b93b17ccf863ff91773c0a88cff99e96d8c6762b91e0091",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/shiftr.png",
+      "size": 37739,
+      "sha256": "17477fa40b4215704d11bbf72ee07703a0273cb0982ea63b7170204403a6fee9",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/silly-billy.png",
+      "size": 36772,
+      "sha256": "598dea3bb95225b4db54d998cedaa1fa51dffdeffc3ef842c021e22bdf638997",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/sky.png",
+      "size": 31833,
+      "sha256": "cd09083276857b4e71cd937144ec26e1b7dbcec945ed4864dc61bc8b9eb7f05e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/starman-slaughter.png",
+      "size": 29858,
+      "sha256": "69c03a0c17a27583a4603217b1cbeda96aa91c278a9dc1aa18462d79a5c807d4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/sunshine.png",
+      "size": 14535,
+      "sha256": "92e68ed4692c12982d3a5d86ce62d9e154a293e61db64cd794b8bb9b75778472",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/sussos-moogus.png",
+      "size": 17788,
+      "sha256": "927a2a533dbb162b4c9a74af2a6a6265ed887d4d9c8aca8f689d3ea6fdde8c2d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/too-slow.png",
+      "size": 28565,
+      "sha256": "0a406de41114c7bdd2dd149717a3537d6c10e55564b0959bfe2f70ec01bd7d38",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/welcome-old.png",
+      "size": 27300,
+      "sha256": "bd3ade6dc0f034ba3fa2cbedc74684da72d8030516062f341eda43870f9ab179",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/where-are-you.png",
+      "size": 34057,
+      "sha256": "a2faaac7280e267074da7c23313030fc5601605c5cdf6c980bea78ce4ff4e3ff",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/References/zavodilla.png",
+      "size": 34830,
+      "sha256": "1ff593484ab3090be6775274c3a8009e23440d684fe20e80989424e468a38816",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Stage/speaker-end.png",
+      "size": 204438,
+      "sha256": "eeb25bc723c4576e0ca3304429f4b285bb7f84fc46e0a2b8c848ea625d202848",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/images/Stage/speaker-end.xml",
+      "size": 1398,
+      "sha256": "2633bb97aa7fe26e5bc4ba965dac7f75c172eee2b272a17d45cc3a3d8f42bab7",
+      "textSha256": "2633bb97aa7fe26e5bc4ba965dac7f75c172eee2b272a17d45cc3a3d8f42bab7",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/songs/hodgepodge-rebound/BF.ogg",
+      "size": 7895210,
+      "sha256": "d36d85d2358d317b55ca0cf3f682cf5c0b4c6598101fb30e14c8dbe90b88ab1a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/songs/hodgepodge-rebound/Dad.ogg",
+      "size": 6563893,
+      "sha256": "d4131b121b82ba54a0eabf427f10ce943dd1e1b7ef6db9958653bc4d060b0859",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/songs/hodgepodge-rebound/GF.ogg",
+      "size": 319396,
+      "sha256": "b6bbe8e78dd7079242358541a658e50757a0d3a021dd54bcad37607ad7057a87",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/songs/hodgepodge-rebound/Inst.ogg",
+      "size": 9779509,
+      "sha256": "a2ed79e2c26d6b36673ddd480416f9098175a2fc8970a53eabe3f167bd14c77e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/bara-no-ume.mp4",
+      "size": 198537,
+      "sha256": "fd8f466ab1400c3a8a05cc83715d4083d20d7c703e9fe0e2662722b70df30f53",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/beathoven.mp4",
+      "size": 164328,
+      "sha256": "374d358ae690040cb0391b9aab5c947f316fef7d2c843d957784ff54e9a7e52e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/bi-nb.mp4",
+      "size": 153258,
+      "sha256": "aecff90e9100642cd9b1eccdf64ed63a6db1ae7b03296438c6dcee9cd6af0a3c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/blocked.mp4",
+      "size": 79815,
+      "sha256": "22fdaf4481b94e61fa618f8c67d7bdc78aba3e6d202e84d601f6ba9698df9b8f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/bushwhack.mp4",
+      "size": 142058,
+      "sha256": "59da31c0b94a047f1cc8cf440082cee3a6ef94a4ffd5de70db989bb1398d43f7",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/careless.mp4",
+      "size": 45879,
+      "sha256": "d1d2a9f33128227e50e64ae3b716777bbdad69741323ce895d63aed5340cd0e9",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/cataclysms.mp4",
+      "size": 23894,
+      "sha256": "c7e4aa7b36ff00f31350f0d384f9d4e938bde70a583efad1193038d7eda4b314",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/cataclysms2.mp4",
+      "size": 23168,
+      "sha256": "95e3d168996892c8b89ae97101d1d916f5008d1ca5197eafe05d572c174842d2",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/dismantle.mp4",
+      "size": 83787,
+      "sha256": "013776dd9d40393ff169dbdd5817e4320ec20197bd331a87bbdd8c00496b8080",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/dunk.mp4",
+      "size": 216557,
+      "sha256": "301c7c75e2117e544a2eb13ff83661152439b7adc495f0146d95a2243b2c632e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/gamebreaker.mp4",
+      "size": 88273,
+      "sha256": "dfbb850ee3dd7485a26c63e19341521b8160cb9ce3e92ec06d5d35bb681bba46",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/gamebreaker2.mp4",
+      "size": 141269,
+      "sha256": "461e6625a124043ae07fe7c240706bde44b9a162da0b3323bf3b0d241fd3b892",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/headache.mp4",
+      "size": 28268,
+      "sha256": "c7ab9e5448a802b45672c2c6b5da00bc3ea06be1472da02a56561b6ecc7e156a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/headache2.mp4",
+      "size": 26625,
+      "sha256": "4832379b0b291f243cbe202f0758e765f35d51e8f693ce68894168ec806ed9da",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/highlights.mp4",
+      "size": 173510,
+      "sha256": "9018461b713d9b59861e74bee86975354ffa56c92bb8dd43f392c8bef34b2aec",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/legacy.mp4",
+      "size": 168122,
+      "sha256": "0f922d65efce1873fd396fad87e93693eb8c0e63d2c15aa7b30f8287fc026949",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/light-it-up.mp4",
+      "size": 37393,
+      "sha256": "fe31bd0d793d60072517a4fc412c54fcb588523296c3495c16124883af78a9d1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/madness.mp4",
+      "size": 89292,
+      "sha256": "12460e20121853cb4908d1954d5040228fbfc2a7dd0410cdc274610215f893df",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/miss-me.mp4",
+      "size": 60907,
+      "sha256": "a15f228fe2d6642b901e49c71b4f2ad3e6186e2e94313ba12a1446e952ccac6d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/my-battle.mp4",
+      "size": 87545,
+      "sha256": "59178cbf6cc5839df2350c7aa66cf76301d0a1146cd885171496c133273d736d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/sansational.mp4",
+      "size": 104252,
+      "sha256": "330f2d7c75a987bcb337741581556690f383c34adb58a46aa3f43d5582ed8e1b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/screenplay.mp4",
+      "size": 63509,
+      "sha256": "c96eafa124ccfc61f3547922304dc9ee232670813adcddf35f9fc3015a18322d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/screenplay2.mp4",
+      "size": 71253,
+      "sha256": "a54189aff231a53edd482ffe2bfd44dcfa753e34e444ad014346a36f9ab40594",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/shiftr.mp4",
+      "size": 32422,
+      "sha256": "e0ba1b42792c2e268e22556277cd5852c4f7fa26062d94fabe19eaf260581fe1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/silly-billy.frames.zip",
+      "size": 4717835,
+      "sha256": "05e3c7351da3c25c578fc028068cbfd742f71b5f989be53fc7384eb7525ed4c4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/silly-billy.mp4",
+      "size": 128728,
+      "sha256": "b656e43504bc1a5211bebe3ccfbe491ad3ad97b815daba9fca1957a1db91ce6b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/sky.mp4",
+      "size": 61218,
+      "sha256": "dd9cf3427f4e04fa8c92a2fd3d27f7702f75eac94d31a872bb5853a52932cdd9",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/starman-slaughter.mp4",
+      "size": 45584,
+      "sha256": "7b265ba75f198f55f92520ca6f91fa4f1a639583922053d933d5dbf9810193c2",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/starman-slaughter2.mp4",
+      "size": 46717,
+      "sha256": "c1346bcbc7d4692852adfcba75560f6ffaea15241b3c38782955b9129d4711e2",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/sunshine.mp4",
+      "size": 51183,
+      "sha256": "7bc296b94075eab562250ee43eb01c85cd842fd4a901d9d22aeae6f0502dbb2f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/sunshine2.mp4",
+      "size": 55542,
+      "sha256": "9d0813fac790e589d3b47192dce5f2938dab693a249ae3b791f01a35559b8680",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/sussus-moogus.mp4",
+      "size": 56379,
+      "sha256": "f3cbb39ca887a37f80dd327f96b388b0fb689c61680c5058cd75e513bfe30d06",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/too-slow.mp4",
+      "size": 195689,
+      "sha256": "1838ea93faaa3bab29ef733a1d45cfc5c5fea7dbed47596c3e9b56654f78f6c1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/trinity.mp4",
+      "size": 27554,
+      "sha256": "f721334d1c6fdec1f2325202d869ab2c02e495487ec52160ac987ecab9be822c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/trinity2.mp4",
+      "size": 30125,
+      "sha256": "9c1988ae18b9d484487e8719bca602b7543312ff8acabd84ca08391a2fcc4ce3",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/welcome-old.mp4",
+      "size": 47236,
+      "sha256": "6a669e0b1ffdf258556e5b0a5cd0b43ef2f1d2a0f5b00645c0245e1ec33917e3",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/where-are-you.mp4",
+      "size": 47108,
+      "sha256": "2cc7ff544f5378ba3a5acdff947ea84ea48b0782ee3a90b75ea5e514c7617470",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/whitty1.mp4",
+      "size": 78353,
+      "sha256": "86ba0a82619ad7d5783c534d4bcd301924ff5b5f9d124fa4da0a0341169a9ce8",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Raven/videos/blur/zavodilla.mp4",
+      "size": 55921,
+      "sha256": "dc98a8c24db07582c157b5b9d5eaa68ee9b9c1066208b9f1ca81cd1cce8735df",
+      "change": "added"
+    },
+    {
+      "path": "assets/Freeplay/Yoyai/images/characters/YoyaiNorm.png",
+      "size": 2380897,
+      "sha256": "de1bcd59709a02fc6d9220f98eab9bd3906d23161e02423221fe0dbc1a537e3a",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Menus/Common/fonts/dev.ttf",
+      "size": 263500,
+      "sha256": "c421593f6f2c3cb461aa9f3a3a97ea4dccb9dc9df0d5fd9cce7e1987077d47b8",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Common/fonts/yoyai.ttf",
+      "size": 84584,
+      "sha256": "bcfdec1402351d784410389fb8a8f93ad5349bd68ee4e78a022207734d814397",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Customization/remix-theme.json",
+      "size": 541,
+      "sha256": "84977457e2f4b877ee8713704d17601bb9a16d1637f9a07dd9031cefa360f64a",
+      "textSha256": "1d3bf5c928b21227b4afa9ec9f15db8a5b84e52e4819b6e0bac372f41fa9d006",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/BlakeLines.png",
+      "size": 10500,
+      "sha256": "9eca1b232e3504b8485996b38e5ca6e670429585bec23e4e2304850abc7cef69",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/remix.json",
+      "size": 2371,
+      "sha256": "c69e39520d4f99df599b4b091f441eec3c1967264362ee076d7374026d26254f",
+      "textSha256": "9b9dcc24ca1acf3e68ba539f6232cb54f5435e9f43a6de2de39bec0859372fef",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/VoidWritings.png",
+      "size": 13771,
+      "sha256": "40e53f91ab2f4102ccb2fca20f575620222afc3045381afcd9f35a0ee20dd016",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Music Player/Covers/rebounds.png",
+      "size": 196771,
+      "sha256": "9573e24b1e777a40ee0204ee4d9f54d295199470b4ca791a797a3dfa382d65d8",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/images/void/items.png",
+      "size": 291498,
+      "sha256": "d34873c6ce6952382483920bac806784996e5bd8da5dbd9f2e7c208ce7c04952",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/images/void/items.xml",
+      "size": 1085,
+      "sha256": "5f8217aa1d4218f7ba80065ea07414c29e53c116393a4dd92dbd13b140ead4d2",
+      "textSha256": "a8dd67f1f3ab2f4879d732aae300135162a12fad82c8bca73ac060f441ab682d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/images/void/void-jump-balls.png",
+      "size": 814265,
+      "sha256": "d7f4f40bc9fb0d35992003a6aecf92227bb7b8e2024fec3987e1c901082539f1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/images/void/void-jump-balls.xml",
+      "size": 2316,
+      "sha256": "9324de5cffaa2d898d804226adf1c7f4ce9948fc2543b01f2bf7d1280a52d946",
+      "textSha256": "b13a5a1022372f2de5218f7dc21795b6e73b4096cde1248aaef7f769f074bb4a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Items/apple.json",
+      "size": 80,
+      "sha256": "04dba621d1be058800d20480209e754759d04996d4481739f569e36c425db78b",
+      "textSha256": "4defba6b11d75d981ea46dd8e69bd5d770fa636c844c4540ea4ff5a6d40d23c5",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Items/apple.png",
+      "size": 17894,
+      "sha256": "7b53da624c77f51fc0d0cc993a1af54a9df02c7ad9ee8d6d03e4709db45e74fe",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Items/non-love-letter.json",
+      "size": 897,
+      "sha256": "8b4e823b5b9ff36f2b23c2d4b244758fdcabd326684d6c2d042bc9715215455e",
+      "textSha256": "8b4e823b5b9ff36f2b23c2d4b244758fdcabd326684d6c2d042bc9715215455e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Items/non-love-letter.png",
+      "size": 23543,
+      "sha256": "71dd431d28cbfbe166287e8eb56dae913e5bf29d9f01db8fd6366d53a2e4a93b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Items/yoyai-drawing.json",
+      "size": 770,
+      "sha256": "bbc9785a1061c06f3544bbf9d115aeaf5a46df2fc531d323992a4ac3f9b186f5",
+      "textSha256": "bbc9785a1061c06f3544bbf9d115aeaf5a46df2fc531d323992a4ac3f9b186f5",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Items/yoyai-drawing.png",
+      "size": 92747,
+      "sha256": "30faabfa9b923aef00285a6194edb2a011023e343acaedf6a40dace676cb30be",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/sounds/void/jump.ogg",
+      "size": 6198,
+      "sha256": "25a7c337cabe5c47229a4132c1d9e56a6144d90028f9d93169b3c2752898cebb",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Writings/0.png",
+      "size": 143062,
+      "sha256": "1c157bda15254bddbc95841bdb0527383c6fd645b9c544bdc2d1646c25266aec",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Writings/1.png",
+      "size": 147296,
+      "sha256": "abdb6bafcb2ea632a433992e79393d128320597fa5044657da9f2399ad9e5575",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Writings/2.png",
+      "size": 154165,
+      "sha256": "59f15e7e7bb3f1709412da88945bbe690b45a954042dadc4be6691dcaa366c48",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Writings/3.png",
+      "size": 141481,
+      "sha256": "76dda137d18921e7c19c06298d0462e94ba620e87436a0a503854f5670f932ee",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Writings/4.png",
+      "size": 146664,
+      "sha256": "24c4ff6d13745524bece67b2657cf96866a9bcd4a3230ff73068210c7f10f124",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Writings/5.png",
+      "size": 160242,
+      "sha256": "8f62f0f83367b71f01e1da68712f9793c1b70619e2ecfc1d1d955382f43fc098",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Writings/6.png",
+      "size": 373386,
+      "sha256": "0af98439f79b6e64920b0804f0377caf79bfd447593d0d84bac48b2130fd0a4f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Writings/7.png",
+      "size": 90636,
+      "sha256": "47a1e679efcdcd6720cb7c0c47f9652f239217d3554af291ee00eccbd1391497",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/The Void/Writings/paper.png",
+      "size": 62481,
+      "sha256": "7644f9eda30e12ba554416a9d8b63489953affc278f36fc50cbfd97ade39f219",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/0-clean.ogg",
+      "size": 24620,
+      "sha256": "0ebef675d3ca2e05394fda133b1b93b061dabe1d2d7974b5d27b284c05778cf2",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/0.ogg",
+      "size": 29008,
+      "sha256": "eb28c71c3f29d539107cb298202b3a730cac362a641b36f1b6fb41ad7d43c132",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/1.ogg",
+      "size": 21392,
+      "sha256": "9d003b86aaad070bf0ad8c94cb5dec1101f786d12e4c0d49ea34ec47c1995e98",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/10.ogg",
+      "size": 36073,
+      "sha256": "00abcaa3c8c9b8e80d15717e3367fcf286c88b4604517d616b409e1448ec4e3a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/11.ogg",
+      "size": 64330,
+      "sha256": "3474dcf69777894ffef0d8450c3e13c417cd95625b76a66e406c71bf6f8eca3d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/12.ogg",
+      "size": 34114,
+      "sha256": "3ee5f3c56fe3e34aecdab3839550e23e082d421ebe5be89669ccf425d48b7b76",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/13.ogg",
+      "size": 52563,
+      "sha256": "f32f8caede3fa81cc6fc5feac01cbfe0d79eb42780c87a901c1c73f5c3c7a03a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/2-clean.ogg",
+      "size": 37710,
+      "sha256": "1f5434ee300cf28f911ece37469fac87ca62ed09d7d05ac42950894f045b08e9",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/2.ogg",
+      "size": 42455,
+      "sha256": "94f4552d6cd9a0026564078877d4c13afe7629f3a8bf620c315d7d52c210bc2b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/3.ogg",
+      "size": 21091,
+      "sha256": "254c623ec433a71d5a888546f151fee5105d7e4b88a360780ba55a09a4a17fd1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/4.ogg",
+      "size": 34680,
+      "sha256": "5f8f5a5c7806e51146e8200e022b8a47136a526e3b36c15423ed1cf1185ab98f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/5.ogg",
+      "size": 20629,
+      "sha256": "3bdd3d1166dde697160b4fc9f10452d48a505b00e9dfddc06793a516605b3a3c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/6.ogg",
+      "size": 26247,
+      "sha256": "ef015361ea14b7ce1a44c925e29475352494d2c4133f08677203e266c4326ffc",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/7-clean.ogg",
+      "size": 24501,
+      "sha256": "6f8a5d02b3b2b400c3e0b1b6b4c98f2943d42d1bc98b17f04fbb0fcc2122fc67",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/7.ogg",
+      "size": 38398,
+      "sha256": "a680e7f2f3d75fd5d5c87a13d8625c2949c4e762f90d6bfaba03da542089d732",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/8.ogg",
+      "size": 46410,
+      "sha256": "96992b64e5c718376139f8ed770bd6d88f457b12dfdb2d0e00124fdc702862df",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Gameplay Menus/Game Over/sounds/blake/9.ogg",
+      "size": 45802,
+      "sha256": "ff6a9cf13db59a91f3ace97e3494a0391b4ce421c53965f4c174df0b3c8a3826",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Main Menu/images/awards/fcphe.png",
+      "size": 14650,
+      "sha256": "b1b4133ba93d27da8255e21ff2ead4de807fac6336c4e818f9e44e50349337a5",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Main Menu/images/awards/fcrav.png",
+      "size": 19639,
+      "sha256": "7635c2b538095cf0950c148004817cb46e015376970bf757ca3d68e9d3ba872c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Main Menu/images/awards/fctailfah.png",
+      "size": 14262,
+      "sha256": "c7bfe9acea94a305f55ec4063755606937dfb946bcf654bd408ac1da36d8ab70",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Main Menu/images/awards/gabfc.png",
+      "size": 15055,
+      "sha256": "593fbf2cbaeb93af874d282a33bc195d42fe336fba58dd89efc3c6fc2b54c5ad",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Main Menu/images/awards/normfah.png",
+      "size": 15222,
+      "sha256": "972d00c34fd4b7ec74999a964d500262f14409e69525091e34273fb9ad5cfb53",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Main Menu/images/awards/normgab.png",
+      "size": 9178,
+      "sha256": "2400e0d0cc5e244503230a56cc1ab1562f0f9145414d701d05654071c93054b9",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Main Menu/images/awards/normphee.png",
+      "size": 14070,
+      "sha256": "8619599bae48eb7d580f3edb6d101529c9ce5ae5d0664ccb7762f45afa31561d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Main Menu/images/awards/normrav.png",
+      "size": 15863,
+      "sha256": "56d0ffbb508bdbd736d009aeb4ab22a451d856525088bc5532e02f76c3692918",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Options/changelog-history.json",
+      "size": 10923,
+      "sha256": "ba68333d0e549ad86f6011cf376d25a51bcb492831b579147671a55127552377",
+      "textSha256": "ba68333d0e549ad86f6011cf376d25a51bcb492831b579147671a55127552377",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Menus/Options/changelog.txt",
+      "size": 779,
+      "sha256": "35bc5f98434e0ba7f8f76599ad885d1a8da4ccfc8c04a0839fc96e43d0b08374",
+      "textSha256": "d7a023c81ae733c2f6377ff75f025760a16a5b330065419f273d112e9439d31f",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/apple-time.png",
+      "size": 12591,
+      "sha256": "05afc990753cbe71a2b6942bfb2b33b285903ece3d5c335a78f4accd34be3af2",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/bfskins.png",
+      "size": 14649,
+      "sha256": "7df8a2fb21195af68b26dbf1b4c7a25f0d204bffda0e1138401da5339f8b33b6",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/errand-boy.png",
+      "size": 15669,
+      "sha256": "7a22f5124490ecb8dec57443b256652bde71e3aee41d6756c379c30c4c97de55",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/fahnimal-zoo.png",
+      "size": 16941,
+      "sha256": "8771b8b2991bd7c2155a9c61fb52fdff43ff85a0a930f1d1ff67796ede73211e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/fcrebounds.png",
+      "size": 21445,
+      "sha256": "dbc0f55f11bc57bacb1204e36f8e1f4f3a6d3c3a705191d719f9763ed2eec8dd",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/phoenix-solo.png",
+      "size": 20558,
+      "sha256": "f78c23398a1c4f5849fbe3b6f415eff2c8a954023ff8c32d7081aabcaa63a045",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/rebound-button.png",
+      "size": 27082,
+      "sha256": "df9d2dcbfa7eafee1ca0caba35b5bc83c6113f773dc033d33c5fe1f84ce78e98",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/rebounds.png",
+      "size": 20084,
+      "sha256": "26940e34f274f282958912738a9d1fdc664614a7af6269db4e88f9e62cd6288f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/reboundtxt.png",
+      "size": 5614,
+      "sha256": "1e98c2776c6c0115bd64bf3680492d7e2cddf1fa8884c7e781d00d8bdec1e34b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/second-shift.png",
+      "size": 16694,
+      "sha256": "e33ca469bef75fd8ee207f62a2b4fc4acf0b183bf3a9283401e7ee3c270f6f9d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/images/Presentation/void-fall.png",
+      "size": 15223,
+      "sha256": "cdc896c55578b1a7e041f35c9cb9bfc3885ce7b16022d4ad9a556c2619dab705",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/music/FreakyMenu-Rebound.ogg",
+      "size": 5952144,
+      "sha256": "479974711ba4901f12eda52b44e56aabc05e9869b04e23d8fdfcd5d765f8e706",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/Remix Art/hodgepodge.png",
+      "size": 47069,
+      "sha256": "642774d93043e1ece3918a2a61ac9953c4c3bc8f9b9e84007a577d15f7b9f17f",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/Remix Art/shiftr.png",
+      "size": 38331,
+      "sha256": "3f1123dfc5aff29cbe9fa9bc648cb8c06d2a1104f465dad0aea1bedefd30124b",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/Remix Art/sunburnt-post.png",
+      "size": 37653,
+      "sha256": "4d4855c5dc183d1b0e83bd1d2a18964dda202d4a80b0eeab66a4deab4052b238",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/Remix Art/sunburnt.png",
+      "size": 34742,
+      "sha256": "1fc4e3026c5861449bb3492ab3317d6adfdde6f0066d4764ba6d2eb55e307b47",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Song Selection/Remix Art/what-the-fah.png",
+      "size": 33415,
+      "sha256": "52a0ea8b42b43ce2875ec65ede7775557dcd3a8558c03c0b2fa3621d8d5005d7",
+      "change": "added"
+    },
+    {
+      "path": "assets/Retro/images/Stage/black.png",
+      "size": 134260,
+      "sha256": "31a84adb80f70e6d1fb01cdb90436c1393fdc6ae6914e1b9869262c2a8e53bfa",
+      "change": "changed"
+    },
+    {
       "path": "Average OC Mod.exe",
-      "size": 65368064,
-      "sha256": "8728190beda2a3ce75d4f647f7eb2fba7de948798d9bd4a4a0b3ce0e43d7f7cc",
+      "size": 65669632,
+      "sha256": "075a15e72e3f2d29a01a6ca125dd00c37ba00173f6b5cae18d6ebbc6a2c03ba3",
+      "change": "changed"
+    },
+    {
+      "path": "plugins/plugins.dat",
+      "size": 254197,
+      "sha256": "7b687a14d9355025b42e06df906c56c3f68396dc36a22227e59889dea89da470",
       "change": "changed"
     }
   ],
-  "delete": []
+  "delete": [
+    "assets/Fah Mix/Basegame/Common/shaders/motion-note.frag",
+    "assets/Freeplay/Common/shaders/aom-paper-overlay.frag",
+    "assets/Menus/Customization/shaders/Grayscale.frag",
+    "assets/Menus/Customization/shaders/invert.frag"
+  ]
 }

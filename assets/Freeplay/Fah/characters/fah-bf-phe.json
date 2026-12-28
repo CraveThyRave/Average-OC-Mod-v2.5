@@ -1,0 +1,343 @@
+{
+	"healthbar_colors": [
+		180,
+		180,
+		180
+	],
+	"position": [
+		10,
+		-10
+	],
+	"icon_hud": "Auto",
+	"icon_settings": {
+		"animations": [
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "idle0000",
+						"offset": {
+							"x": -3.92,
+							"y": -0.67
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "idle0001",
+						"offset": {
+							"x": -3.25,
+							"y": -0.67
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "idle0002",
+						"offset": {
+							"x": -3.92,
+							"y": -2.7
+						},
+						"scale": 1
+					}
+				],
+				"name": "idle",
+				"offset": {
+					"x": 15,
+					"y": 0
+				},
+				"scale": 0.9811
+			},
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "win0000",
+						"offset": {
+							"x": 1.9,
+							"y": 2.56
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "win0001",
+						"offset": {
+							"x": -2.06,
+							"y": -0.66
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "win0002",
+						"offset": {
+							"x": -2.06,
+							"y": -0.08
+						},
+						"scale": 1
+					}
+				],
+				"name": "win",
+				"offset": {
+					"x": 13,
+					"y": 0
+				},
+				"scale": 0.9608
+			},
+			{
+				"frames": [
+					{
+						"index": 0,
+						"name": "lose0000",
+						"offset": {
+							"x": 5.22,
+							"y": -5.21
+						},
+						"scale": 1
+					},
+					{
+						"index": 1,
+						"name": "lose0001",
+						"offset": {
+							"x": 0.68,
+							"y": -0.82
+						},
+						"scale": 1
+					},
+					{
+						"index": 2,
+						"name": "lose0002",
+						"offset": {
+							"x": 4.79,
+							"y": -5.61
+						},
+						"scale": 1
+					}
+				],
+				"name": "lose",
+				"offset": {
+					"x": 12,
+					"y": 0
+				},
+				"scale": 0.9954
+			}
+		],
+		"preview": {
+			"player": true,
+			"downscroll": false,
+			"layout": "what-the-fah",
+			"scale": 1.375
+		},
+		"name": "phoenix-fahbf-icon",
+		"offset": {
+			"x": -1,
+			"y": -9.5
+		}
+	},
+	"no_antialiasing": false,
+	"scale": 1,
+	"image": "characters/fah/Skins/phoenix-bf-fah",
+	"camera_position": [
+		444.0,
+		-155.5
+	],
+	"sing_duration": 4,
+	"healthicon": "phoenix-fahbf-icon",
+	"flip_x": true,
+	"animations": [
+		{
+			"offsets": [
+				164,
+				62
+			],
+			"loop": true,
+			"fps": 8,
+			"anim": "idle",
+			"indices": [
+				3,
+				2,
+				1,
+				0
+			],
+			"name": "phoenix-bf-fah idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				162,
+				83
+			],
+			"anim": "singUP",
+			"fps": 10,
+			"name": "phoenix-bf-fah up",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				188,
+				41
+			],
+			"anim": "singLEFT",
+			"fps": 10,
+			"name": "phoenix-bf-fah left",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				172,
+				110
+			],
+			"anim": "singUPmiss",
+			"fps": 10,
+			"name": "phoenix-bf-fah miss-up",
+			"indices": [
+				0,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				173,
+				50
+			],
+			"anim": "singLEFTmiss",
+			"fps": 10,
+			"name": "phoenix-bf-fah miss-left",
+			"indices": [
+				0,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				178,
+				70
+			],
+			"anim": "singDOWNmiss",
+			"fps": 10,
+			"name": "phoenix-bf-fah miss-down",
+			"indices": [
+				0,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				140,
+				68
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 10,
+			"name": "phoenix-bf-fah miss-right",
+			"indices": [
+				0,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				133,
+				78
+			],
+			"anim": "singRIGHT",
+			"fps": 7,
+			"name": "phoenix-bf-fah right",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				142,
+				59
+			],
+			"anim": "singDOWN",
+			"fps": 10,
+			"name": "phoenix-bf-fah down",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				276,
+				51
+			],
+			"anim": "singLEFT-alt",
+			"fps": 10,
+			"name": "phoenix-bf-fah left-alt",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				113,
+				79
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 10,
+			"name": "phoenix-bf-fah right-alt",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				195,
+				66
+			],
+			"anim": "singUP-alt",
+			"fps": 10,
+			"name": "phoenix-bf-fah up-alt",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				241,
+				65
+			],
+			"anim": "singDOWN-alt",
+			"fps": 10,
+			"name": "phoenix-bf-fah down-alt",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		}
+	],
+	"extra_images": []
+}

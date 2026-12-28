@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-end.png" aomPadding="4">
+<SubTexture name="raven-end bye-mic0000" x="574" y="4" width="548" height="1110" frameX="-291" frameY="-171" frameWidth="1080" frameHeight="1440" />
+<SubTexture name="raven-end bye-mic0001" x="1130" y="4" width="548" height="1110" frameX="-291" frameY="-171" frameWidth="1080" frameHeight="1440" />
+<SubTexture name="raven-end bye-mic0002" x="1686" y="4" width="548" height="1110" frameX="-291" frameY="-171" frameWidth="1080" frameHeight="1440" />
+<SubTexture name="raven-end bye-mic0003" x="4" y="4" width="562" height="1110" frameX="-291" frameY="-171" frameWidth="1080" frameHeight="1440" />
+<SubTexture name="raven-end bye-mic0004" x="2242" y="4" width="548" height="1110" frameX="-291" frameY="-171" frameWidth="1080" frameHeight="1440" />
+<SubTexture name="raven-end bye-mic0005" x="2798" y="4" width="548" height="1110" frameX="-291" frameY="-171" frameWidth="1080" frameHeight="1440" />
+<SubTexture name="raven-end idle0000" x="3354" y="4" width="548" height="1110" frameX="-291" frameY="-171" frameWidth="1080" frameHeight="1440" />
+</TextureAtlas>

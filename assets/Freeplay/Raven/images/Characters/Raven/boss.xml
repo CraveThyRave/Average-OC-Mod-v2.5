@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="boss.png" aomPadding="4">
+<SubTexture name="boss start0000" x="2677" y="4" width="505" height="992" frameX="-237" frameY="-84" frameWidth="974" frameHeight="1080" />
+<SubTexture name="boss start0001" x="1905" y="4" width="764" height="1050" frameX="-107" frameY="-30" frameWidth="974" frameHeight="1080" />
+<SubTexture name="boss idle0000" x="4" y="4" width="974" height="1078" frameX="0" frameY="0" frameWidth="974" frameHeight="1080" />
+<SubTexture name="boss idle0001" x="986" y="4" width="911" height="1078" frameX="-34" frameY="0" frameWidth="974" frameHeight="1080" />
+</TextureAtlas>

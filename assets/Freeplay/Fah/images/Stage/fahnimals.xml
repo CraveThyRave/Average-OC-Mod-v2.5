@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fahnimals.png" aomPadding="4">
+  <SubTexture name="fahnimals zeebra0000" x="1152" y="1508" width="678" height="552" frameX="-34" frameY="-38" frameWidth="758" frameHeight="653" />
+  <SubTexture name="fahnimals zeebra0001" x="2356" y="572" width="676" height="559" frameX="-40" frameY="-26" frameWidth="758" frameHeight="653" />
+  <SubTexture name="fahnimals zeebra0002" x="2320" y="1139" width="661" height="555" frameX="-43" frameY="-33" frameWidth="758" frameHeight="653" />
+  <SubTexture name="fahnimals flamingo0000" x="2356" y="4" width="363" height="560" frameX="-35" frameY="-25" frameWidth="450" frameHeight="606" />
+  <SubTexture name="fahnimals flamingo0001" x="788" y="950" width="356" height="555" frameX="-37" frameY="-23" frameWidth="450" frameHeight="606" />
+  <SubTexture name="fahnimals flamingo0002" x="776" y="1513" width="356" height="530" frameX="-37" frameY="-27" frameWidth="450" frameHeight="606" />
+  <SubTexture name="fahnimals fahnkey0000" x="1273" y="2605" width="449" height="424" frameX="-53" frameY="-41" frameWidth="558" frameHeight="526" />
+  <SubTexture name="fahnimals fahnkey0001" x="2514" y="2184" width="447" height="422" frameX="-51" frameY="-39" frameWidth="558" frameHeight="526" />
+  <SubTexture name="fahnimals fahnkey0002" x="1730" y="2614" width="458" height="420" frameX="-51" frameY="-43" frameWidth="558" frameHeight="526" />
+  <SubTexture name="fahnimals turtle0000" x="2594" y="3239" width="364" height="182" frameX="-47" frameY="-44" frameWidth="436" frameHeight="236" />
+  <SubTexture name="fahnimals turtle0001" x="2514" y="3618" width="370" height="178" frameX="-50" frameY="-42" frameWidth="436" frameHeight="236" />
+  <SubTexture name="fahnimals turtle0002" x="2514" y="3804" width="383" height="169" frameX="-47" frameY="-50" frameWidth="436" frameHeight="236" />
+  <SubTexture name="fahnimals panda0000" x="1152" y="950" width="306" height="519" frameX="-18" frameY="-28" frameWidth="335" frameHeight="597" />
+  <SubTexture name="fahnimals panda0001" x="2727" y="4" width="306" height="508" frameX="-22" frameY="-33" frameWidth="335" frameHeight="597" />
+  <SubTexture name="fahnimals panda0002" x="1405" y="2068" width="301" height="504" frameX="-26" frameY="-36" frameWidth="335" frameHeight="597" />
+  <SubTexture name="fahnimals fitty0000" x="2243" y="3158" width="343" height="258" frameX="-44" frameY="-19" frameWidth="414" frameHeight="300" />
+  <SubTexture name="fahnimals fitty0001" x="2594" y="2981" width="345" height="250" frameX="-45" frameY="-20" frameWidth="414" frameHeight="300" />
+  <SubTexture name="fahnimals fitty0002" x="1891" y="3158" width="344" height="260" frameX="-45" frameY="-11" frameWidth="414" frameHeight="300" />
+  <SubTexture name="fahnimals upside down fitty0000" x="2196" y="2862" width="300" height="288" frameX="-53" frameY="-25" frameWidth="407" frameHeight="366" />
+  <SubTexture name="fahnimals upside down fitty0001" x="2196" y="2558" width="289" height="296" frameX="-58" frameY="-18" frameWidth="407" frameHeight="366" />
+  <SubTexture name="fahnimals upside down fitty0002" x="2196" y="2252" width="300" height="298" frameX="-56" frameY="-21" frameWidth="407" frameHeight="366" />
+  <SubTexture name="fahnimals hippo0000" x="1253" y="3610" width="625" height="475" frameX="-52" frameY="-34" frameWidth="711" frameHeight="536" />
+  <SubTexture name="fahnimals hippo0001" x="1262" y="3123" width="621" height="459" frameX="-52" frameY="-39" frameWidth="711" frameHeight="536" />
+  <SubTexture name="fahnimals hippo0002" x="1886" y="3590" width="620" height="452" frameX="-51" frameY="-44" frameWidth="711" frameHeight="536" />
+  <SubTexture name="fahnimals bird0000" x="2052" y="1508" width="205" height="184" frameX="-31" frameY="-34" frameWidth="238" frameHeight="244" />
+  <SubTexture name="fahnimals bird0001" x="1838" y="1508" width="206" height="186" frameX="-32" frameY="-35" frameWidth="238" frameHeight="244" />
+  <SubTexture name="fahnimals bird0002" x="2514" y="3429" width="202" height="181" frameX="-31" frameY="-41" frameWidth="238" frameHeight="244" />
+  <SubTexture name="fahnimals pig0000" x="4" y="3697" width="470" height="361" frameX="-34" frameY="-10" frameWidth="538" frameHeight="408" />
+  <SubTexture name="fahnimals pig0001" x="2514" y="2614" width="484" height="359" frameX="-27" frameY="-12" frameWidth="538" frameHeight="408" />
+  <SubTexture name="fahnimals pig0002" x="1714" y="2252" width="457" height="332" frameX="-32" frameY="-31" frameWidth="538" frameHeight="408" />
+  <SubTexture name="fahnimals lion0000" x="4" y="2092" width="622" height="529" frameX="-50" frameY="-17" frameWidth="704" frameHeight="600" />
+  <SubTexture name="fahnimals lion0001" x="646" y="2605" width="619" height="510" frameX="-43" frameY="-28" frameWidth="704" frameHeight="600" />
+  <SubTexture name="fahnimals lion0002" x="1838" y="1702" width="622" height="542" frameX="-52" frameY="-22" frameWidth="704" frameHeight="600" />
+  <SubTexture name="fahnimals giraffe0000" x="4" y="4" width="776" height="963" frameX="-40" frameY="-6" frameWidth="829" frameHeight="969" />
+  <SubTexture name="fahnimals giraffe0001" x="1576" y="4" width="772" height="932" frameX="-44" frameY="-4" frameWidth="829" frameHeight="969" />
+  <SubTexture name="fahnimals giraffe0002" x="788" y="4" width="780" height="938" frameX="-42" frameY="-1" frameWidth="829" frameHeight="969" />
+  <SubTexture name="fahnimals silverback gorilla0000" x="753" y="2068" width="644" height="529" frameX="-61" frameY="-82" frameWidth="742" frameHeight="735" />
+  <SubTexture name="fahnimals silverback gorilla0001" x="4" y="3164" width="636" height="525" frameX="-67" frameY="-87" frameWidth="742" frameHeight="735" />
+  <SubTexture name="fahnimals silverback gorilla0002" x="4" y="2629" width="634" height="527" frameX="-66" frameY="-87" frameWidth="742" frameHeight="735" />
+  <SubTexture name="fahnimals horse0000" x="648" y="3610" width="597" height="479" frameX="-53" frameY="-26" frameWidth="670" frameHeight="578" />
+  <SubTexture name="fahnimals horse0001" x="2468" y="1702" width="596" height="474" frameX="-56" frameY="-28" frameWidth="670" frameHeight="578" />
+  <SubTexture name="fahnimals horse0002" x="648" y="3123" width="606" height="479" frameX="-55" frameY="-29" frameWidth="670" frameHeight="578" />
+  <SubTexture name="fahnimals fah-la-fant0000" x="4" y="975" width="764" height="554" frameX="-29" frameY="-60" frameWidth="806" frameHeight="624" />
+  <SubTexture name="fahnimals fah-la-fant0001" x="4" y="1537" width="741" height="547" frameX="-32" frameY="-67" frameWidth="806" frameHeight="624" />
+  <SubTexture name="fahnimals fah-la-fant0002" x="1576" y="944" width="736" height="556" frameX="-28" frameY="-56" frameWidth="806" frameHeight="624" />
+</TextureAtlas>

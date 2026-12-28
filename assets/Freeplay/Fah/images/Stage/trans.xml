@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="trans.png">
+<SubTexture name="trans start0000" x="651" y="0" width="236" height="345" frameX="-105" frameY="-65" frameWidth="491" frameHeight="504" />
+<SubTexture name="trans recolor0000" x="0" y="0" width="293" height="364" frameX="-67" frameY="-62" frameWidth="491" frameHeight="504" />
+<SubTexture name="trans recolor0001" x="0" y="364" width="371" height="340" frameX="-22" frameY="-71" frameWidth="491" frameHeight="504" />
+<SubTexture name="trans recolor0002" x="293" y="0" width="358" height="347" frameX="-27" frameY="-70" frameWidth="491" frameHeight="504" />
+<SubTexture name="trans end0000" x="371" y="364" width="263" height="338" frameX="-51" frameY="-85" frameWidth="491" frameHeight="504" />
+</TextureAtlas>

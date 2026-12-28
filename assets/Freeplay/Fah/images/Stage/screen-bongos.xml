@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="screen-bongos.png" aomPadding="4">
+<SubTexture name="screen-bongos idle0000" x="4" y="402" width="369" height="389" frameX="-5" frameY="-3" frameWidth="379" frameHeight="403" />
+<SubTexture name="screen-bongos idle0001" x="387" y="4" width="372" height="398" frameX="-7" frameY="-5" frameWidth="379" frameHeight="403" />
+<SubTexture name="screen-bongos idle0002" x="4" y="4" width="375" height="390" frameX="0" frameY="0" frameWidth="379" frameHeight="403" />
+<SubTexture name="screen-bongos idle0003" x="381" y="410" width="362" height="377" frameX="-8" frameY="-10" frameWidth="379" frameHeight="403" />
+</TextureAtlas>

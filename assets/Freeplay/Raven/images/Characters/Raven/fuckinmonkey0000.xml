@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="fuckinmonkey0000.png">
+	<SubTexture name="raven-p3-monkey idle0000" x="0" y="0" width="396" height="1078" frameX="-364" frameY="-203" frameWidth="1080" frameHeight="1440" />
+</TextureAtlas>

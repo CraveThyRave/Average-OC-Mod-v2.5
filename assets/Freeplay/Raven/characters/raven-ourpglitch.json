@@ -1,0 +1,96 @@
+{
+	"healthbar_colors": [
+		103,
+		72,
+		148
+	],
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1
+		},
+		"name": "ar",
+		"offset": {
+			"x": 0,
+			"y": 0
+		}
+	},
+	"icon_hud": "Auto",
+	"position": [
+		-210,
+		-120
+	],
+	"scale": 1,
+	"no_antialiasing": false,
+	"camera_position": [
+		240,
+		30
+	],
+	"image": "Characters/Raven/raven-ourpglitch",
+	"sing_duration": 3,
+	"healthicon": "ar",
+	"flip_x": false,
+	"extra_images": [],
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "raven-ourpglitch singUP",
+			"loop": false,
+			"indices": [
+				2
+			],
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12
+		},
+		{
+			"anim": "singLEFT",
+			"name": "raven-ourpglitch singLEFT",
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12
+		},
+		{
+			"anim": "singDOWN",
+			"name": "raven-ourpglitch singDOWN",
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12
+		},
+		{
+			"anim": "singUP",
+			"name": "raven-ourpglitch singUP",
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "raven-ourpglitch singRIGHT",
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12
+		}
+	]
+}

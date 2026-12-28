@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="boog.png">
+	<SubTexture name="raven-p3-boog idle0000" x="0" y="0" width="482" height="1104" frameX="-274" frameY="-176" frameWidth="1080" frameHeight="1440" />
+</TextureAtlas>

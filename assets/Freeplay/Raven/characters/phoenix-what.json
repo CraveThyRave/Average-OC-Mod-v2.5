@@ -1,0 +1,60 @@
+{
+	"healthbar_colors": [
+		142,
+		45,
+		62
+	],
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1
+		},
+		"name": "ar",
+		"offset": {
+			"x": 0,
+			"y": 0
+		}
+	},
+	"icon_hud": "Auto",
+	"position": [
+		0,
+		0
+	],
+	"scale": 0.7,
+	"no_antialiasing": false,
+	"camera_position": [
+		240,
+		30
+	],
+	"image": "phoenix-what",
+	"sing_duration": 3,
+	"healthicon": "phee",
+	"flip_x": false,
+	"extra_images": [],
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "what idle",
+			"indices": [],
+			"offsets": [
+				-138,
+				-42
+			],
+			"fps": 6,
+			"loop": true,
+			"frame_offsets": [
+				[
+					0,
+					0
+				],
+				[
+					0,
+					-2
+				]
+			]
+		}
+	]
+}

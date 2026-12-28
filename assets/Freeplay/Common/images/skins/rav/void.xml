@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="void.png">
+  <SubTexture name="bf idle0000" x="880" y="0" width="447" height="707" frameX="-20" frameY="-40" frameWidth="493" frameHeight="747" />
+  <SubTexture name="bf idle0001" x="1327" y="0" width="434" height="703" frameX="-31" frameY="-43" frameWidth="493" frameHeight="747" />
+  <SubTexture name="bf idle0002" x="0" y="0" width="423" height="714" frameX="-36" frameY="-31" frameWidth="493" frameHeight="747" />
+  <SubTexture name="bf idle0003" x="423" y="0" width="457" height="711" frameX="-31" frameY="-33" frameWidth="493" frameHeight="747" />
+  <SubTexture name="bf idle0004" x="0" y="714" width="443" height="703" frameX="-32" frameY="-43" frameWidth="493" frameHeight="747" />
+  <SubTexture name="bf idle0005" x="880" y="0" width="447" height="707" frameX="-20" frameY="-40" frameWidth="493" frameHeight="747" />
+  <SubTexture name="bf run0000" x="968" y="1417" width="553" height="647" frameX="-25" frameY="-9" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0001" x="968" y="1417" width="553" height="647" frameX="-25" frameY="-9" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0002" x="2189" y="0" width="506" height="641" frameX="-71" frameY="-23" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0003" x="2189" y="0" width="506" height="641" frameX="-71" frameY="-23" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0004" x="2189" y="641" width="476" height="640" frameX="-97" frameY="-25" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0005" x="2189" y="641" width="476" height="640" frameX="-97" frameY="-25" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0006" x="2695" y="0" width="607" height="631" frameX="0" frameY="-17" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0007" x="2695" y="0" width="607" height="631" frameX="0" frameY="-17" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0008" x="2189" y="1281" width="501" height="638" frameX="-60" frameY="-27" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0009" x="2189" y="1281" width="501" height="638" frameX="-60" frameY="-27" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0010" x="1521" y="1417" width="475" height="642" frameX="-86" frameY="-38" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf run0011" x="1521" y="1417" width="475" height="642" frameX="-86" frameY="-38" frameWidth="607" frameHeight="680" />
+  <SubTexture name="bf walk0000" x="433" y="1417" width="535" height="670" frameX="-9" frameY="-17" frameWidth="580" frameHeight="705" />
+  <SubTexture name="bf walk0001" x="1761" y="686" width="407" height="665" frameX="-29" frameY="-20" frameWidth="580" frameHeight="705" />
+  <SubTexture name="bf walk0002" x="0" y="1417" width="433" height="673" frameX="-19" frameY="-29" frameWidth="580" frameHeight="705" />
+  <SubTexture name="bf walk0003" x="443" y="714" width="579" height="689" frameX="-1" frameY="-12" frameWidth="580" frameHeight="705" />
+  <SubTexture name="bf walk0004" x="1761" y="0" width="428" height="686" frameX="-17" frameY="-11" frameWidth="580" frameHeight="705" />
+  <SubTexture name="bf walk0005" x="1022" y="714" width="436" height="687" frameX="-1" frameY="-18" frameWidth="580" frameHeight="705" />
+</TextureAtlas>
