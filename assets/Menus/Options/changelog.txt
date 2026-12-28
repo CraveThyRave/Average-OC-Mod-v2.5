@@ -1,21 +1,2 @@
-2.5 - REBOUNDS
-Added Rebound menu, Addition
-Added ShiftR Rebound, Addition
-Added Hodgepodge Rebound, Addition
-Added What The Fah Rebound, Addition
-Added Sunburnt Rebound, Addition
-Added 2 completion achievements, Addition
-Added 4 trophy attachments, Addition
-Added Rebound response dialogue to void, Addition
-Added Rebounds to music player, Addition
-Added 7 achievements, Addition
-Added BF skins to customization, Addition
-Added 4 BF Skins, Addition
-Added 4 void fetch quests, Addition
-Added coins to The Void, Addition
-Added Jumping to The Void, Addition
-Added Upper level to The Void, Addition
-Added Yoyai writings to Yoyai in void, Addition
-Added post Hush-Up! page, Addition
-Added Dev note for 100%, Addition
-DOWNSCROLL FIXES FOR HORRORLAND, Bugfix
+2.5 - HOTFIX
+Bugfixes, Bugfix
