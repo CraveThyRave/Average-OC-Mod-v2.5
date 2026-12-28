@@ -1,5 +1,5 @@
 {
-  "version": "2.5.74",
+  "version": "2.5.75",
   "files": [
     {
       "path": ".gitattributes",
@@ -14717,15 +14717,15 @@
     },
     {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 10923,
-      "sha256": "ba68333d0e549ad86f6011cf376d25a51bcb492831b579147671a55127552377",
-      "textSha256": "ba68333d0e549ad86f6011cf376d25a51bcb492831b579147671a55127552377"
+      "size": 11745,
+      "sha256": "6a681a5c218fa130a5829041e26a7453f0aae1f5b4ac196ccac65bfe56ba92d8",
+      "textSha256": "6a681a5c218fa130a5829041e26a7453f0aae1f5b4ac196ccac65bfe56ba92d8"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 779,
-      "sha256": "35bc5f98434e0ba7f8f76599ad885d1a8da4ccfc8c04a0839fc96e43d0b08374",
-      "textSha256": "d7a023c81ae733c2f6377ff75f025760a16a5b330065419f273d112e9439d31f"
+      "size": 774,
+      "sha256": "b534cedd6ffc1734d47b689360a0f9d683de5769510db5d3736bd38ffda36e2f",
+      "textSha256": "e9a4f3c84acb229f072a0f9c70de8a99e342166b5465889591d6c39ed66121b3"
     },
     {
       "path": "assets/Menus/Options/images/checkboxanim.png",
