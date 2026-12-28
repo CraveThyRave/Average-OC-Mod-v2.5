@@ -1,0 +1,193 @@
+{
+	"healthbar_colors": [
+		75,
+		48,
+		31
+	],
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": true,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1.05
+		},
+		"name": "bf-skin-gab",
+		"offset": {
+			"x": 9,
+			"y": -11
+		}
+	},
+	"position": [
+		0,
+		20
+	],
+	"icon_hud": "Auto",
+	"scale": 0.8,
+	"no_antialiasing": false,
+	"camera_position": [
+		210,
+		40
+	],
+	"image": "Characters/Boyfriend/bf-confused",
+	"sing_duration": 4,
+	"healthicon": "bf-skin-gab",
+	"flip_x": true,
+	"extra_images": [],
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singLEFTmiss",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singDOWNmiss",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singUPmiss",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singLEFT-alt",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singDOWN-alt",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "singUP-alt",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				4
+			],
+			"anim": "hey",
+			"fps": 12,
+			"name": "bf-confused gabby",
+			"indices": []
+		}
+	]
+}

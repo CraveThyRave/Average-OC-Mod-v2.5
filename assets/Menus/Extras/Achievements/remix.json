@@ -1,0 +1,82 @@
+[
+  {
+    "after": "AOM_full",
+    "tag": "Rebounds",
+    "title": "Beat the Average Remix Update",
+    "description": "Beat every Rebound.",
+    "coins": 200,
+    "icon": "rebounds",
+    "hint": "There's always more stories to be told."
+  },
+  {
+    "after": "AOM_full_FC",
+    "tag": "Rebounds_FC",
+    "title": "Beat the Average Remix Update [FC]",
+    "description": "Full combo every Rebound.",
+    "coins": 200,
+    "icon": "fcrebounds"
+  },
+  {
+    "after": "Gooning",
+    "tag": "SecondShift",
+    "title": "Okay bro we've been over this",
+    "description": "Press Shift+R while the logo is on screen in ShiftR Rebound.",
+    "coins": 50,
+    "icon": "second-shift",
+    "hint": "Okay, so I thought you'd learn before."
+  },
+  {
+    "after": "SecondShift",
+    "tag": "Fahnimals",
+    "title": "All the pretty kitties and puppies",
+    "description": "See every Fahnimal in What The Fah Rebound.",
+    "coins": 50,
+    "icon": "fahnimal-zoo",
+    "hint": "you ever been to a zoo before?"
+  },
+  {
+    "after": "Fahnimals",
+    "tag": "PhoenixSolo",
+    "title": "Oh how perfect you were...",
+    "description": "Miss 15 times during Phoenix's solo in Hodgepodge Rebound.",
+    "coins": 50,
+    "icon": "phoenix-solo",
+    "hint": "Pay attention to what he has to say."
+  },
+  {
+    "after": "PhoenixSolo",
+    "tag": "BFSkins",
+    "title": "Dress up!",
+    "description": "Unlock every BF skin.",
+    "coins": 50,
+    "icon": "bfskins",
+    "hint": "Ages old and new, shown through you."
+  },
+  {
+    "after": "VoidRunner",
+    "tag": "AppleTime",
+    "title": "Apple time!",
+    "description": "Give Fah a total of 10 apples in The Void.",
+    "coins": 100,
+    "icon": "apple-time",
+    "hint": "An apple a day keeps the... you know."
+  },
+  {
+    "after": "AppleTime",
+    "tag": "VoidFall",
+    "title": "Woaahhh woah woah!",
+    "description": "Fall three or more platform levels in The Void.",
+    "coins": 25,
+    "icon": "void-fall",
+    "hint": "Try not to get hurt, huh?"
+  },
+  {
+    "after": "VoidFall",
+    "tag": "ErrandBoy",
+    "title": "What a splendid little errand boy!",
+    "description": "Help Fah, Raven, Nola and Moth with their errands in The Void.",
+    "coins": 150,
+    "icon": "errand-boy",
+    "hint": "Why couldn't they just do it themself?"
+  }
+]

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sad.png">
+<SubTexture name="sad sing0000" x="0" y="0" width="367" height="1067" frameX="0" frameY="0" frameWidth="367" frameHeight="1067" />
+<SubTexture name="sad sing0001" x="367" y="0" width="367" height="1067" frameX="0" frameY="0" frameWidth="367" frameHeight="1067" />
+<SubTexture name="sad sing0002" x="734" y="0" width="367" height="1067" frameX="0" frameY="0" frameWidth="367" frameHeight="1067" />
+<SubTexture name="sad idle0000" x="1101" y="0" width="367" height="1067" frameX="0" frameY="0" frameWidth="367" frameHeight="1067" />
+</TextureAtlas>

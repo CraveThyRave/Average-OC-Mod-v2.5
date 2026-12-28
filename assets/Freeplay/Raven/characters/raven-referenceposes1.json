@@ -1,0 +1,140 @@
+{
+	"healthbar_colors": [
+		103,
+		72,
+		148
+	],
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1
+		},
+		"name": "ray",
+		"offset": {
+			"x": 0,
+			"y": 0
+		}
+	},
+	"icon_hud": "Auto",
+	"position": [
+		-208,
+		-100
+	],
+	"scale": 1,
+	"no_antialiasing": false,
+	"camera_position": [
+		280,
+		0
+	],
+	"image": "characters/raven/raven-referenceposes1",
+	"sing_duration": 3,
+	"healthicon": "ray",
+	"flip_x": false,
+	"extra_images": [
+		"characters/raven/raven"
+	],
+	"animations": [
+		{
+			"offsets": [
+				-2,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "raven idle"
+		},
+		{
+			"offsets": [
+				-26,
+				-2
+			],
+			"loop": false,
+			"anim": "singLEFT-alt",
+			"fps": 12,
+			"name": "raven-referenceposes1 singLEFT",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-13,
+				-8
+			],
+			"loop": false,
+			"anim": "singDOWN-alt",
+			"fps": 12,
+			"name": "raven-referenceposes1 singDOWN",
+			"indices": []
+		},
+		{
+			"offsets": [
+				8,
+				-1
+			],
+			"loop": false,
+			"anim": "singUP-alt",
+			"fps": 12,
+			"name": "raven-referenceposes1 singUP",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-95,
+				0
+			],
+			"loop": false,
+			"anim": "singRIGHT-alt",
+			"fps": 12,
+			"name": "raven-referenceposes1 singRIGHT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-70,
+				0
+			],
+			"fps": 12,
+			"anim": "singRIGHT2-alt",
+			"indices": [],
+			"name": "raven-referenceposes1 variant2 singRIGHT"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-10,
+				0
+			],
+			"fps": 12,
+			"anim": "singDOWN2-alt",
+			"indices": [],
+			"name": "raven-referenceposes1 variant2 singDOWN"
+		},
+		{
+			"offsets": [
+				11,
+				1
+			],
+			"loop": false,
+			"anim": "singUP2-alt",
+			"fps": 12,
+			"name": "raven-referenceposes1 variant2 singUP",
+			"indices": []
+		},
+		{
+			"offsets": [
+				5,
+				1
+			],
+			"loop": false,
+			"anim": "singLEFT2-alt",
+			"fps": 12,
+			"name": "raven-referenceposes1 variant2 singLEFT",
+			"indices": []
+		}
+	]
+}

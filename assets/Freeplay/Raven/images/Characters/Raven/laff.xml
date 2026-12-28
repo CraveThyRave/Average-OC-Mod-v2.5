@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="laff.png">
+	<SubTexture name="raven-p3-laff idle0000" x="0" y="0" width="522" height="1108" frameX="-309" frameY="-173" frameWidth="1080" frameHeight="1440" />
+</TextureAtlas>

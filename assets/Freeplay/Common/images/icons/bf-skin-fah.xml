@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bf-skin-fah.png">
+  <SubTexture name="idle0000" x="3" y="6" width="123" height="108" frameX="-13" frameY="-21" frameWidth="150" frameHeight="150" />
+  <SubTexture name="lose0000" x="149" y="1" width="127" height="114" frameX="-11" frameY="-18" frameWidth="150" frameHeight="150" />
+  <SubTexture name="win0000" x="300" y="0" width="122" height="111" frameX="-14" frameY="-19" frameWidth="150" frameHeight="150" />
+</TextureAtlas>

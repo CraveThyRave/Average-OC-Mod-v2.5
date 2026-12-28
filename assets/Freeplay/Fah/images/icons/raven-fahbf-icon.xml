@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-fahbf-icon.png">
+<SubTexture name="win0000" x="248" y="232" width="123" height="97" frameX="-5" frameY="-13" frameWidth="131" frameHeight="120" />
+<SubTexture name="win0001" x="0" y="232" width="126" height="100" frameX="-4" frameY="-11" frameWidth="131" frameHeight="120" />
+<SubTexture name="win0002" x="257" y="0" width="126" height="102" frameX="-5" frameY="-9" frameWidth="131" frameHeight="120" />
+<SubTexture name="lose0000" x="0" y="120" width="124" height="112" frameX="-5" frameY="-5" frameWidth="140" frameHeight="120" />
+<SubTexture name="lose0001" x="128" y="0" width="129" height="115" frameX="-4" frameY="-2" frameWidth="140" frameHeight="120" />
+<SubTexture name="lose0002" x="0" y="0" width="128" height="120" frameX="-6" frameY="0" frameWidth="140" frameHeight="120" />
+<SubTexture name="idle0000" x="124" y="120" width="129" height="104" frameX="0" frameY="-2" frameWidth="132" frameHeight="120" />
+<SubTexture name="idle0001" x="257" y="102" width="124" height="102" frameX="-4" frameY="-3" frameWidth="132" frameHeight="120" />
+<SubTexture name="idle0002" x="126" y="232" width="122" height="98" frameX="-5" frameY="-4" frameWidth="132" frameHeight="120" />
+</TextureAtlas>

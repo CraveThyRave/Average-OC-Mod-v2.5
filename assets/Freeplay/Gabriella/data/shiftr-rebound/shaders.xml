@@ -1,0 +1,4438 @@
+<Modchart>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	<Init>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	
+	
+	
+	
+	
+	
+	
+	
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Shader camHUD="true" shader="Voiid/MirrorRepeatEffect" camGame="true" camOther="false" enabled="true" color="#546F95" name="Mirrored pan, rotation and zoom" preset="Burnout: slow lens bump">
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="x" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="y" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="zoom" value="1"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="angle" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="aomEffectMix" value="1"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		</Shader>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	
+	
+	
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Shader camHUD="true" shader="Voiid/MirrorRepeatEffect" camGame="true" camOther="false" enabled="true" color="#546F95" name="Mirrored pan, rotation and zoom 2" preset="Edgy: quick lens bump">
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="x" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="y" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="zoom" value="1"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="angle" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="aomEffectMix" value="1"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		</Shader>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Shader camHUD="true" shader="Voiid/BloomEffect" camGame="true" camOther="false" enabled="true" color="#546F95" name="Voiid brightness burst" preset="TKO: brightness burst">
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="strength" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="effect" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="contrast" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="brightness" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="aomEffectMix" value="1"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		</Shader>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	
+	
+	
+	
+	
+		
+		
+		
+		
+		
+		<Shader camHUD="true" shader="Voiid/BarrelBlurEffectWithMirror" camGame="true" camOther="false" enabled="true" color="#546F95" name="Mirrored lens bend and zoom" preset="Banger: lens kick">
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="barrel" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="doChroma" value="1"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="zoom" value="1"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="angle" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="x" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="y" value="0"/>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			<Property name="aomEffectMix" value="1"/>
+			
+			
+			
+			
+			
+		
+		
+		
+		
+		
+		</Shader>
+		
+		
+		
+		
+		
+	
+	
+	
+	
+		
+		<Shader camHUD="true" shader="Voiid/BarrelBlurEffectWithMirror" camGame="true" camOther="false" enabled="true" color="#546F95" name="Mirrored lens bend and zoom 2" preset="TKO: lens bump">
+			
+			
+			<Property name="barrel" value="0"/>
+			
+			
+			<Property name="doChroma" value="0"/>
+			
+			
+			<Property name="zoom" value="1"/>
+			
+			
+			<Property name="angle" value="0"/>
+			
+			
+			<Property name="x" value="0"/>
+			
+			
+			<Property name="y" value="0"/>
+			
+			
+			<Property name="aomEffectMix" value="1"/>
+			
+		
+		</Shader>
+		
+		
+		<Shader camHUD="true" shader="Voiid/MirrorEffect" camGame="false" camOther="false" enabled="true" color="#546F95" name="Transparent edge echoes" preset="Fisticuffs: note edge echo">
+			
+			
+			<Property name="stretch" value="0"/>
+			
+			
+			<Property name="stretchY" value="0"/>
+			
+			
+			<Property name="aomEffectMix" value="1"/>
+			
+		
+		</Shader>
+		
+	
+		<Shader camHUD="true" shader="Voiid/BloomEffect" camGame="true" camOther="false" enabled="true" color="#546F95" name="Voiid brightness burst 2" preset="Burnout / Edgy / Ruckus: brightness and color burst">
+			<Property name="strength" value="0"/>
+			<Property name="effect" value="0"/>
+			<Property name="contrast" value="0"/>
+			<Property name="brightness" value="0"/>
+			<Property name="aomEffectMix" value="1"/>
+		</Shader>
+		<Shader camHUD="true" shader="Voiid/ChromAbEffect" camGame="true" camOther="false" enabled="true" color="#546F95" name="Voiid red and blue split" preset="Burnout / Edgy / Ruckus: brightness and color burst">
+			<Property name="strength" value="0"/>
+			<Property name="aomEffectMix" value="1"/>
+		</Shader>
+		<Shader camHUD="true" shader="Voiid/MirrorRepeatEffect" camGame="true" camOther="false" enabled="true" color="#546F95" name="Mirrored pan, rotation and zoom 3" preset="Boxing Gladiators: lens bump">
+			<Property name="x" value="0"/>
+			<Property name="y" value="0"/>
+			<Property name="zoom" value="1"/>
+			<Property name="angle" value="0"/>
+			<Property name="aomEffectMix" value="1"/>
+		</Shader>
+		<Shader camHUD="true" shader="Voiid/ChromAbEffect" camGame="true" camOther="false" enabled="true" color="#546F95" name="Voiid red and blue split 2" preset="Color split burst">
+			<Property name="strength" value="0"/>
+			<Property name="aomEffectMix" value="1"/>
+		</Shader>
+	</Init>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	<Events>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="384" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="388" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="392" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="396" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="400" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="404" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="408" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="412" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="416" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="420" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="424" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="428" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="432" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="436" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="440" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="444" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="448" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="452" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="456" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="460" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="464" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="468" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="472" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="476" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="480" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="484" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="488" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="492" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="496" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="500" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.92" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="504" property="zoom" time="4" ease="cubeIn" startValue="1" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom" step="508" property="zoom" time="4" ease="cubeOut" startValue="0.92" preset="Burnout: slow lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	
+	
+	
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="512" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="513" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="520" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="521" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="528" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="529" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="536" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="537" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="544" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="545" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="552" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="553" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="560" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="561" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="568" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="569" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="576" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="577" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="584" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="585" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="592" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="593" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="600" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="601" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="608" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="609" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="616" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="617" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="624" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="625" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="512" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="512" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="520" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="520" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="528" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="528" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="536" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="536" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="544" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="544" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="552" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="552" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="560" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="560" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="568" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="568" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="576" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="576" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="584" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="584" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="592" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="592" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="600" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="600" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="608" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="608" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="616" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="616" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="624" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="624" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0.88" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="632" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="633" property="zoom" time="3" ease="cubeOut" startValue="0.88" preset="Edgy: quick lens bump"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="632" property="strength" time="16" ease="cubeOut" startValue="3" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst" step="632" property="effect" time="16" ease="cubeOut" startValue="0.2" preset="TKO: brightness burst"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	
+	
+	
+	
+	
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="832" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="832" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="840" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="840" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="848" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="848" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="856" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="856" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="864" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="864" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="872" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="872" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="880" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="880" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="888" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="888" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="896" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="896" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="904" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="904" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="912" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="912" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="920" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="920" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="928" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="928" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="936" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="936" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="944" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="944" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="952" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="952" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="960" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="960" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="968" property="zoom" time="8" ease="cubeOut" startValue="0.84" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="968" property="barrel" time="8" ease="cubeOut" startValue="-2" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		
+	
+	
+	
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="976" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="976" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="980" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="980" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="984" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="984" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="988" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="988" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="992" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="992" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="996" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="996" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1000" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1000" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1004" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1004" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1008" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1008" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1012" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1012" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1016" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1016" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1020" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1020" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1024" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1024" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1028" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1028" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1032" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1032" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1036" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1036" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1040" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1040" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1044" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1044" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1048" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1048" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1052" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1052" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1056" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1056" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1060" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1060" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1064" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1064" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1068" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1068" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1072" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1072" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1076" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1076" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1080" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1080" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1084" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1084" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1088" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1088" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1092" property="zoom" time="8" ease="cubeOut" startValue="0.88" preset="Banger: lens kick"/>
+		
+		
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1092" property="barrel" time="8" ease="cubeOut" startValue="-1.5" preset="Banger: lens kick"/>
+		
+		
+	
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1104" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1104" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1108" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1108" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1112" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1112" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1116" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1116" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1120" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1120" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1124" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1124" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1128" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1128" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1132" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1132" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1136" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1136" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1140" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1140" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1144" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1144" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1148" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1148" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1152" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1152" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1156" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1156" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1160" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1160" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1164" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1164" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1168" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1168" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1172" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1172" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1176" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1176" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1180" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1180" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1184" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1184" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1188" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1188" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1192" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1192" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1196" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1196" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1200" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1200" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1204" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1204" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1208" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1208" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1212" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1212" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1216" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1216" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1220" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1220" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1224" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1224" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1228" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1228" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1232" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1232" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1236" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1236" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1240" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1240" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1244" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1244" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1248" property="zoom" time="8" ease="cubeOut" startValue="0.864" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom" step="1248" property="barrel" time="8" ease="cubeOut" startValue="-1.7" preset="Banger: lens kick"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1493" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1497" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1501" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1505" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1509" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1513" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1517" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1521" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1525" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1529" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1533" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1537" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1541" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1545" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1549" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1553" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1557" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1561" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1565" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1569" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1573" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1577" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1581" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1585" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1589" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1593" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1597" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1601" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1605" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1609" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0.8" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1613" property="zoom" time="4" ease="cubeIn" startValue="1" preset="TKO: lens bump"/>
+		
+		
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored lens bend and zoom 2" step="1617" property="zoom" time="4" ease="cubeOut" startValue="0.8" preset="TKO: lens bump"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1493" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1493" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1501" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1501" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1509" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1509" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1517" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1517" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1525" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1525" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1533" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1533" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1541" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1541" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1549" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1549" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1557" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1557" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1565" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1565" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1573" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1573" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1581" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1581" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1589" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1589" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1597" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1597" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1605" property="stretch" time="5" ease="cubeOut" startValue="0.004" preset="Fisticuffs: note edge echo"/>
+		
+		
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Transparent edge echoes" step="1605" property="stretchY" time="5" ease="cubeOut" startValue="0.008" preset="Fisticuffs: note edge echo"/>
+		
+	
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1634" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1634" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1634" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1642" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1642" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1642" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1650" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1650" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1650" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1658" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1658" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1658" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1666" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1666" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1666" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1674" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1674" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1674" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1682" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1682" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1682" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1690" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1690" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1690" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1698" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1698" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1698" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1706" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1706" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1706" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1714" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1714" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1714" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1722" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1722" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1722" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1730" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1730" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1730" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1738" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1738" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1738" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1746" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1746" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1746" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1754" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1754" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1754" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1762" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1762" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1762" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1770" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1770" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1770" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1778" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1778" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1778" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1786" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1786" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1786" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1794" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1794" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1794" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1802" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1802" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1802" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1810" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1810" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1810" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1818" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1818" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1818" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1826" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1826" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1826" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1834" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1834" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1834" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1842" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1842" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1842" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1850" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1850" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1850" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1858" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1858" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1858" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1866" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1866" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1866" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1874" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1874" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1874" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1882" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1882" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1882" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1890" property="effect" time="16" ease="cubeOut" startValue="0.1" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid brightness burst 2" step="1890" property="strength" time="16" ease="cubeOut" startValue="3" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split" step="1890" property="strength" time="16" ease="cubeOut" startValue="0.002" preset="Burnout / Edgy / Ruckus: brightness and color burst"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1634" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1635" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1642" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1643" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1650" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1651" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1658" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1659" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1666" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1667" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1674" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1675" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1682" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1683" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1690" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1691" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1698" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1699" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1706" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1707" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1714" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1715" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1722" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1723" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1730" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1731" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1738" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1739" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1746" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1747" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1754" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1755" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1762" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1763" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1770" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1771" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1778" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1779" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1786" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1787" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1794" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1795" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1802" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1803" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1810" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1811" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1818" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1819" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1826" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1827" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1834" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1835" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1842" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1843" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1850" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1851" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1858" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1859" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1866" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1867" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1874" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1875" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1882" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1883" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0.84" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1890" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Boxing Gladiators: lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 3" step="1891" property="zoom" time="3.8" ease="cubeOut" startValue="0.84" preset="Boxing Gladiators: lens bump"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="1924" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="1932" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="1940" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="1948" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="1956" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="1964" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="1972" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="1980" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="1988" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="1996" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="2004" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="2012" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="2020" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="2028" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="2036" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0" timeBasis="seconds" type="tweenShaderProperty" name="Voiid red and blue split 2" step="2044" property="strength" time="16" ease="voiidDecay" startValue="0.003" preset="Color split burst"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1924" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1925" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1932" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1933" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1940" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1941" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1948" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1949" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1956" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1957" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1964" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1965" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1972" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1973" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1980" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1981" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1988" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1989" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1996" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="1997" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2004" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2005" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2012" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2013" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2020" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2021" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2028" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2029" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2036" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2037" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+		<Event value="0.85" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2044" property="zoom" time="1" ease="cubeIn" startValue="1" preset="Edgy: quick lens bump"/>
+		<Event value="1" timeBasis="seconds" type="tweenShaderProperty" name="Mirrored pan, rotation and zoom 2" step="2045" property="zoom" time="3" ease="cubeOut" startValue="0.85" preset="Edgy: quick lens bump"/>
+	</Events>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</Modchart>

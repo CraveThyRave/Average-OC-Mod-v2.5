@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="apple.png" aomPadding="4">
+  <SubTexture name="apple 10000" x="4" y="180" width="173" height="163" frameX="-10" frameY="-12" frameWidth="194" frameHeight="178" />
+  <SubTexture name="apple 10001" x="4" y="4" width="183" height="168" frameX="-11" frameY="-10" frameWidth="194" frameHeight="178" />
+  <SubTexture name="apple 10002" x="195" y="4" width="174" height="170" frameX="-11" frameY="-5" frameWidth="194" frameHeight="178" />
+  <SubTexture name="apple 20000" x="351" y="331" width="149" height="138" frameX="-8" frameY="-15" frameWidth="173" frameHeight="168" />
+  <SubTexture name="apple 20001" x="185" y="182" width="158" height="142" frameX="0" frameY="-11" frameWidth="173" frameHeight="168" />
+  <SubTexture name="apple 20002" x="351" y="182" width="150" height="141" frameX="-6" frameY="-9" frameWidth="173" frameHeight="168" />
+  <SubTexture name="apple 30000" x="4" y="351" width="138" height="134" frameX="-24" frameY="-16" frameWidth="193" frameHeight="158" />
+  <SubTexture name="apple 30001" x="377" y="4" width="131" height="146" frameX="-31" frameY="0" frameWidth="193" frameHeight="158" />
+  <SubTexture name="apple 30002" x="185" y="332" width="132" height="141" frameX="-29" frameY="-3" frameWidth="193" frameHeight="158" />
+</TextureAtlas>

@@ -1,0 +1,50 @@
+{
+	"healthbar_colors": [
+		103,
+		72,
+		148
+	],
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1
+		},
+		"name": "ray",
+		"offset": {
+			"x": 0,
+			"y": 0
+		}
+	},
+	"icon_hud": "Auto",
+	"position": [
+		-250,
+		-100
+	],
+	"scale": 1.09,
+	"no_antialiasing": false,
+	"camera_position": [
+		280,
+		0
+	],
+	"image": "Characters/Raven/raven-serious",
+	"sing_duration": 3,
+	"healthicon": "ray",
+	"flip_x": false,
+	"extra_images": [],
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "seriousstill",
+			"indices": [],
+			"offsets": [
+				-44,
+				-30
+			],
+			"fps": 12,
+			"loop": false
+		}
+	]
+}

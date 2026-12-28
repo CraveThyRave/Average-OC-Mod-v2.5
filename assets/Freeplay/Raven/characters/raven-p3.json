@@ -1,0 +1,259 @@
+{
+	"healthbar_colors": [
+		103,
+		72,
+		148
+	],
+	"position": [
+		-210,
+		-120
+	],
+	"icon_hud": "Auto",
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": false,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1
+		},
+		"name": "p3",
+		"offset": {
+			"x": 0,
+			"y": 0
+		}
+	},
+	"no_antialiasing": false,
+	"scale": 1,
+	"image": "Characters/Raven/raven-p3",
+	"camera_position": [
+		240,
+		30
+	],
+	"sing_duration": 3,
+	"healthicon": "p3",
+	"flip_x": false,
+	"animations": [
+		{
+			"offsets": [
+				-2,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "danceLeft",
+			"name": "raven-p3 danceLEFT",
+			"indices": []
+		},
+		{
+			"offsets": [
+				107,
+				-22
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"name": "raven-p3 left",
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			]
+		},
+		{
+			"offsets": [
+				-12,
+				-40
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"name": "raven-p3 down",
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			]
+		},
+		{
+			"offsets": [
+				-14,
+				-22
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"name": "raven-p3 up",
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			]
+		},
+		{
+			"offsets": [
+				-49,
+				-23
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"name": "raven-p3 right",
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			]
+		},
+		{
+			"offsets": [
+				-2,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "danceRight",
+			"name": "raven-p3 danceRIGHT",
+			"indices": []
+		},
+		{
+			"offsets": [
+				99,
+				-24
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFTmiss",
+			"name": "raven-p3 leftMISS",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-2,
+				-30
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWNmiss",
+			"name": "raven-p3 downMISS",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-12,
+				-20
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUPmiss",
+			"name": "raven-p3 upMISS",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-71,
+				-22
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHTmiss",
+			"name": "raven-p3 rightMISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "raven-referenceposes1 singLEFT"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "raven-referenceposes1 singDOWN"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "raven-referenceposes1 singUP"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "raven-referenceposes1 singRIGHT"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12,
+			"anim": "singRIGHT2-alt",
+			"indices": [],
+			"name": "raven-referenceposes1 variant2 singRIGHT"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12,
+			"anim": "singDOWN2-alt",
+			"indices": [],
+			"name": "raven-referenceposes1 variant2 singDOWN"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12,
+			"anim": "singUP2-alt",
+			"indices": [],
+			"name": "raven-referenceposes1 variant2 singUP"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-20
+			],
+			"fps": 12,
+			"anim": "singLEFT2-alt",
+			"indices": [],
+			"name": "raven-referenceposes1 variant2 singLEFT"
+		}
+	],
+	"extra_images": [
+		"characters/raven/raven-referenceposes1"
+	]
+}

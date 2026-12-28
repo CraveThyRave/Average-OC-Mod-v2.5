@@ -1,0 +1,61 @@
+{
+	"healthbar_colors": [
+		81,
+		166,
+		233
+	],
+	"icon_settings": {
+		"animations": [],
+		"preview": {
+			"player": true,
+			"downscroll": false,
+			"layout": "fah",
+			"scale": 1.05
+		},
+		"name": "bf",
+		"offset": {
+			"x": 9,
+			"y": -11
+		}
+	},
+	"position": [
+		0,
+		20
+	],
+	"icon_hud": "Auto",
+	"scale": 0.8,
+	"no_antialiasing": false,
+	"camera_position": [
+		210,
+		40
+	],
+	"image": "Characters/Boyfriend/bf-end",
+	"sing_duration": 4,
+	"healthicon": "bf",
+	"flip_x": true,
+	"extra_images": [],
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "bf-end idle-norm",
+			"indices": [],
+			"offsets": [
+				10,
+				4
+			],
+			"fps": 12,
+			"loop": false
+		},
+		{
+			"anim": "mic-die",
+			"name": "bf-end normal-mic-die",
+			"indices": [],
+			"offsets": [
+				10,
+				4
+			],
+			"fps": 12,
+			"loop": false
+		}
+	]
+}

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="gabby-bf-fah.png" aomPadding="4">
+<SubTexture name="gabby-bf-fah up-alt0000" x="887" y="669" width="251" height="322" frameX="-46" frameY="-71" frameWidth="313" frameHeight="423" />
+<SubTexture name="gabby-bf-fah up-alt0001" x="1157" y="382" width="260" height="367" frameX="-26" frameY="-32" frameWidth="313" frameHeight="423" />
+<SubTexture name="gabby-bf-fah up-alt0002" x="276" y="731" width="281" height="334" frameX="-6" frameY="-63" frameWidth="313" frameHeight="423" />
+<SubTexture name="gabby-bf-fah down-alt0000" x="1021" y="1689" width="244" height="284" frameX="-78" frameY="-44" frameWidth="353" frameHeight="331" />
+<SubTexture name="gabby-bf-fah down-alt0001" x="721" y="1651" width="292" height="262" frameX="-38" frameY="-61" frameWidth="353" frameHeight="331" />
+<SubTexture name="gabby-bf-fah down-alt0002" x="1045" y="1414" width="305" height="267" frameX="-27" frameY="-58" frameWidth="353" frameHeight="331" />
+<SubTexture name="gabby-bf-fah right-alt0000" x="1397" y="1027" width="253" height="319" frameX="-46" frameY="-77" frameWidth="321" frameHeight="412" />
+<SubTexture name="gabby-bf-fah right-alt0001" x="1157" y="4" width="277" height="370" frameX="-20" frameY="-23" frameWidth="321" frameHeight="412" />
+<SubTexture name="gabby-bf-fah right-alt0002" x="596" y="669" width="283" height="345" frameX="0" frameY="-40" frameWidth="321" frameHeight="412" />
+<SubTexture name="gabby-bf-fah left-alt0000" x="1358" y="1680" width="273" height="296" frameX="-66" frameY="-21" frameWidth="395" frameHeight="325" />
+<SubTexture name="gabby-bf-fah left-alt0001" x="229" y="419" width="359" height="304" frameX="-25" frameY="-7" frameWidth="395" frameHeight="325" />
+<SubTexture name="gabby-bf-fah left-alt0002" x="698" y="384" width="361" height="277" frameX="-11" frameY="-22" frameWidth="395" frameHeight="325" />
+<SubTexture name="gabby-bf-fah up-miss0000" x="698" y="4" width="223" height="372" frameX="-25" frameY="-28" frameWidth="278" frameHeight="419" />
+<SubTexture name="gabby-bf-fah up-miss0001" x="929" y="4" width="220" height="371" frameX="-32" frameY="-24" frameWidth="278" frameHeight="419" />
+<SubTexture name="gabby-bf-fah down-miss0000" x="4" y="421" width="209" height="302" frameX="-71" frameY="-49" frameWidth="305" frameHeight="370" />
+<SubTexture name="gabby-bf-fah down-miss0001" x="565" y="1022" width="227" height="318" frameX="-50" frameY="-23" frameWidth="305" frameHeight="370" />
+<SubTexture name="gabby-bf-fah left-miss0000" x="887" y="999" width="230" height="322" frameX="-46" frameY="-33" frameWidth="311" frameHeight="355" />
+<SubTexture name="gabby-bf-fah left-miss0001" x="1146" y="757" width="243" height="322" frameX="-31" frameY="-27" frameWidth="311" frameHeight="355" />
+<SubTexture name="gabby-bf-fah right-miss0000" x="276" y="1073" width="227" height="316" frameX="-46" frameY="-30" frameWidth="312" frameHeight="382" />
+<SubTexture name="gabby-bf-fah right-miss0001" x="1425" y="688" width="214" height="331" frameX="-72" frameY="-23" frameWidth="312" frameHeight="382" />
+<SubTexture name="gabby-bf-fah up0000" x="229" y="4" width="220" height="407" frameX="-18" frameY="-6" frameWidth="265" frameHeight="442" />
+<SubTexture name="gabby-bf-fah up0001" x="4" y="4" width="217" height="409" frameX="-19" frameY="-3" frameWidth="265" frameHeight="442" />
+<SubTexture name="gabby-bf-fah up0002" x="457" y="4" width="233" height="376" frameX="-21" frameY="-41" frameWidth="265" frameHeight="442" />
+<SubTexture name="gabby-bf-fah down0000" x="4" y="1400" width="204" height="302" frameX="-69" frameY="-32" frameWidth="304" frameHeight="353" />
+<SubTexture name="gabby-bf-fah down0001" x="219" y="1716" width="229" height="286" frameX="-32" frameY="-44" frameWidth="304" frameHeight="353" />
+<SubTexture name="gabby-bf-fah down0002" x="4" y="1710" width="207" height="300" frameX="-69" frameY="-33" frameWidth="304" frameHeight="353" />
+<SubTexture name="gabby-bf-fah right0000" x="250" y="1397" width="220" height="311" frameX="-50" frameY="-25" frameWidth="334" frameHeight="345" />
+<SubTexture name="gabby-bf-fah right0001" x="1442" y="4" width="202" height="335" frameX="-81" frameY="0" frameWidth="334" frameHeight="345" />
+<SubTexture name="gabby-bf-fah right0002" x="511" y="1348" width="202" height="314" frameX="-63" frameY="-23" frameWidth="334" frameHeight="345" />
+<SubTexture name="gabby-bf-fah left0000" x="4" y="1078" width="238" height="314" frameX="-32" frameY="-28" frameWidth="302" frameHeight="350" />
+<SubTexture name="gabby-bf-fah left0001" x="1125" y="1087" width="242" height="319" frameX="-16" frameY="-30" frameWidth="302" frameHeight="350" />
+<SubTexture name="gabby-bf-fah left0002" x="1375" y="1354" width="234" height="318" frameX="-27" frameY="-20" frameWidth="302" frameHeight="350" />
+<SubTexture name="gabby-bf-fah idle0000" x="4" y="731" width="264" height="339" frameX="-25" frameY="-9" frameWidth="312" frameHeight="362" />
+<SubTexture name="gabby-bf-fah idle0001" x="800" y="1329" width="237" height="314" frameX="-37" frameY="-35" frameWidth="312" frameHeight="362" />
+<SubTexture name="gabby-bf-fah idle0002" x="478" y="1670" width="213" height="287" frameX="-47" frameY="-60" frameWidth="312" frameHeight="362" />
+<SubTexture name="gabby-bf-fah idle0003" x="1442" y="347" width="207" height="333" frameX="-46" frameY="-15" frameWidth="312" frameHeight="362" />
+</TextureAtlas>

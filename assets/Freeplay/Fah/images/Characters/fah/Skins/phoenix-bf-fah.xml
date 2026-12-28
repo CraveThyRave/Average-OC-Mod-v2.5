@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="phoenix-bf-fah.png" aomPadding="4">
+<SubTexture name="phoenix-bf-fah miss-up0000" x="502" y="4" width="231" height="368" frameX="-52" frameY="-38" frameWidth="300" frameHeight="406" />
+<SubTexture name="phoenix-bf-fah miss-up0001" x="252" y="4" width="242" height="369" frameX="-45" frameY="-26" frameWidth="300" frameHeight="406" />
+<SubTexture name="phoenix-bf-fah miss-down0000" x="4" y="1767" width="218" height="323" frameX="-85" frameY="-32" frameWidth="318" frameHeight="397" />
+<SubTexture name="phoenix-bf-fah miss-down0001" x="536" y="2424" width="221" height="315" frameX="-72" frameY="-45" frameWidth="318" frameHeight="397" />
+<SubTexture name="phoenix-bf-fah miss-left0000" x="4" y="741" width="221" height="340" frameX="-42" frameY="0" frameWidth="293" frameHeight="341" />
+<SubTexture name="phoenix-bf-fah miss-left0001" x="536" y="2747" width="220" height="315" frameX="-40" frameY="-19" frameWidth="293" frameHeight="341" />
+<SubTexture name="phoenix-bf-fah miss-right0000" x="510" y="1762" width="203" height="324" frameX="-46" frameY="-28" frameWidth="347" frameHeight="397" />
+<SubTexture name="phoenix-bf-fah miss-right0001" x="4" y="2098" width="188" height="317" frameX="-84" frameY="-30" frameWidth="347" frameHeight="397" />
+<SubTexture name="phoenix-bf-fah up0000" x="502" y="380" width="245" height="361" frameX="-30" frameY="-12" frameWidth="275" frameHeight="423" />
+<SubTexture name="phoenix-bf-fah up0001" x="4" y="4" width="240" height="372" frameX="-32" frameY="-3" frameWidth="275" frameHeight="423" />
+<SubTexture name="phoenix-bf-fah up0002" x="4" y="384" width="236" height="349" frameX="-31" frameY="-24" frameWidth="275" frameHeight="423" />
+<SubTexture name="phoenix-bf-fah down0000" x="510" y="1430" width="225" height="324" frameX="-53" frameY="-27" frameWidth="315" frameHeight="384" />
+<SubTexture name="phoenix-bf-fah down0001" x="300" y="2748" width="227" height="313" frameX="-43" frameY="-37" frameWidth="315" frameHeight="384" />
+<SubTexture name="phoenix-bf-fah down0002" x="536" y="749" width="211" height="334" frameX="-56" frameY="-16" frameWidth="315" frameHeight="384" />
+<SubTexture name="phoenix-bf-fah left0000" x="230" y="1767" width="223" height="319" frameX="-51" frameY="-15" frameWidth="328" frameHeight="342" />
+<SubTexture name="phoenix-bf-fah left0001" x="4" y="3070" width="236" height="307" frameX="-45" frameY="-26" frameWidth="328" frameHeight="342" />
+<SubTexture name="phoenix-bf-fah left0002" x="268" y="3069" width="227" height="311" frameX="-52" frameY="-21" frameWidth="328" frameHeight="342" />
+<SubTexture name="phoenix-bf-fah right0000" x="252" y="381" width="197" height="352" frameX="-36" frameY="-11" frameWidth="303" frameHeight="399" />
+<SubTexture name="phoenix-bf-fah right0001" x="492" y="1095" width="204" height="327" frameX="-71" frameY="-40" frameWidth="303" frameHeight="399" />
+<SubTexture name="phoenix-bf-fah right0002" x="4" y="1089" width="190" height="337" frameX="-54" frameY="-26" frameWidth="303" frameHeight="399" />
+<SubTexture name="phoenix-bf-fah idle0000" x="202" y="1095" width="282" height="329" frameX="-28" frameY="-22" frameWidth="313" frameHeight="366" />
+<SubTexture name="phoenix-bf-fah idle0001" x="4" y="2751" width="256" height="311" frameX="-38" frameY="-45" frameWidth="313" frameHeight="366" />
+<SubTexture name="phoenix-bf-fah idle0002" x="503" y="3070" width="228" height="301" frameX="-54" frameY="-49" frameWidth="313" frameHeight="366" />
+<SubTexture name="phoenix-bf-fah idle0003" x="300" y="2424" width="228" height="316" frameX="-51" frameY="-34" frameWidth="313" frameHeight="366" />
+<SubTexture name="phoenix-bf-fah down-alt0000" x="4" y="4019" width="270" height="288" frameX="-84" frameY="-68" frameWidth="371" frameHeight="407" />
+<SubTexture name="phoenix-bf-fah down-alt0001" x="337" y="4321" width="306" height="260" frameX="-52" frameY="-96" frameWidth="371" frameHeight="407" />
+<SubTexture name="phoenix-bf-fah down-alt0002" x="4" y="4321" width="325" height="280" frameX="-29" frameY="-77" frameWidth="371" frameHeight="407" />
+<SubTexture name="phoenix-bf-fah up-alt0000" x="314" y="4016" width="248" height="297" frameX="-67" frameY="-35" frameWidth="320" frameHeight="419" />
+<SubTexture name="phoenix-bf-fah up-alt0001" x="233" y="749" width="295" height="338" frameX="-23" frameY="0" frameWidth="320" frameHeight="419" />
+<SubTexture name="phoenix-bf-fah up-alt0002" x="230" y="2094" width="311" height="322" frameX="-9" frameY="-10" frameWidth="320" frameHeight="419" />
+<SubTexture name="phoenix-bf-fah left-alt0000" x="370" y="3702" width="287" height="306" frameX="-93" frameY="-31" frameWidth="441" frameHeight="337" />
+<SubTexture name="phoenix-bf-fah left-alt0001" x="370" y="3388" width="351" height="306" frameX="-60" frameY="-20" frameWidth="441" frameHeight="337" />
+<SubTexture name="phoenix-bf-fah left-alt0002" x="4" y="3388" width="358" height="310" frameX="-47" frameY="-9" frameWidth="441" frameHeight="337" />
+<SubTexture name="phoenix-bf-fah right-alt0000" x="4" y="2424" width="288" height="319" frameX="-35" frameY="-36" frameWidth="355" frameHeight="390" />
+<SubTexture name="phoenix-bf-fah right-alt0001" x="4" y="3706" width="302" height="305" frameX="-14" frameY="-45" frameWidth="355" frameHeight="390" />
+<SubTexture name="phoenix-bf-fah right-alt0002" x="202" y="1432" width="300" height="327" frameX="0" frameY="-26" frameWidth="355" frameHeight="390" />
+</TextureAtlas>

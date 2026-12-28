@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="apple-tree.png" aomPadding="4">
+  <SubTexture name="apple-tree grow0000" x="3180" y="752" width="130" height="169" frameX="-396" frameY="-967" frameWidth="791" frameHeight="1140" />
+  <SubTexture name="apple-tree grow0001" x="2961" y="752" width="211" height="109" frameX="-355" frameY="-1025" frameWidth="791" frameHeight="1140" />
+  <SubTexture name="apple-tree grow0002" x="2961" y="4" width="362" height="740" frameX="-267" frameY="-399" frameWidth="791" frameHeight="1140" />
+  <SubTexture name="apple-tree grow0003" x="2269" y="4" width="684" height="1140" frameX="-46" frameY="0" frameWidth="791" frameHeight="1140" />
+  <SubTexture name="apple-tree grow0004" x="4" y="4" width="772" height="1059" frameX="-19" frameY="-77" frameWidth="791" frameHeight="1140" />
+  <SubTexture name="apple-tree grow0005" x="784" y="4" width="755" height="1049" frameX="0" frameY="-81" frameWidth="791" frameHeight="1140" />
+  <SubTexture name="apple-tree idle0000" x="4" y="4" width="772" height="1059" frameX="-19" frameY="-77" frameWidth="791" frameHeight="1140" />
+  <SubTexture name="apple-tree idle0001" x="784" y="4" width="755" height="1049" frameX="0" frameY="-81" frameWidth="791" frameHeight="1140" />
+  <SubTexture name="apple-tree idle0002" x="1547" y="4" width="714" height="1038" frameX="-22" frameY="-88" frameWidth="791" frameHeight="1140" />
+</TextureAtlas>

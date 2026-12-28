@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="raven-serious.png">
+	<SubTexture name="seriousstill0001" x="365" y="184" width="311" height="780" frameX="-190" frameY="-76" frameWidth="750" frameHeight="1000" />
+</TextureAtlas>

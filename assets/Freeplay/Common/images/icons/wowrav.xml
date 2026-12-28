@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="wowrav.png">
+  <SubTexture name="idle0000" x="0" y="0" width="136" height="137" frameX="-7" frameY="-6" frameWidth="150" frameHeight="150" />
+  <SubTexture name="lose0000" x="0" y="0" width="136" height="137" frameX="-7" frameY="-6" frameWidth="150" frameHeight="150" />
+  <SubTexture name="win0000" x="0" y="0" width="136" height="137" frameX="-7" frameY="-6" frameWidth="150" frameHeight="150" />
+</TextureAtlas>

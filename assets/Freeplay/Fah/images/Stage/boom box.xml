@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="boom box.png">
+<SubTexture name="boom box idle0000" x="570" y="0" width="293" height="472" frameX="0" frameY="-21" frameWidth="294" frameHeight="496" />
+<SubTexture name="boom box idle0001" x="282" y="0" width="288" height="483" frameX="-5" frameY="-13" frameWidth="294" frameHeight="496" />
+<SubTexture name="boom box idle0002" x="0" y="0" width="282" height="488" frameX="-12" frameY="0" frameWidth="294" frameHeight="496" />
+</TextureAtlas>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="mouth.png">
+<SubTexture name="mouth left0000" x="180" y="157" width="180" height="141" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth left0001" x="360" y="0" width="180" height="128" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth left0002" x="360" y="128" width="180" height="125" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth down0000" x="0" y="0" width="180" height="157" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth down0001" x="180" y="0" width="180" height="151" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth down0002" x="0" y="157" width="180" height="143" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth right0000" x="0" y="300" width="180" height="121" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth right0001" x="180" y="300" width="180" height="109" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth right0002" x="360" y="300" width="180" height="104" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth up0000" x="0" y="421" width="180" height="88" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth up0001" x="180" y="421" width="180" height="88" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+<SubTexture name="mouth up0002" x="360" y="421" width="180" height="83" frameX="0" frameY="0" frameWidth="180" frameHeight="157" />
+</TextureAtlas>

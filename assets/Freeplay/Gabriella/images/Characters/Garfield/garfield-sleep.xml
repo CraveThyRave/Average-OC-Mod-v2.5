@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="garfield-sleep.png"><SubTexture name="garfield-sleep bopper0000" x="0" y="0" width="604" height="404" frameX="0" frameY="0" frameWidth="604" frameHeight="404" />
+<SubTexture name="garfield-sleep bopper0001" x="604" y="0" width="604" height="404" frameX="0" frameY="0" frameWidth="604" frameHeight="404" />
+<SubTexture name="garfield-sleep bopper0002" x="1208" y="0" width="604" height="404" frameX="0" frameY="0" frameWidth="604" frameHeight="404" />
+<SubTexture name="garfield-sleep bopper0003" x="1812" y="0" width="604" height="404" frameX="0" frameY="0" frameWidth="604" frameHeight="404" />
+</TextureAtlas>

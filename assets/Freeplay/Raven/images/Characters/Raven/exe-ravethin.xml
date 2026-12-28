@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="exe-ravethin.png" aomPadding="4">
+<SubTexture name="exe-ravethin 10000" x="4" y="2524" width="468" height="1088" frameX="0" frameY="-206" frameWidth="797" frameHeight="1297" />
+<SubTexture name="exe-ravethin 20000" x="667" y="2465" width="530" height="1110" frameX="-5" frameY="-187" frameWidth="797" frameHeight="1297" />
+<SubTexture name="exe-ravethin 30000" x="720" y="4" width="551" height="1121" frameX="-8" frameY="-169" frameWidth="797" frameHeight="1297" />
+<SubTexture name="exe-ravethin 40000" x="667" y="1302" width="565" height="1155" frameX="-21" frameY="-137" frameWidth="797" frameHeight="1297" />
+<SubTexture name="exe-ravethin 50000" x="4" y="1302" width="655" height="1214" frameX="-30" frameY="-77" frameWidth="797" frameHeight="1297" />
+<SubTexture name="exe-ravethin 60000" x="4" y="4" width="708" height="1290" frameX="-89" frameY="0" frameWidth="797" frameHeight="1297" />
+<SubTexture name="exe-ravethin right0000" x="1205" y="2465" width="40" height="49" frameX="-69" frameY="0" frameWidth="109" frameHeight="68" />
+<SubTexture name="exe-ravethin right0001" x="1205" y="2614" width="38" height="34" frameX="-56" frameY="-10" frameWidth="109" frameHeight="68" />
+<SubTexture name="exe-ravethin up0000" x="1240" y="1133" width="32" height="38" frameX="-55" frameY="-8" frameWidth="109" frameHeight="68" />
+<SubTexture name="exe-ravethin up0001" x="1251" y="2614" width="24" height="27" frameX="-49" frameY="-26" frameWidth="109" frameHeight="68" />
+<SubTexture name="exe-ravethin down0000" x="1205" y="2656" width="59" height="27" frameX="-17" frameY="-41" frameWidth="109" frameHeight="68" />
+<SubTexture name="exe-ravethin down0001" x="1205" y="2691" width="59" height="23" frameX="-21" frameY="-33" frameWidth="109" frameHeight="68" />
+<SubTexture name="exe-ravethin left0000" x="1205" y="2522" width="63" height="39" frameX="0" frameY="-19" frameWidth="109" frameHeight="68" />
+<SubTexture name="exe-ravethin left0001" x="1205" y="2569" width="49" height="37" frameX="-18" frameY="-22" frameWidth="109" frameHeight="68" />
+</TextureAtlas>
