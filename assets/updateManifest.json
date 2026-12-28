@@ -1,26 +1,12 @@
 {
   "format": 2,
-  "version": "2.5.79",
-  "baseVersion": "2.5.78",
+  "version": "2.5.80",
+  "baseVersion": "2.5.79",
   "files": [
     {
-      "path": "assets/Menus/Options/changelog-history.json",
-      "size": 11926,
-      "sha256": "effd8573ed246d13e546b3ea250945de1e092e88b611d6f684aed36d56122612",
-      "textSha256": "effd8573ed246d13e546b3ea250945de1e092e88b611d6f684aed36d56122612",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Menus/Options/changelog.txt",
-      "size": 53,
-      "sha256": "d2d67c30c337f69dde274d030d5d5dc193a9b2e60211787e157ae71e0c7726b3",
-      "textSha256": "1cd2bae7dd0c111f31d009c1e7fa178dc1f2dca963de496d9059928131856bc6",
-      "change": "changed"
-    },
-    {
       "path": "Average OC Mod.exe",
-      "size": 65591296,
-      "sha256": "19b2674545107df77cbfaeddd7ee96896e8fd42dab1ccc6bb92fbbd340af77c1",
+      "size": 65591808,
+      "sha256": "d1844ac9b19161b5f914ec95b03c161bf3ff933822ebf0c4dcfbf563d849cf8f",
       "change": "changed"
     }
   ],
