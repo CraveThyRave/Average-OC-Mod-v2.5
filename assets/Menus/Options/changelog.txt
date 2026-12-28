@@ -1,2 +1,2 @@
-2.5 - HOTFIX
-Bugfixes, Bugfix
+2.5 - merry Halloween?
+fixed bugs in week2, Bugfix
