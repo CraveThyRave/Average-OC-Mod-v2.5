@@ -1,4 +1,4 @@
-2.5 - Merry Bugfix!
+2.5 - REBOUNDS
 Added Rebound menu, Addition
 Added ShiftR Rebound, Addition
 Added Hodgepodge Rebound, Addition
