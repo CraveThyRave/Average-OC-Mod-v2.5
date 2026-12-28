@@ -1,10 +1,10 @@
 {
   "format": 2,
-  "version": "2.5.83",
-  "manifestSize": 1665,
-  "manifestSha256": "ab43deb6c5f87e9a76dfa06cdecc2bd641f3bc77e262626416f06c5152a178c1",
+  "version": "2.5.84",
+  "manifestSize": 284,
+  "manifestSha256": "6cf0c3e9c92b20f388115cc73ae725b1894c71de92f3cf3e07c4e3ce45e7a2cb",
   "inventorySize": 717023,
-  "inventorySha256": "92c0a4797e7e44a86a8d7b5585ea790c003dbca484963be6dad5b1cba959b7e3",
-  "releaseRef": "aom-delta-build-83",
-  "sourceCommit": "aedd62aa528eec2f235e8742cc4c81eba78eaef1"
+  "inventorySha256": "8c5e40ca139b620a0794fee9e867e3d5256804593ee239c65c308aae42a4b089",
+  "releaseRef": "aom-delta-build-84",
+  "sourceCommit": "45007f0b4fc5ad7a8aaef960f4ae45e81575952e"
 }
