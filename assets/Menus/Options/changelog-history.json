@@ -98,5 +98,9 @@
   {
     "version": "2.5.83",
     "notes": "2.5 - Happy bugfixing\nTried to optimize shaders a bit to run on lower end computers, Bugfix\nAdjusted some dev texts, Bugfix\nAdded something, Bugfix"
+  },
+  {
+    "version": "2.5.86",
+    "notes": "2.5 - Small small update\nMoved week6 bar if using keypresser, Bugfix\nTried to further optimize visible opponent notes, Bugfix\nChanged logo opacity if using middle scroll, Bugfix\nAdded 2 completion achievements for beating all of Basegame Fah Mix, Addition\nChanged one loading text, Bugfix\nAdded descriptions for powerups in Militus' shop, Bugfix\nAdded 1 powerup, Addition\nReworked Week5 icons, Overhaul\nAdded achievement categories, Overhaul\nFixed misspelling of Achievements, Bugfix\nFixed some icon FPS, Bugfix"
   }
 ]

@@ -1,4 +1,12 @@
-2.5 - Happy bugfixing
-Tried to optimize shaders a bit to run on lower end computers, Bugfix
-Adjusted some dev texts, Bugfix
-Added something, Bugfix
+2.5 - Small small update
+Moved week6 bar if using keypresser, Bugfix
+Tried to further optimize visible opponent notes, Bugfix
+Changed logo opacity if using middle scroll, Bugfix
+Added 2 completion achievements for beating all of Basegame Fah Mix, Addition
+Changed one loading text, Bugfix
+Added descriptions for powerups in Militus' shop, Bugfix
+Added 1 powerup, Addition
+Reworked Week5 icons, Overhaul
+Added achievement categories, Overhaul
+Fixed misspelling of Achievements, Bugfix
+Fixed some icon FPS, Bugfix

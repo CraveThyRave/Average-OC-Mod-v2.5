@@ -1,12 +1,186 @@
 {
   "format": 2,
-  "version": "2.5.85",
-  "baseVersion": "2.5.84",
+  "version": "2.5.86",
+  "baseVersion": "2.5.85",
   "files": [
     {
+      "path": "assets/Fah Mix/Basegame/Week 5/data/cocoa/cocoa.json",
+      "size": 41076,
+      "sha256": "b755f165a37c4d5c6ccafc0377693567caa5d6be39eb4554ff68031aad998bb8",
+      "textSha256": "b755f165a37c4d5c6ccafc0377693567caa5d6be39eb4554ff68031aad998bb8",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/data/eggnog/eggnog.json",
+      "size": 39450,
+      "sha256": "1d1faf2f885d1a60efbe5f8b6ea7b792d328138d4400e89be6a03493407b3aa1",
+      "textSha256": "1d1faf2f885d1a60efbe5f8b6ea7b792d328138d4400e89be6a03493407b3aa1",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/icons/week5 icons.png",
+      "size": 864688,
+      "sha256": "685f1d0f029658146d6e8ca55a448edadb757864a54b7771034c98886747156e",
+      "change": "added"
+    },
+    {
+      "path": "assets/Fah Mix/Basegame/Week 5/images/icons/week5 icons.xml",
+      "size": 2716,
+      "sha256": "b4583195265bc17f5dfc0f31152c120ebf6c8bfbb2fd813058fe27d2b0cc92d8",
+      "textSha256": "e954054d80ad572152cf68fde65ab00d3a84305a722d1aa703c53e5a861d1f19",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/achievements sign.png",
+      "size": 149285,
+      "sha256": "c60a20be9404c5091538a514e3092d1feec15da0bca5045275fbada0a520f459",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/achievements sign.xml",
+      "size": 397,
+      "sha256": "b45b63f28f2c743b171db936bc66bcaa457d7a056336fc01750a95b9f85ecbd5",
+      "textSha256": "dc041dcd5cf038262f1bbe3e1238bbb3124fdf541bada982ccada483b69295e0",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/FC/CharacterMix.png",
+      "size": 29182,
+      "sha256": "2cab0806743d3f72c161d8164e116798087adfa8c9c541aa0b809b1d7271fc3c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/normal/CharacterMix.png",
+      "size": 24460,
+      "sha256": "5be63ec38420e82adf0229b32be909d0a4d5703141afa1b5787e8efde866f5bd",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/board.png",
+      "size": 3531,
+      "sha256": "3406b3278df58641dd706084165a1a42c70ab4e828b6dd911b85b4bfbf6fba93",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/calendar.png",
+      "size": 13659,
+      "sha256": "9515d04b72fc87e7b6d8519607207dc650d4cf0f778ef5c7483dff447c24323c",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/completion.png",
+      "size": 19735,
+      "sha256": "b62efcc81208a703a2ee5c0a3e5b06b611209e8d0e431454f4df5c9ad0f7757d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/extras.png",
+      "size": 13754,
+      "sha256": "69a931cbd9f314e8bd944cd852a0f0e1bfb41cf1adcd45f7e876aa7fc1acdb61",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/fah-mix.png",
+      "size": 14949,
+      "sha256": "02ab67c3b32d0acdcd1c1fc8ea9ab2fb875ba80914b1ea2ce19e5065e59c5419",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/freeplay.png",
+      "size": 14213,
+      "sha256": "57dde4819a3501e746cc2cda3d620902d3be4fbb13a348318a6e67aeb004cff5",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/menu.png",
+      "size": 11970,
+      "sha256": "8a727e8306f4c59e5841a5490e13134da0f3839288d41f333c77025336f006b1",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/minigames.png",
+      "size": 18097,
+      "sha256": "9f0cc9efe327d12a59bc1a3669dfd01609c928484f97f8d3a6bc0382bf3c222d",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/mirror.png",
+      "size": 13531,
+      "sha256": "8b0806889c3b224156adc6cd904db912406a3867b76b3c1bf87a19211d7aa762",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/misc.png",
+      "size": 14025,
+      "sha256": "94becf9cea65c540f99188b06ac574c1027f9157162aad54e67231519a3f68b4",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/post-game.png",
+      "size": 14355,
+      "sha256": "fa1de24356e163b0bf64eb123699ee817d64d2c6d33e4afdb7a1be380af9330a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/rebound.png",
+      "size": 14075,
+      "sha256": "dd2b4a5c2acff23f93d5620815a308ec6591d166b4bcf99db73a2f142fd137ca",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/rope.png",
+      "size": 22703,
+      "sha256": "78941bec4835d43eb73f6de9dc924f557d5b66c0b59493ab6f97d18303ce7800",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/settings.png",
+      "size": 18044,
+      "sha256": "26564c3ddb4c9bc24af561d6de5314e2411ad0ec6804320afac34f67392e6e90",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/shop.png",
+      "size": 11828,
+      "sha256": "e56bbef179440b6fd4b43bf86fa1f2b8fb4ad90fc037210ce1cd5c4b8bb635aa",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/sections/void.png",
+      "size": 13609,
+      "sha256": "5afc9faabeab03654e381912356f660accbcc39ca37614b12c858329b871e5e8",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Shop/images/powerups/detraction.png",
+      "size": 12821,
+      "sha256": "d14dbc0242700c3bda19db71f22752fd1e69236f2b4867410ed8d2c1e41e6b07",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Extras/Shop/images/powerups/detractioncoin.png",
+      "size": 15813,
+      "sha256": "ab879f3049fe68fc03e135bac1323841975e69779ddda6df762e5acb9989e136",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Options/changelog-history.json",
+      "size": 12823,
+      "sha256": "f7f1540ee7260b82822c1c19001854a84364678dde7e3b920212475a6f6d3772",
+      "textSha256": "f7f1540ee7260b82822c1c19001854a84364678dde7e3b920212475a6f6d3772",
+      "change": "changed"
+    },
+    {
+      "path": "assets/Menus/Options/changelog.txt",
+      "size": 522,
+      "sha256": "0868ac0efbda12fce9201843a3239101d4df583ab51d8312ca3a7cfdb0be4e8d",
+      "textSha256": "1aa424f4af24fbd47d59a2c5fb4501a58356e0ba682d8a3b026952467f3d8985",
+      "change": "changed"
+    },
+    {
       "path": "Average OC Mod.exe",
-      "size": 65644544,
-      "sha256": "4f418ff8d9bbbee05d40d3d2e21c15db4ea59aae7dafd8ac69b11c4d263897c1",
+      "size": 65769984,
+      "sha256": "bed69fb73603e1c46259a0a1815fc73284d3f8548f8a0f947447df096b2ead31",
       "change": "changed"
     }
   ],
