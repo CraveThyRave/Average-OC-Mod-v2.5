@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="week5 icons.png">
+<SubTexture name="week5 icons mom-win0000" x="0" y="203" width="236" height="199" frameX="-1" frameY="-6" frameWidth="243" frameHeight="213" />
+<SubTexture name="week5 icons mom-win0001" x="204" y="402" width="230" height="193" frameX="-3" frameY="-8" frameWidth="243" frameHeight="213" />
+<SubTexture name="week5 icons mom-win0002" x="201" y="0" width="235" height="202" frameX="-2" frameY="0" frameWidth="243" frameHeight="213" />
+<SubTexture name="week5 icons mom-idle0000" x="0" y="597" width="241" height="189" frameX="-2" frameY="-15" frameWidth="243" frameHeight="213" />
+<SubTexture name="week5 icons mom-idle0001" x="241" y="597" width="237" height="187" frameX="-6" frameY="-16" frameWidth="243" frameHeight="213" />
+<SubTexture name="week5 icons mom-idle0002" x="639" y="0" width="229" height="192" frameX="-12" frameY="-21" frameWidth="243" frameHeight="213" />
+<SubTexture name="week5 icons mom-lose0000" x="478" y="597" width="239" height="174" frameX="0" frameY="-25" frameWidth="243" frameHeight="213" />
+<SubTexture name="week5 icons mom-lose0001" x="868" y="0" width="236" height="174" frameX="-2" frameY="-25" frameWidth="243" frameHeight="213" />
+<SubTexture name="week5 icons mom-lose0002" x="868" y="345" width="228" height="163" frameX="-8" frameY="-31" frameWidth="243" frameHeight="213" />
+<SubTexture name="week5 icons idle0000" x="639" y="192" width="194" height="188" frameX="-19" frameY="-9" frameWidth="220" frameHeight="207" />
+<SubTexture name="week5 icons idle0001" x="0" y="402" width="204" height="195" frameX="-11" frameY="-12" frameWidth="220" frameHeight="207" />
+<SubTexture name="week5 icons idle0002" x="436" y="197" width="203" height="194" frameX="-12" frameY="-12" frameWidth="220" frameHeight="207" />
+<SubTexture name="week5 icons lose0000" x="434" y="402" width="198" height="178" frameX="-9" frameY="-3" frameWidth="220" frameHeight="207" />
+<SubTexture name="week5 icons lose0001" x="639" y="380" width="208" height="188" frameX="0" frameY="-9" frameWidth="220" frameHeight="207" />
+<SubTexture name="week5 icons lose0002" x="868" y="174" width="207" height="171" frameX="-13" frameY="-5" frameWidth="220" frameHeight="207" />
+<SubTexture name="week5 icons win0000" x="436" y="0" width="203" height="197" frameX="-14" frameY="-5" frameWidth="220" frameHeight="207" />
+<SubTexture name="week5 icons win0001" x="0" y="0" width="201" height="203" frameX="-14" frameY="0" frameWidth="220" frameHeight="207" />
+<SubTexture name="week5 icons win0002" x="236" y="203" width="197" height="188" frameX="-10" frameY="-11" frameWidth="220" frameHeight="207" />
+</TextureAtlas>
