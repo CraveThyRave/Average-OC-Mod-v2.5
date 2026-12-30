@@ -1,12 +1,7 @@
-2.5 - Small small update
-Moved week6 bar if using keypresser, Bugfix
-Tried to further optimize visible opponent notes, Bugfix
-Changed logo opacity if using middle scroll, Bugfix
-Added 2 completion achievements for beating all of Basegame Fah Mix, Addition
-Changed one loading text, Bugfix
-Added descriptions for powerups in Militus' shop, Bugfix
-Added 1 powerup, Addition
-Reworked Week5 icons, Overhaul
-Added achievement categories, Overhaul
-Fixed misspelling of Achievements, Bugfix
-Fixed some icon FPS, Bugfix
+2.5 - Small small update x2
+Added 2 achievements, Bugfix
+Fixed 2 crashes, Bugfix
+Fixed an issue with the live updater, Bugfix
+Added area logos after beating freeplay, Bugfix
+Fixed weird little part of main menu? Idk, Bugfix
+Added results screen/pause looker for skins, Bugfix

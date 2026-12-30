@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bf head spin.png">
+<SubTexture name="bf head spin idle0000" x="443" y="602" width="362" height="296" frameX="-91" frameY="-4" frameWidth="541" frameHeight="304" />
+<SubTexture name="bf head spin idle0001" x="0" y="0" width="372" height="301" frameX="-101" frameY="-3" frameWidth="541" frameHeight="304" />
+<SubTexture name="bf head spin idle0002" x="372" y="0" width="443" height="301" frameX="-98" frameY="-1" frameWidth="541" frameHeight="304" />
+<SubTexture name="bf head spin idle0003" x="0" y="301" width="418" height="301" frameX="-100" frameY="0" frameWidth="541" frameHeight="304" />
+<SubTexture name="bf head spin idle0004" x="418" y="301" width="383" height="298" frameX="-80" frameY="-4" frameWidth="541" frameHeight="304" />
+<SubTexture name="bf head spin idle0005" x="815" y="0" width="418" height="301" frameX="-26" frameY="0" frameWidth="541" frameHeight="304" />
+<SubTexture name="bf head spin idle0006" x="0" y="602" width="443" height="301" frameX="0" frameY="-1" frameWidth="541" frameHeight="304" />
+<SubTexture name="bf head spin idle0007" x="815" y="301" width="372" height="301" frameX="-68" frameY="-3" frameWidth="541" frameHeight="304" />
+</TextureAtlas>

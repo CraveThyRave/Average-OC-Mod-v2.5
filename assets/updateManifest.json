@@ -1,186 +1,187 @@
 {
   "format": 2,
-  "version": "2.5.86",
-  "baseVersion": "2.5.85",
+  "version": "2.5.87",
+  "baseVersion": "2.5.86",
   "files": [
     {
-      "path": "assets/Fah Mix/Basegame/Week 5/data/cocoa/cocoa.json",
-      "size": 41076,
-      "sha256": "b755f165a37c4d5c6ccafc0377693567caa5d6be39eb4554ff68031aad998bb8",
-      "textSha256": "b755f165a37c4d5c6ccafc0377693567caa5d6be39eb4554ff68031aad998bb8",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 5/data/eggnog/eggnog.json",
-      "size": 39450,
-      "sha256": "1d1faf2f885d1a60efbe5f8b6ea7b792d328138d4400e89be6a03493407b3aa1",
-      "textSha256": "1d1faf2f885d1a60efbe5f8b6ea7b792d328138d4400e89be6a03493407b3aa1",
-      "change": "changed"
-    },
-    {
-      "path": "assets/Fah Mix/Basegame/Week 5/images/icons/week5 icons.png",
-      "size": 864688,
-      "sha256": "685f1d0f029658146d6e8ca55a448edadb757864a54b7771034c98886747156e",
+      "path": "assets/Freeplay/Common/images/icons/fah-normal-ludem.png",
+      "size": 151037,
+      "sha256": "170ce61191441b2a8d68aa6de89be5a6743df3a40fcad7daa607862466f514fa",
       "change": "added"
     },
     {
-      "path": "assets/Fah Mix/Basegame/Week 5/images/icons/week5 icons.xml",
-      "size": 2716,
-      "sha256": "b4583195265bc17f5dfc0f31152c120ebf6c8bfbb2fd813058fe27d2b0cc92d8",
-      "textSha256": "e954054d80ad572152cf68fde65ab00d3a84305a722d1aa703c53e5a861d1f19",
+      "path": "assets/Freeplay/Common/images/icons/fah-normal-ludem.xml",
+      "size": 1441,
+      "sha256": "bb06203d66d150f406c8cfecd0e6045d090f3ea0d7a44572c01291e51e8ac2f6",
+      "textSha256": "16f0fa9ec854d543a9ad854819d2106bdf8506db5718b5131c1d794150a03994",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/achievements sign.png",
-      "size": 149285,
-      "sha256": "c60a20be9404c5091538a514e3092d1feec15da0bca5045275fbada0a520f459",
+      "path": "assets/Freeplay/Common/images/icons/fah-pixel-ludem.png",
+      "size": 23030,
+      "sha256": "9d0aed2e4660bed738c9b84918a898a767e2104986dd493362e9bcda838b8ea4",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/achievements sign.xml",
-      "size": 397,
-      "sha256": "b45b63f28f2c743b171db936bc66bcaa457d7a056336fc01750a95b9f85ecbd5",
-      "textSha256": "dc041dcd5cf038262f1bbe3e1238bbb3124fdf541bada982ccada483b69295e0",
+      "path": "assets/Freeplay/Common/images/icons/fah-pixel-ludem.xml",
+      "size": 1426,
+      "sha256": "7ac988346d4f7083db623ce396ba1144485c4553f376666fba5d5260c90c6839",
+      "textSha256": "1e846694d022f04558e0c35dd657c28fab88d13465a09329c26cee3fca3b21ce",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/FC/CharacterMix.png",
-      "size": 29182,
-      "sha256": "2cab0806743d3f72c161d8164e116798087adfa8c9c541aa0b809b1d7271fc3c",
+      "path": "assets/Freeplay/Common/images/icons/ludem-dare-bf-fah.png",
+      "size": 119849,
+      "sha256": "976954cf039b7e22d165305e37ed585518a6ad2202bf154d5557d13887a01575",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/normal/CharacterMix.png",
-      "size": 24460,
-      "sha256": "5be63ec38420e82adf0229b32be909d0a4d5703141afa1b5787e8efde866f5bd",
+      "path": "assets/Freeplay/Common/images/icons/ludem-dare-bf-fah.xml",
+      "size": 1429,
+      "sha256": "71bf20d1ce6600518978c06bcf182f9cfcd89d0a8dfb2c16692aa3ab8cbb9f60",
+      "textSha256": "3bad84e485a090490ba29542588cff46e7893fcd240fd8e44da3edee9aa6f4b7",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/board.png",
-      "size": 3531,
-      "sha256": "3406b3278df58641dd706084165a1a42c70ab4e828b6dd911b85b4bfbf6fba93",
+      "path": "assets/Freeplay/Common/images/icons/ludem-dare-bf.png",
+      "size": 35328,
+      "sha256": "f4d3400567c2e737ba0eaae2ecbb795ccd4f0dd4c9b7ed3ca4ba02ab2c82ff2e",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/calendar.png",
-      "size": 13659,
-      "sha256": "9515d04b72fc87e7b6d8519607207dc650d4cf0f778ef5c7483dff447c24323c",
+      "path": "assets/Menus/Customization/Fah Friendly/sounds/blake-0.ogg",
+      "size": 32913,
+      "sha256": "68c3bf0ff090d745f186382f33c1a7129001adf159cce53bc82d72a0eb078044",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/completion.png",
-      "size": 19735,
-      "sha256": "b62efcc81208a703a2ee5c0a3e5b06b611209e8d0e431454f4df5c9ad0f7757d",
+      "path": "assets/Menus/Customization/Fah Friendly/sounds/blake-2.ogg",
+      "size": 49831,
+      "sha256": "daff43c0491fe22fc43b16e00e43c2ac099eeff86e4ed5359e57e55bd027b92c",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/extras.png",
-      "size": 13754,
-      "sha256": "69a931cbd9f314e8bd944cd852a0f0e1bfb41cf1adcd45f7e876aa7fc1acdb61",
+      "path": "assets/Menus/Customization/Fah Friendly/sounds/blake-7.ogg",
+      "size": 24608,
+      "sha256": "afc80d1ab483c1e67dc5fbd0d658eeb4c589b435abd2c7143fc3d47097f9d790",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/fah-mix.png",
-      "size": 14949,
-      "sha256": "02ab67c3b32d0acdcd1c1fc8ea9ab2fb875ba80914b1ea2ce19e5065e59c5419",
+      "path": "assets/Menus/Extras/Achievements/BlakesSong.png",
+      "size": 23356,
+      "sha256": "36e37ddec8f1f7a7727e6de7a0c7a84cd2f928b67ca2a63eda58110c4d914824",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/freeplay.png",
-      "size": 14213,
-      "sha256": "57dde4819a3501e746cc2cda3d620902d3be4fbb13a348318a6e67aeb004cff5",
+      "path": "assets/Menus/Extras/Achievements/GameJam.png",
+      "size": 11768,
+      "sha256": "8ff15dccf3ace399eddfbfa4fcbfdb236763bbba9ec759d2b987673aca43196c",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/menu.png",
-      "size": 11970,
-      "sha256": "8a727e8306f4c59e5841a5490e13134da0f3839288d41f333c77025336f006b1",
+      "path": "assets/Menus/Extras/Achievements/pin.png",
+      "size": 43025,
+      "sha256": "154b89cffdc6d48d17907330e93a519e01cc99ebc9eb390200be8485f77682b1",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/minigames.png",
-      "size": 18097,
-      "sha256": "9f0cc9efe327d12a59bc1a3669dfd01609c928484f97f8d3a6bc0382bf3c222d",
+      "path": "assets/Menus/Extras/Achievements/pin.xml",
+      "size": 361,
+      "sha256": "2895f630ee4e4ad23a39d216200802172555827196eff8be3fc716215c34f51b",
+      "textSha256": "b2a08f01952368e11d3daf796b34126c26fa6643931bb5c594768cae2606c754",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/mirror.png",
-      "size": 13531,
-      "sha256": "8b0806889c3b224156adc6cd904db912406a3867b76b3c1bf87a19211d7aa762",
+      "path": "assets/Menus/Gameplay HUD/Results/images/bf head spin.png",
+      "size": 230338,
+      "sha256": "2c9f00a28df6428a3c4aa9799ea12aebccff19a6addc689b255d3d03f527d25a",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/misc.png",
-      "size": 14025,
-      "sha256": "94becf9cea65c540f99188b06ac574c1027f9157162aad54e67231519a3f68b4",
+      "path": "assets/Menus/Gameplay HUD/Results/images/bf head spin.xml",
+      "size": 1254,
+      "sha256": "d25f9693997b7d123bba7d4716eb7caccb79cdbd935c855898e3ae728cca18fa",
+      "textSha256": "42b9cc8c7e0329e9c0e76d24d9e37409da03fc01dfb2c8558a7c6790878077a3",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/post-game.png",
-      "size": 14355,
-      "sha256": "fa1de24356e163b0bf64eb123699ee817d64d2c6d33e4afdb7a1be380af9330a",
+      "path": "assets/Menus/Gameplay Menus/Pause/images/looksie/ludthing.png",
+      "size": 38039,
+      "sha256": "bfb7f17a9ef1cffbf16b34eb430e9512855ef5097e7cba8522d5da8b5277e686",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/rebound.png",
-      "size": 14075,
-      "sha256": "dd2b4a5c2acff23f93d5620815a308ec6591d166b4bcf99db73a2f142fd137ca",
+      "path": "assets/Menus/Main Menu/Freeplay Guide/close.png",
+      "size": 45250,
+      "sha256": "16d588fd1f0bbba7a8fcfd267d85c849e0097709cfaa964c5c7ca0c8002bc40f",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/rope.png",
-      "size": 22703,
-      "sha256": "78941bec4835d43eb73f6de9dc924f557d5b66c0b59493ab6f97d18303ce7800",
+      "path": "assets/Menus/Main Menu/Freeplay Guide/fahmixeslogo.png",
+      "size": 374238,
+      "sha256": "6d7970d073543955f2e1b7885a1b847b37bb6ff9890cee3e65e3c57404280a78",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/settings.png",
-      "size": 18044,
-      "sha256": "26564c3ddb4c9bc24af561d6de5314e2411ad0ec6804320afac34f67392e6e90",
+      "path": "assets/Menus/Main Menu/Freeplay Guide/notice.png",
+      "size": 14646,
+      "sha256": "bd9dd6ecb88f52a65b8aa1f31fa23690f66407ed9201933ba20f3cd18dc3ae8e",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/shop.png",
-      "size": 11828,
-      "sha256": "e56bbef179440b6fd4b43bf86fa1f2b8fb4ad90fc037210ce1cd5c4b8bb635aa",
+      "path": "assets/Menus/Main Menu/Freeplay Guide/open.png",
+      "size": 49258,
+      "sha256": "43da3c08abff18b589d3bed6af8bbad07d59e40c42d016c59c2a1309b9d4e0bf",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Achievements/sections/void.png",
-      "size": 13609,
-      "sha256": "5afc9faabeab03654e381912356f660accbcc39ca37614b12c858329b871e5e8",
+      "path": "assets/Menus/Main Menu/Freeplay Guide/reblogo.png",
+      "size": 308532,
+      "sha256": "8a10f0d5dc3a2a2360a55a71312bd6c6c11293d11072177befa3c4f6d83b7aa0",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Shop/images/powerups/detraction.png",
-      "size": 12821,
-      "sha256": "d14dbc0242700c3bda19db71f22752fd1e69236f2b4867410ed8d2c1e41e6b07",
+      "path": "assets/Menus/Main Menu/Freeplay Guide/shoplogo.png",
+      "size": 231821,
+      "sha256": "1dff24bd2fcee5d01be7de5f45e0cd61864489e5e5bf8de6de77a48124aa60dc",
       "change": "added"
     },
     {
-      "path": "assets/Menus/Extras/Shop/images/powerups/detractioncoin.png",
-      "size": 15813,
-      "sha256": "ab879f3049fe68fc03e135bac1323841975e69779ddda6df762e5acb9989e136",
+      "path": "assets/Menus/Main Menu/Freeplay Guide/voidlogo.png",
+      "size": 296363,
+      "sha256": "d7e967182b3e81785d58e0728701e3e3b72360a1799892fdad6a476cf0b1155a",
+      "change": "added"
+    },
+    {
+      "path": "assets/Menus/Main Menu/Sidebar/sidebar-plain.png",
+      "size": 18892,
+      "sha256": "ad21eddbe0d2824848debd837ee22edc03061ffdc47dfdea221d94b7abef5cd4",
       "change": "added"
     },
     {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 12823,
-      "sha256": "f7f1540ee7260b82822c1c19001854a84364678dde7e3b920212475a6f6d3772",
-      "textSha256": "f7f1540ee7260b82822c1c19001854a84364678dde7e3b920212475a6f6d3772",
+      "size": 13154,
+      "sha256": "f3e428eda0ba4d12c17debb0aed48d98d7e9f32a127a9e3862202a032934b073",
+      "textSha256": "f3e428eda0ba4d12c17debb0aed48d98d7e9f32a127a9e3862202a032934b073",
       "change": "changed"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 522,
-      "sha256": "0868ac0efbda12fce9201843a3239101d4df583ab51d8312ca3a7cfdb0be4e8d",
-      "textSha256": "1aa424f4af24fbd47d59a2c5fb4501a58356e0ba682d8a3b026952467f3d8985",
+      "size": 281,
+      "sha256": "59c28b6c047856f8e9a05574a7e1234153cff3718da6d72118af18b71b6a03de",
+      "textSha256": "7b831aa0bd8ca83d09868d48eab8432488ab605d6ccf367cdd1d1f4f58c5c129",
       "change": "changed"
     },
     {
+      "path": "assets/Menus/Startup/Intro/sounds/Blakey Blake.ogg",
+      "size": 586785,
+      "sha256": "3a21ba5d011a31b9a14db7b6bd6c038a96ecbf2af3f15f0ba6de8032b9015cab",
+      "change": "added"
+    },
+    {
       "path": "Average OC Mod.exe",
-      "size": 65769984,
-      "sha256": "bed69fb73603e1c46259a0a1815fc73284d3f8548f8a0f947447df096b2ead31",
+      "size": 66117120,
+      "sha256": "19ba57885a7e0d32bd04f46fc44cca31755270bffa2b4d9629a76ddb68c0a318",
       "change": "changed"
     }
   ],

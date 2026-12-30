@@ -1,5 +1,5 @@
 {
-  "version": "2.5.86",
+  "version": "2.5.87",
   "files": [
     {
       "path": ".gitattributes",
@@ -6067,6 +6067,28 @@
       "textSha256": "a6bca09ed61477cc0b2bd0a5f6b80344e7e0fdeb5972e49f539055767e380ec8"
     },
     {
+      "path": "assets/Freeplay/Common/images/icons/fah-normal-ludem.png",
+      "size": 151037,
+      "sha256": "170ce61191441b2a8d68aa6de89be5a6743df3a40fcad7daa607862466f514fa"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/fah-normal-ludem.xml",
+      "size": 1441,
+      "sha256": "bb06203d66d150f406c8cfecd0e6045d090f3ea0d7a44572c01291e51e8ac2f6",
+      "textSha256": "16f0fa9ec854d543a9ad854819d2106bdf8506db5718b5131c1d794150a03994"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/fah-pixel-ludem.png",
+      "size": 23030,
+      "sha256": "9d0aed2e4660bed738c9b84918a898a767e2104986dd493362e9bcda838b8ea4"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/fah-pixel-ludem.xml",
+      "size": 1426,
+      "sha256": "7ac988346d4f7083db623ce396ba1144485c4553f376666fba5d5260c90c6839",
+      "textSha256": "1e846694d022f04558e0c35dd657c28fab88d13465a09329c26cee3fca3b21ce"
+    },
+    {
       "path": "assets/Freeplay/Common/images/icons/icon-bf.png",
       "size": 37979,
       "sha256": "7d8c27d88ef372a48f5fc19a43bfe65b480abed4bf8b688a526ff4a6269ff727"
@@ -6090,6 +6112,22 @@
       "path": "assets/Freeplay/Common/images/icons/icon-ray.png",
       "size": 39536,
       "sha256": "c58273be8aa738c25bec807def3699cb8008165a91ab451ed74cc2e967465f66"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/ludem-dare-bf-fah.png",
+      "size": 119849,
+      "sha256": "976954cf039b7e22d165305e37ed585518a6ad2202bf154d5557d13887a01575"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/ludem-dare-bf-fah.xml",
+      "size": 1429,
+      "sha256": "71bf20d1ce6600518978c06bcf182f9cfcd89d0a8dfb2c16692aa3ab8cbb9f60",
+      "textSha256": "3bad84e485a090490ba29542588cff46e7893fcd240fd8e44da3edee9aa6f4b7"
+    },
+    {
+      "path": "assets/Freeplay/Common/images/icons/ludem-dare-bf.png",
+      "size": 35328,
+      "sha256": "f4d3400567c2e737ba0eaae2ecbb795ccd4f0dd4c9b7ed3ca4ba02ab2c82ff2e"
     },
     {
       "path": "assets/Freeplay/Common/images/icons/wowrav.xml",
@@ -10144,6 +10182,21 @@
       "textSha256": "ddeb9b145e87a8df4cddea92b4b4add9965041318708125f113fa4307388b143"
     },
     {
+      "path": "assets/Menus/Customization/Fah Friendly/sounds/blake-0.ogg",
+      "size": 32913,
+      "sha256": "68c3bf0ff090d745f186382f33c1a7129001adf159cce53bc82d72a0eb078044"
+    },
+    {
+      "path": "assets/Menus/Customization/Fah Friendly/sounds/blake-2.ogg",
+      "size": 49831,
+      "sha256": "daff43c0491fe22fc43b16e00e43c2ac099eeff86e4ed5359e57e55bd027b92c"
+    },
+    {
+      "path": "assets/Menus/Customization/Fah Friendly/sounds/blake-7.ogg",
+      "size": 24608,
+      "sha256": "afc80d1ab483c1e67dc5fbd0d658eeb4c589b435abd2c7143fc3d47097f9d790"
+    },
+    {
       "path": "assets/Menus/Customization/Fah Friendly/sounds/censor1.ogg",
       "size": 11814,
       "sha256": "64117cda5bed7e52b3aa482d44db59c871b7e67dc61ec4a7da831330a94b447a"
@@ -10680,6 +10733,11 @@
       "sha256": "9eca1b232e3504b8485996b38e5ca6e670429585bec23e4e2304850abc7cef69"
     },
     {
+      "path": "assets/Menus/Extras/Achievements/BlakesSong.png",
+      "size": 23356,
+      "sha256": "36e37ddec8f1f7a7727e6de7a0c7a84cd2f928b67ca2a63eda58110c4d914824"
+    },
+    {
       "path": "assets/Menus/Extras/Achievements/CD.png",
       "size": 11398,
       "sha256": "894be4cc94a5019c5033a58595c8a991380de40a055d16ad2b52a2df294e96f4"
@@ -10838,6 +10896,11 @@
       "path": "assets/Menus/Extras/Achievements/gabby-high.png",
       "size": 15648,
       "sha256": "edc7958c6cea31d7fb395fa8e03140b26983d63a9feb7270260080e9da2c6d93"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/GameJam.png",
+      "size": 11768,
+      "sha256": "8ff15dccf3ace399eddfbfa4fcbfdb236763bbba9ec759d2b987673aca43196c"
     },
     {
       "path": "assets/Menus/Extras/Achievements/gold-lock.png",
@@ -11033,6 +11096,17 @@
       "path": "assets/Menus/Extras/Achievements/PhoenixLines.png",
       "size": 13835,
       "sha256": "aab1cd33de5cfbf86c219c0e1d2fa5668ffdc3bff4d9bea97f283be707a340bd"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/pin.png",
+      "size": 43025,
+      "sha256": "154b89cffdc6d48d17907330e93a519e01cc99ebc9eb390200be8485f77682b1"
+    },
+    {
+      "path": "assets/Menus/Extras/Achievements/pin.xml",
+      "size": 361,
+      "sha256": "2895f630ee4e4ad23a39d216200802172555827196eff8be3fc716215c34f51b",
+      "textSha256": "b2a08f01952368e11d3daf796b34126c26fa6643931bb5c594768cae2606c754"
     },
     {
       "path": "assets/Menus/Extras/Achievements/Portfolio.png",
@@ -14026,6 +14100,17 @@
       "sha256": "efafe2bb680c5f278c8f84126e48249744ad4b6e88ff715aa51e278d08395eb7"
     },
     {
+      "path": "assets/Menus/Gameplay HUD/Results/images/bf head spin.png",
+      "size": 230338,
+      "sha256": "2c9f00a28df6428a3c4aa9799ea12aebccff19a6addc689b255d3d03f527d25a"
+    },
+    {
+      "path": "assets/Menus/Gameplay HUD/Results/images/bf head spin.xml",
+      "size": 1254,
+      "sha256": "d25f9693997b7d123bba7d4716eb7caccb79cdbd935c855898e3ae728cca18fa",
+      "textSha256": "42b9cc8c7e0329e9c0e76d24d9e37409da03fc01dfb2c8558a7c6790878077a3"
+    },
+    {
       "path": "assets/Menus/Gameplay HUD/Results/images/bf.png",
       "size": 371265,
       "sha256": "9af110b95ede51e4e93dea5d652ee62e587a8093073e8aecbf4b3056e93e42b4"
@@ -14403,6 +14488,11 @@
       "sha256": "f9e7caa79b676d452cc1df3e2d2ae00c5ec16a54db0a4c44924f9e19f70291de"
     },
     {
+      "path": "assets/Menus/Gameplay Menus/Pause/images/looksie/ludthing.png",
+      "size": 38039,
+      "sha256": "bfb7f17a9ef1cffbf16b34eb430e9512855ef5097e7cba8522d5da8b5277e686"
+    },
+    {
       "path": "assets/Menus/Gameplay Menus/Pause/images/sidebar.png",
       "size": 20617,
       "sha256": "dc2ddbaa8e1f86117d7ab7a35c35b8eac77f6cd148faceb0b3caad506cee5e56"
@@ -14510,6 +14600,41 @@
       "size": 372,
       "sha256": "bd1e5d8a37c46c25e35ad7524d8396e69f7195d0954591e85aa903646c2341c7",
       "textSha256": "df3adf7a84cbd2295491c1d96679948fdb2470a22a3af14acf765af8b9e7b578"
+    },
+    {
+      "path": "assets/Menus/Main Menu/Freeplay Guide/close.png",
+      "size": 45250,
+      "sha256": "16d588fd1f0bbba7a8fcfd267d85c849e0097709cfaa964c5c7ca0c8002bc40f"
+    },
+    {
+      "path": "assets/Menus/Main Menu/Freeplay Guide/fahmixeslogo.png",
+      "size": 374238,
+      "sha256": "6d7970d073543955f2e1b7885a1b847b37bb6ff9890cee3e65e3c57404280a78"
+    },
+    {
+      "path": "assets/Menus/Main Menu/Freeplay Guide/notice.png",
+      "size": 14646,
+      "sha256": "bd9dd6ecb88f52a65b8aa1f31fa23690f66407ed9201933ba20f3cd18dc3ae8e"
+    },
+    {
+      "path": "assets/Menus/Main Menu/Freeplay Guide/open.png",
+      "size": 49258,
+      "sha256": "43da3c08abff18b589d3bed6af8bbad07d59e40c42d016c59c2a1309b9d4e0bf"
+    },
+    {
+      "path": "assets/Menus/Main Menu/Freeplay Guide/reblogo.png",
+      "size": 308532,
+      "sha256": "8a10f0d5dc3a2a2360a55a71312bd6c6c11293d11072177befa3c4f6d83b7aa0"
+    },
+    {
+      "path": "assets/Menus/Main Menu/Freeplay Guide/shoplogo.png",
+      "size": 231821,
+      "sha256": "1dff24bd2fcee5d01be7de5f45e0cd61864489e5e5bf8de6de77a48124aa60dc"
+    },
+    {
+      "path": "assets/Menus/Main Menu/Freeplay Guide/voidlogo.png",
+      "size": 296363,
+      "sha256": "d7e967182b3e81785d58e0728701e3e3b72360a1799892fdad6a476cf0b1155a"
     },
     {
       "path": "assets/Menus/Main Menu/images/awards/fcphe.png",
@@ -14828,6 +14953,11 @@
       "sha256": "b40b5fb93bd8d55decf33b47e9f5d8a9f052bcad4b3989507e7654fb2c27e54c"
     },
     {
+      "path": "assets/Menus/Main Menu/Sidebar/sidebar-plain.png",
+      "size": 18892,
+      "sha256": "ad21eddbe0d2824848debd837ee22edc03061ffdc47dfdea221d94b7abef5cd4"
+    },
+    {
       "path": "assets/Menus/Main Menu/Sidebar/sidebar.png",
       "size": 31284,
       "sha256": "9f44e94be2bd071f4c716f5f58c839eb80af219b20607dcb76d61aa2235ca8fd"
@@ -14844,15 +14974,15 @@
     },
     {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 12823,
-      "sha256": "f7f1540ee7260b82822c1c19001854a84364678dde7e3b920212475a6f6d3772",
-      "textSha256": "f7f1540ee7260b82822c1c19001854a84364678dde7e3b920212475a6f6d3772"
+      "size": 13154,
+      "sha256": "f3e428eda0ba4d12c17debb0aed48d98d7e9f32a127a9e3862202a032934b073",
+      "textSha256": "f3e428eda0ba4d12c17debb0aed48d98d7e9f32a127a9e3862202a032934b073"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 522,
-      "sha256": "0868ac0efbda12fce9201843a3239101d4df583ab51d8312ca3a7cfdb0be4e8d",
-      "textSha256": "1aa424f4af24fbd47d59a2c5fb4501a58356e0ba682d8a3b026952467f3d8985"
+      "size": 281,
+      "sha256": "59c28b6c047856f8e9a05574a7e1234153cff3718da6d72118af18b71b6a03de",
+      "textSha256": "7b831aa0bd8ca83d09868d48eab8432488ab605d6ccf367cdd1d1f4f58c5c129"
     },
     {
       "path": "assets/Menus/Options/images/checkboxanim.png",
@@ -15693,6 +15823,11 @@
       "sha256": "a22340d72c23883807e1e56e1976c1f98a8f11a8f38c915728c6099c1b8f1f5a"
     },
     {
+      "path": "assets/Menus/Startup/Intro/sounds/Blakey Blake.ogg",
+      "size": 586785,
+      "sha256": "3a21ba5d011a31b9a14db7b6bd6c038a96ecbf2af3f15f0ba6de8032b9015cab"
+    },
+    {
       "path": "assets/Menus/Startup/Intro/sounds/engineIntro.ogg",
       "size": 146978,
       "sha256": "30d4cdb5e6eabe5b2507687c88704f15bd4151fd866703174cd1fd0706f62687"
@@ -16300,8 +16435,8 @@
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 65769984,
-      "sha256": "bed69fb73603e1c46259a0a1815fc73284d3f8548f8a0f947447df096b2ead31"
+      "size": 66117120,
+      "sha256": "19ba57885a7e0d32bd04f46fc44cca31755270bffa2b4d9629a76ddb68c0a318"
     },
     {
       "path": "icon.ico",
