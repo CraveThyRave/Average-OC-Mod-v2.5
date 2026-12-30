@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fah-normal-ludem.png">
+<SubTexture name="fah-normal-ludem win0000" x="0" y="0" width="114" height="122" frameX="-17" frameY="-7" frameWidth="136" frameHeight="129" />
+<SubTexture name="fah-normal-ludem win0001" x="117" y="122" width="111" height="115" frameX="-16" frameY="-13" frameWidth="136" frameHeight="129" />
+<SubTexture name="fah-normal-ludem win0002" x="0" y="238" width="119" height="97" frameX="-9" frameY="-26" frameWidth="136" frameHeight="129" />
+<SubTexture name="fah-normal-ludem lose0000" x="231" y="0" width="114" height="116" frameX="-12" frameY="-13" frameWidth="133" frameHeight="129" />
+<SubTexture name="fah-normal-ludem lose0001" x="345" y="0" width="112" height="113" frameX="-12" frameY="-16" frameWidth="133" frameHeight="129" />
+<SubTexture name="fah-normal-ludem lose0002" x="228" y="122" width="115" height="114" frameX="-10" frameY="-13" frameWidth="133" frameHeight="129" />
+<SubTexture name="fah-normal-ludem norm0000" x="0" y="122" width="117" height="116" frameX="-9" frameY="-12" frameWidth="134" frameHeight="129" />
+<SubTexture name="fah-normal-ludem norm0001" x="114" y="0" width="117" height="117" frameX="-8" frameY="-11" frameWidth="134" frameHeight="129" />
+<SubTexture name="fah-normal-ludem norm0002" x="345" y="113" width="109" height="105" frameX="-12" frameY="-19" frameWidth="134" frameHeight="129" />
+</TextureAtlas>
