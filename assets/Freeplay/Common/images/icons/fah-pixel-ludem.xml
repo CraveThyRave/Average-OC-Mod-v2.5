@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fah-pixel-ludem.png">
+<SubTexture name="fah-pixel-ludem win0000" x="111" y="0" width="107" height="146" frameX="-20" frameY="-8" frameWidth="129" frameHeight="156" />
+<SubTexture name="fah-pixel-ludem win0001" x="0" y="0" width="111" height="153" frameX="-17" frameY="0" frameWidth="129" frameHeight="156" />
+<SubTexture name="fah-pixel-ludem win0002" x="218" y="0" width="108" height="131" frameX="-21" frameY="-18" frameWidth="129" frameHeight="156" />
+<SubTexture name="fah-pixel-ludem lose0000" x="326" y="0" width="116" height="114" frameX="-10" frameY="-38" frameWidth="142" frameHeight="156" />
+<SubTexture name="fah-pixel-ludem lose0001" x="132" y="279" width="135" height="98" frameX="-7" frameY="-52" frameWidth="142" frameHeight="156" />
+<SubTexture name="fah-pixel-ludem lose0002" x="0" y="279" width="132" height="110" frameX="-3" frameY="-37" frameWidth="142" frameHeight="156" />
+<SubTexture name="fah-pixel-ludem idle0000" x="209" y="153" width="113" height="125" frameX="0" frameY="-26" frameWidth="115" frameHeight="156" />
+<SubTexture name="fah-pixel-ludem idle0001" x="0" y="153" width="106" height="126" frameX="-3" frameY="-23" frameWidth="115" frameHeight="156" />
+<SubTexture name="fah-pixel-ludem idle0002" x="106" y="153" width="103" height="126" frameX="-4" frameY="-23" frameWidth="115" frameHeight="156" />
+</TextureAtlas>
