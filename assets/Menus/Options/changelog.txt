@@ -1,7 +1,2 @@
-2.5 - Small small update x2
-Added 2 achievements, Bugfix
-Fixed 2 crashes, Bugfix
-Fixed an issue with the live updater, Bugfix
-Added area logos after beating freeplay, Bugfix
-Fixed weird little part of main menu? Idk, Bugfix
-Added results screen/pause looker for skins, Bugfix
+2.5 - didgie fix
+rebound, Bugfix

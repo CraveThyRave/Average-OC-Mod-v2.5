@@ -106,5 +106,9 @@
   {
     "version": "2.5.87",
     "notes": "2.5 - Small small update x2\nAdded 2 achievements, Bugfix\nFixed 2 crashes, Bugfix\nFixed an issue with the live updater, Bugfix\nAdded area logos after beating freeplay, Bugfix\nFixed weird little part of main menu? Idk, Bugfix\nAdded results screen/pause looker for skins, Bugfix"
+  },
+  {
+    "version": "2.5.90",
+    "notes": "2.5 - didgie fix\nrebound, Bugfix"
   }
 ]
