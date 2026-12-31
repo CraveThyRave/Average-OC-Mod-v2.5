@@ -114,5 +114,9 @@
   {
     "version": "2.5.91",
     "notes": "2.5 - er fix\ndialogue, Bugfix"
+  },
+  {
+    "version": "2.5.92",
+    "notes": "2.5 - Accessibility mini-update \nAdded checkpoints to songs with fakeouts, Addition\nAdded achievements tassel to pause menu post 30%, Addition\nAdded option to change between restart and options in pause menu, Addition\nAdded 1 toy to bin, Addition\nMade it so you can't die to the final note of a song, Addition"
   }
 ]
