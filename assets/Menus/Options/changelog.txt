@@ -1,2 +1,6 @@
-2.5 - er fix
-dialogue, Bugfix
+2.5 - Accessibility mini-update 
+Added checkpoints to songs with fakeouts, Addition
+Added achievements tassel to pause menu post 30%, Addition
+Added option to change between restart and options in pause menu, Addition
+Added 1 toy to bin, Addition
+Made it so you can't die to the final note of a song, Addition

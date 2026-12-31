@@ -1,5 +1,5 @@
 {
-  "version": "2.5.91",
+  "version": "2.5.92",
   "files": [
     {
       "path": ".gitattributes",
@@ -13478,6 +13478,11 @@
       "sha256": "597fd0f5a4109b2dac28c47c9760ad0a716f5906736cbe35cf649aa1175440d5"
     },
     {
+      "path": "assets/Menus/Extras/sonicexetoy.png",
+      "size": 62841,
+      "sha256": "a1c74b58f1aed48045045c77d41c3a2e253387c7c094545386b0765efcc97af9"
+    },
+    {
       "path": "assets/Menus/Extras/The Bin/music/gabcade.ogg",
       "size": 2048963,
       "sha256": "0018f107738c5597d423c4141153a4de7dacf08d8bfe70345c3c3b89a14cb932"
@@ -14974,15 +14979,15 @@
     },
     {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 13317,
-      "sha256": "5f26447fcef68e6c03ab18fea9400c56196de53f7a82fa8e9a287f73c7a75ab5",
-      "textSha256": "5f26447fcef68e6c03ab18fea9400c56196de53f7a82fa8e9a287f73c7a75ab5"
+      "size": 13681,
+      "sha256": "0009e9a0e202cab72ca9ed9ee36dd0790c0d2eadc070c0979d11c10e5f044fc5",
+      "textSha256": "0009e9a0e202cab72ca9ed9ee36dd0790c0d2eadc070c0979d11c10e5f044fc5"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 30,
-      "sha256": "096316f60c1aad4a4a8054b387afe36fb453d1fe8edfa5cf6225719711947e9a",
-      "textSha256": "f21592fd420b888679feb0f9b315d401bdc70b147bdb642609ffb1755fdab608"
+      "size": 314,
+      "sha256": "d071751d2c258bf8467e5efe59f6f5beb489700070e6929de7eeb705da8ed824",
+      "textSha256": "e3c35e77a00ac95ac66668346c901d14ed47e06e180aa7028042d24b6e904a57"
     },
     {
       "path": "assets/Menus/Options/images/checkboxanim.png",
@@ -16435,8 +16440,8 @@
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 66268672,
-      "sha256": "5e998c49fd28309fa85191e8857176e801c5cf9db61117943e93b3b4d05f011f"
+      "size": 66437120,
+      "sha256": "cbff20d9fda9da86b73e39de99f34695dcabe1f0b1be86ad9ab377967ee30d43"
     },
     {
       "path": "icon.ico",
@@ -17422,7 +17427,7 @@
     {
       "path": "plugins/plugins.dat",
       "size": 254197,
-      "sha256": "7b687a14d9355025b42e06df906c56c3f68396dc36a22227e59889dea89da470"
+      "sha256": "a8f5db43280c283412ea14a5b108851ed3aa8b8ab0d1eaece2c9c8ab952c94a7"
     },
     {
       "path": "plugins/services_discovery/libmediadirs_plugin.dll",
