@@ -1,38 +1,26 @@
 {
   "format": 2,
-  "version": "2.5.92",
-  "baseVersion": "2.5.91",
+  "version": "2.5.93",
+  "baseVersion": "2.5.92",
   "files": [
     {
-      "path": "assets/Menus/Extras/sonicexetoy.png",
-      "size": 62841,
-      "sha256": "a1c74b58f1aed48045045c77d41c3a2e253387c7c094545386b0765efcc97af9",
-      "change": "added"
-    },
-    {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 13681,
-      "sha256": "0009e9a0e202cab72ca9ed9ee36dd0790c0d2eadc070c0979d11c10e5f044fc5",
-      "textSha256": "0009e9a0e202cab72ca9ed9ee36dd0790c0d2eadc070c0979d11c10e5f044fc5",
+      "size": 14795,
+      "sha256": "8c373007fc2c649a058afbebba8e34cd2d37d49f5ea9deab0c5a96384540731e",
+      "textSha256": "8c373007fc2c649a058afbebba8e34cd2d37d49f5ea9deab0c5a96384540731e",
       "change": "changed"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 314,
-      "sha256": "d071751d2c258bf8467e5efe59f6f5beb489700070e6929de7eeb705da8ed824",
-      "textSha256": "e3c35e77a00ac95ac66668346c901d14ed47e06e180aa7028042d24b6e904a57",
+      "size": 1062,
+      "sha256": "1f13dfe5e36d5f69ad3ddbaf2bad9a8d50a1aa79e063b7c5fce4619f04cbe4e6",
+      "textSha256": "d30e1fd3153abeeb153df3ff5aabe569e07a715bc4164ded1730aea77d45ed9f",
       "change": "changed"
     },
     {
       "path": "Average OC Mod.exe",
-      "size": 66437120,
-      "sha256": "cbff20d9fda9da86b73e39de99f34695dcabe1f0b1be86ad9ab377967ee30d43",
-      "change": "changed"
-    },
-    {
-      "path": "plugins/plugins.dat",
-      "size": 254197,
-      "sha256": "a8f5db43280c283412ea14a5b108851ed3aa8b8ab0d1eaece2c9c8ab952c94a7",
+      "size": 66450432,
+      "sha256": "e467b4ca037c3595bddaccc335e4e90fa4c794461af450917889066cf2a57c02",
       "change": "changed"
     }
   ],

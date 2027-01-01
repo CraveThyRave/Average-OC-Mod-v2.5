@@ -118,5 +118,9 @@
   {
     "version": "2.5.92",
     "notes": "2.5 - Accessibility mini-update \nAdded checkpoints to songs with fakeouts, Addition\nAdded achievements tassel to pause menu post 30%, Addition\nAdded option to change between restart and options in pause menu, Addition\nAdded 1 toy to bin, Addition\nMade it so you can't die to the final note of a song, Addition"
+  },
+  {
+    "version": "2.5.93",
+    "notes": "2.5 - Accessibility mini-update \nReduced lag from birthday effects during songs, Bugfix\nAdded a Birthday Effects toggle in Gameplay on character birthdays, Addition\nArcade leaderboards now save rebirths even without a new high score, Bugfix\nScarlet Pass clears keep the Militus sticker until you replay the song, Bugfix\nMarked the intro text achievement as optional for 100%, Adjustment\n\"I'm so loopy!\" now only requires the 6 main Freeplay songs in Mirror Mode, Adjustment\nRestored the missing achievement icon in the 100% popup, Bugfix\nReaching 100% now equips the Completionist theme automatically, Adjustment\nThe dev note opens when you return to the main menu after reaching 100%, Adjustment\nThe main menu dims and runs at half speed behind the dev note, Adjustment\nAdded checkpoints to songs with fakeouts, Addition\nAdded achievements tassel to pause menu post 30%, Addition\nAdded option to change between restart and options in pause menu, Addition\nAdded 1 toy to bin, Addition\nMade it so you can't die to the final note of a song, Addition"
   }
 ]
