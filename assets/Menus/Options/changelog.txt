@@ -1,16 +1,2 @@
-2.5 - Accessibility mini-update 
-Reduced lag from birthday effects during songs, Bugfix
-Added a Birthday Effects toggle in Gameplay on character birthdays, Addition
-Arcade leaderboards now save rebirths even without a new high score, Bugfix
-Scarlet Pass clears keep the Militus sticker until you replay the song, Bugfix
-Marked the intro text achievement as optional for 100%, Adjustment
-"I'm so loopy!" now only requires the 6 main Freeplay songs in Mirror Mode, Adjustment
-Restored the missing achievement icon in the 100% popup, Bugfix
-Reaching 100% now equips the Completionist theme automatically, Adjustment
-The dev note opens when you return to the main menu after reaching 100%, Adjustment
-The main menu dims and runs at half speed behind the dev note, Adjustment
-Added checkpoints to songs with fakeouts, Addition
-Added achievements tassel to pause menu post 30%, Addition
-Added option to change between restart and options in pause menu, Addition
-Added 1 toy to bin, Addition
-Made it so you can't die to the final note of a song, Addition
+2.5 - Birthday Fix
+Fixed first-time setup being skipped on character birthdays, Bugfix

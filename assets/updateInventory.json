@@ -1,5 +1,5 @@
 {
-  "version": "2.5.93",
+  "version": "2.5.94",
   "files": [
     {
       "path": ".gitattributes",
@@ -14979,15 +14979,15 @@
     },
     {
       "path": "assets/Menus/Options/changelog-history.json",
-      "size": 14795,
-      "sha256": "8c373007fc2c649a058afbebba8e34cd2d37d49f5ea9deab0c5a96384540731e",
-      "textSha256": "8c373007fc2c649a058afbebba8e34cd2d37d49f5ea9deab0c5a96384540731e"
+      "size": 14932,
+      "sha256": "45a0f472c850f7289b95b5b2e60b8dbe2a443feaafeb7de4335aa3cd78444de5",
+      "textSha256": "45a0f472c850f7289b95b5b2e60b8dbe2a443feaafeb7de4335aa3cd78444de5"
     },
     {
       "path": "assets/Menus/Options/changelog.txt",
-      "size": 1062,
-      "sha256": "1f13dfe5e36d5f69ad3ddbaf2bad9a8d50a1aa79e063b7c5fce4619f04cbe4e6",
-      "textSha256": "d30e1fd3153abeeb153df3ff5aabe569e07a715bc4164ded1730aea77d45ed9f"
+      "size": 87,
+      "sha256": "418d3a221fdda9de60403e961e72d11526c360a3f78393237e35ae33bbd80270",
+      "textSha256": "0c823b792146e5d21c395426e6f2680b03ce9fc813242cc3a270f86108ccab4b"
     },
     {
       "path": "assets/Menus/Options/images/checkboxanim.png",
@@ -16441,7 +16441,7 @@
     {
       "path": "Average OC Mod.exe",
       "size": 66450432,
-      "sha256": "e467b4ca037c3595bddaccc335e4e90fa4c794461af450917889066cf2a57c02"
+      "sha256": "9f7d863e6b03ec39fd5bde5d8dd12c56807201bf048b800cf71776a3e94ed1b3"
     },
     {
       "path": "icon.ico",
