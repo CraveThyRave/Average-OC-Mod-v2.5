@@ -1,7 +1,7 @@
 {
-  "version": "2.5.93",
-  "manifestSize": 727198,
-  "manifestSha256": "f4ebbdf22241cb5451c34587fbeb49ef4fa63f9592233bd743d8dc434acbe4cf",
-  "releaseRef": "aom-build-93",
-  "sourceCommit": "7e112aa0f9538c0c5256d625a72e465cbb052d74"
+  "version": "2.5.94",
+  "manifestSize": 727196,
+  "manifestSha256": "04bf3bf8dfc2f0b2031da5a398fdfe6e5e0481be57ba0596ba470c9468a23ed3",
+  "releaseRef": "aom-build-94",
+  "sourceCommit": "e5644bd131cf77df7f36cf1cffc10257763a4192"
 }
